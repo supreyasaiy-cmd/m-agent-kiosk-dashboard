@@ -1,4 +1,43 @@
 sessionId,askAnswerId,machineId,configId,rating,startAt,reason,reasonText,machineName,firstQuestion,firstAnswer,language
+1793445287430,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-10-31T18:14:50.617+07:00,helpfulness,Helpfulness,TheMall-005-M8-BKP-02,how are you,"I'm doing well, thanks for asking!  I'm here to help you.  What can I assist with?",en-US
+1793432770378,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-31T14:46:11.811+07:00,,,TheMall-002-M8-BKP-03,ฉันคิดถึง,ฉันก็คิดถึงคุณเหมือนกันค่ะมีอะไรให้ฉันช่วยดูแลหรือค้นหาข้อมูลในเดอะมอลล์ บางกะปิ วันนี้ไหมคะ?,th-TH
+1793429853645,RATING,135ef541-0de0-41cb-bd1f-c909b3ddb9a3,c9cc2d27f5c76ffd8e18ecfe24419215,3,2026-10-31T13:57:36.543+07:00,helpfulness,Helpfulness,TheMall-001-M8-BKP-01,quick reply: Coffee or Tea,"""You are currently at The Mall Lifestore Bangkapi.
+There are currently coffee and tea drink promotions available within the mall.
+Would you like me to recommend participating stores?""",en-US
+1793427560788,RATING,135ef541-0de0-41cb-bd1f-c909b3ddb9a3,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-31T13:19:23.065+07:00,accuracy,准确性,TheMall-001-M8-BKP-01,quick reply: Directory,如果您找不到想找的商品，您可以直接询问咨询台的工作人员，或者使用 **M Card App** 上的电子指南进行查询。,zh-CN
+1793426779307,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-10-31T13:06:23.923+07:00,,,TheMall-002-M8-BKP-03,glad,I'm glad to hear that!  I'm here to help you.  What can I assist with today?,en-US
+1793373279247,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-10-30T22:14:42.890+07:00,helpfulness,Helpfulness,TheMall-002-M8-BKP-03,"Are you Alex right in this shop? Yeah, you are poo poo.",My name is M-Agent. I'm happy to help you. What can I assist with?,en-US
+1793278809845,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-10-29T20:00:15.710+07:00,,,TheMall-002-M8-BKP-03,quick reply: Directory,"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ
+อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",th-TH
+1793189768008,RATING,135ef541-0de0-41cb-bd1f-c909b3ddb9a3,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-28T19:16:13.412+07:00,,,TheMall-001-M8-BKP-01,quick reply: Coffee or Tea,"""You are currently at The Mall Lifestore Bangkapi.
+There are currently coffee and tea drink promotions available within the mall.
+Would you like me to recommend participating stores?""",en-US
+1793189720566,RATING,135ef541-0de0-41cb-bd1f-c909b3ddb9a3,c9cc2d27f5c76ffd8e18ecfe24419215,3,2026-10-28T19:15:28.117+07:00,helpfulness,ความช่วยเหลือ,TheMall-001-M8-BKP-01,Coffee or Tea,"""ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ
+ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ
+สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ""",th-TH
+1793102023940,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,3,2026-10-27T18:53:47.172+07:00,,,TheMall-002-M8-BKP-03,the,I'm here to help! What would you like to know?,en-US
+1792992370662,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-26T12:26:13.053+07:00,helpfulness,ความช่วยเหลือ,TheMall-002-M8-BKP-03,ร้านกงชาอยู่ตรงไหนครับ,ร้าน Gong Cha ตั้งอยู่ที่ชั้น **G** ค่ะเป็นร้านเครื่องดื่มชาไข่มุกและชาไต้หวันแสนอร่อยค่ะ,th-TH
+1792929667142,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-25T19:01:09.577+07:00,speed,速度,TheMall-002-M8-BKP-03,Coffee or Tea,"如果您想喝咖啡或茶，我们这里有许多优质的选择：
+- **Cha Tra Mue** 位于 G 层，专门提供美味的泰式茶和咖啡等饮品。
+- **Everyday Thai Tea** 位于 G 层，提供各种泰式茶饮。
+- **PACAMARA COFFEE ROASTERS** 位于 G 层，是一家提供多种咖啡饮品的咖啡烘焙店。
+- **NOSE TEA** 位于 1 层，提供各种饮品和美食。
+- **LIUNI TEA** 位于 3 层，也是享受饮品的好去处。
+此外，M Card 会员还可以参加 **M POINT REDEMPTION - COFFEE OR TEA** 活动，使用 M Point 积分在 Alto Coffee Roasters、D'oro、GAGA Attitude In A Cup、Inthanin、KAMU、Ochaya、Oh! Juice、Olino、Rabbit Bubble Milk Tea、Taobin 和 The Alley 等合作店铺兑换免费饮品或折扣。",zh-CN
+1792827578005,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-24T14:39:40.832+07:00,,,TheMall-005-M8-BKP-02,quick reply: MCard,MCard มีหลากหลายรูปแบบ สามารถคลิกดูได้ตาม Card ด้านล่าง,th-TH
+1792817629086,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-24T11:53:53.127+07:00,,,TheMall-002-M8-BKP-03,คุณรู้ไหมว่ามี,ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?,th-TH
+1792755134324,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-23T18:32:16.852+07:00,helpfulness,Helpfulness,TheMall-002-M8-BKP-03,hello how are you,"I'm doing well, thanks for asking! I'm here to help you. What can I assist with?",en-US
+1792752664492,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-23T17:51:11.982+07:00,helpfulness,Helpfulness,TheMall-005-M8-BKP-02,quick reply: Directory,"You’re now at The Mall Life Store Bangkapi.
+Is there any store or brand you’d like to find? I can help you with that!",en-US
+1792750959966,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-10-23T17:22:42.512+07:00,,,TheMall-005-M8-BKP-02,,,
+1792745068885,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-23T15:44:30.674+07:00,,,TheMall-005-M8-BKP-02,สวัสดีเธอชื่ออะไรหรอ,ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?,th-TH
+1792744479164,RATING,135ef541-0de0-41cb-bd1f-c909b3ddb9a3,c9cc2d27f5c76ffd8e18ecfe24419215,2,2026-10-23T15:35:04.462+07:00,,,TheMall-001-M8-BKP-01,น้ำมะพร้าวปั่น,ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ น้ำมะพร้าวปั่น ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ,th-TH
+1792721351169,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-23T12:10:44.764+07:00,helpfulness,Helpfulness,TheMall-002-M8-BKP-03,quick reply: Directory,"You’re now at The Mall Life Store Bangkapi.
+Is there any store or brand you’d like to find? I can help you with that!",en-US
+1792676329650,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,2,2026-10-22T20:38:52.869+07:00,accuracy,ความแม่นยำ,TheMall-002-M8-BKP-03,quick reply: Directory,"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ
+อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",th-TH
+1792665398262,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-10-22T17:36:44.784+07:00,speed,ความเร็ว,TheMall-005-M8-BKP-02,,,
+1792591529050,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,2,2026-10-21T21:05:31.171+07:00,helpfulness,Helpfulness,TheMall-002-M8-BKP-03,where is Dairy Queen,"You can find **Dairy Queen** at two locations here!There is one on the **Ground Floor** in the Take Home Shop zone, and another one on the **M Floor**.",en-US
 1792507204565,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-10-20T21:40:06.030+07:00,,,TheMall-002-M8-BKP-03,,,
 1792498890993,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-10-20T19:21:34.887+07:00,helpfulness,Helpfulness,TheMall-002-M8-BKP-03,hello,"Hello! 
 I'm doing well, thanks for asking!",en-US
