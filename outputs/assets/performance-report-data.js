@@ -1,8 +1,8 @@
 window.__PERFORMANCE_REPORT_DATA__ = {
-  "generatedAt": "2026-11-02T03:08:06.602Z",
+  "generatedAt": "2026-12-02T09:23:12.064Z",
   "source": "Performance Reports CSV",
   "historyStart": "1 Sep 2025",
-  "historyEnd": "31 Oct 2026",
+  "historyEnd": "25 Nov 2026",
   "monthMeta": {
     "2025-09": {
       "coverageStart": "2025-09-01",
@@ -59,6 +59,10 @@ window.__PERFORMANCE_REPORT_DATA__ = {
     "2026-10": {
       "coverageStart": "2026-10-01",
       "coverageEnd": "2026-10-31"
+    },
+    "2026-11": {
+      "coverageStart": "2026-11-01",
+      "coverageEnd": "2026-11-25"
     }
   },
   "csvMachineMetrics": {
@@ -907,6 +911,50 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         33,
         2.85
       ]
+    },
+    "2026-11": {
+      "NO2-M7-BKE-01": [
+        245,
+        397,
+        240,
+        107,
+        50,
+        214,
+        159,
+        24,
+        0,
+        357,
+        40,
+        2.63
+      ],
+      "NO5-M3-EVT-01": [
+        194,
+        344,
+        233,
+        65,
+        46,
+        189,
+        132,
+        23,
+        0,
+        298,
+        46,
+        2.4
+      ],
+      "NO1-M8-BKP-01": [
+        104,
+        199,
+        113,
+        38,
+        48,
+        106,
+        83,
+        10,
+        0,
+        172,
+        27,
+        2.17
+      ]
     }
   },
   "rawMonthlyMetrics": {
@@ -1132,6 +1180,22 @@ window.__PERFORMANCE_REPORT_DATA__ = {
       "apology": 156,
       "rating": 2.88,
       "ratingCount": 68,
+      "activeMachines": 3
+    },
+    "2026-11": {
+      "sessions": 543,
+      "questions": 940,
+      "voice": 586,
+      "quickReply": 210,
+      "keyboard": 144,
+      "thai": 509,
+      "english": 374,
+      "chinese": 57,
+      "others": 0,
+      "success": 827,
+      "apology": 113,
+      "rating": 2.49,
+      "ratingCount": 35,
       "activeMachines": 3
     }
   },
@@ -21079,6 +21143,941 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         1,
         0
       ]
+    },
+    "2026-11-25": {
+      "NO2-M7-BKE-01": [
+        4,
+        5,
+        2,
+        1,
+        2,
+        1,
+        4,
+        0,
+        0,
+        5,
+        0
+      ],
+      "NO5-M3-EVT-01": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "2026-11-24": {
+      "NO2-M7-BKE-01": [
+        9,
+        13,
+        8,
+        3,
+        2,
+        9,
+        4,
+        0,
+        0,
+        10,
+        3,
+        3
+      ],
+      "NO5-M3-EVT-01": [
+        2,
+        3,
+        3,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        3,
+        0
+      ]
+    },
+    "2026-11-23": {
+      "NO2-M7-BKE-01": [
+        8,
+        10,
+        7,
+        2,
+        1,
+        6,
+        4,
+        0,
+        0,
+        9,
+        1
+      ],
+      "NO5-M3-EVT-01": [
+        11,
+        16,
+        9,
+        6,
+        1,
+        2,
+        13,
+        1,
+        0,
+        15,
+        1,
+        4
+      ]
+    },
+    "2026-11-22": {
+      "NO2-M7-BKE-01": [
+        15,
+        30,
+        18,
+        5,
+        7,
+        16,
+        13,
+        1,
+        0,
+        25,
+        5,
+        1
+      ],
+      "NO5-M3-EVT-01": [
+        15,
+        24,
+        17,
+        2,
+        5,
+        9,
+        14,
+        1,
+        0,
+        18,
+        6,
+        2.5
+      ],
+      "NO1-M8-BKP-01": [
+        4,
+        5,
+        2,
+        2,
+        1,
+        3,
+        2,
+        0,
+        0,
+        5,
+        0
+      ]
+    },
+    "2026-11-21": {
+      "NO5-M3-EVT-01": [
+        17,
+        25,
+        12,
+        9,
+        4,
+        9,
+        12,
+        4,
+        0,
+        21,
+        4,
+        4
+      ],
+      "NO2-M7-BKE-01": [
+        18,
+        27,
+        17,
+        9,
+        1,
+        13,
+        13,
+        1,
+        0,
+        25,
+        2,
+        3
+      ]
+    },
+    "2026-11-20": {
+      "NO5-M3-EVT-01": [
+        11,
+        16,
+        11,
+        3,
+        2,
+        13,
+        3,
+        0,
+        0,
+        14,
+        2
+      ],
+      "NO2-M7-BKE-01": [
+        10,
+        12,
+        8,
+        3,
+        1,
+        6,
+        6,
+        0,
+        0,
+        11,
+        1,
+        4
+      ],
+      "NO1-M8-BKP-01": [
+        12,
+        21,
+        12,
+        5,
+        4,
+        14,
+        7,
+        0,
+        0,
+        19,
+        2,
+        4
+      ]
+    },
+    "2026-11-19": {
+      "NO5-M3-EVT-01": [
+        3,
+        7,
+        4,
+        1,
+        2,
+        6,
+        1,
+        0,
+        0,
+        6,
+        1
+      ],
+      "NO1-M8-BKP-01": [
+        7,
+        13,
+        7,
+        4,
+        2,
+        3,
+        9,
+        1,
+        0,
+        10,
+        3
+      ],
+      "NO2-M7-BKE-01": [
+        9,
+        12,
+        7,
+        5,
+        0,
+        6,
+        6,
+        0,
+        0,
+        12,
+        0
+      ]
+    },
+    "2026-11-18": {
+      "NO5-M3-EVT-01": [
+        11,
+        18,
+        12,
+        2,
+        4,
+        14,
+        4,
+        0,
+        0,
+        16,
+        2,
+        2
+      ],
+      "NO2-M7-BKE-01": [
+        11,
+        21,
+        9,
+        8,
+        4,
+        14,
+        7,
+        0,
+        0,
+        21,
+        0,
+        1
+      ],
+      "NO1-M8-BKP-01": [
+        6,
+        22,
+        17,
+        1,
+        4,
+        2,
+        19,
+        1,
+        0,
+        19,
+        3
+      ]
+    },
+    "2026-11-17": {
+      "NO5-M3-EVT-01": [
+        8,
+        16,
+        14,
+        1,
+        1,
+        11,
+        4,
+        1,
+        0,
+        13,
+        3,
+        4
+      ],
+      "NO2-M7-BKE-01": [
+        8,
+        17,
+        10,
+        6,
+        1,
+        5,
+        10,
+        2,
+        0,
+        16,
+        1,
+        3
+      ],
+      "NO1-M8-BKP-01": [
+        2,
+        4,
+        3,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "2026-11-16": {
+      "NO2-M7-BKE-01": [
+        11,
+        26,
+        19,
+        5,
+        2,
+        20,
+        5,
+        1,
+        0,
+        26,
+        0
+      ],
+      "NO1-M8-BKP-01": [
+        3,
+        3,
+        1,
+        2,
+        0,
+        2,
+        1,
+        0,
+        0,
+        3,
+        0
+      ],
+      "NO5-M3-EVT-01": [
+        4,
+        6,
+        5,
+        1,
+        0,
+        5,
+        1,
+        0,
+        0,
+        6,
+        0
+      ]
+    },
+    "2026-11-15": {
+      "NO2-M7-BKE-01": [
+        8,
+        11,
+        7,
+        3,
+        1,
+        2,
+        7,
+        2,
+        0,
+        11,
+        0
+      ],
+      "NO5-M3-EVT-01": [
+        12,
+        26,
+        22,
+        4,
+        0,
+        20,
+        6,
+        0,
+        0,
+        25,
+        1,
+        1
+      ],
+      "NO1-M8-BKP-01": [
+        9,
+        16,
+        6,
+        5,
+        5,
+        8,
+        8,
+        0,
+        0,
+        14,
+        2
+      ]
+    },
+    "2026-11-14": {
+      "NO5-M3-EVT-01": [
+        10,
+        13,
+        8,
+        3,
+        2,
+        7,
+        6,
+        0,
+        0,
+        12,
+        1
+      ],
+      "NO2-M7-BKE-01": [
+        22,
+        39,
+        18,
+        12,
+        9,
+        12,
+        21,
+        6,
+        0,
+        37,
+        2,
+        3
+      ],
+      "NO1-M8-BKP-01": [
+        3,
+        3,
+        0,
+        3,
+        0,
+        2,
+        1,
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    "2026-11-13": {
+      "NO2-M7-BKE-01": [
+        8,
+        15,
+        10,
+        3,
+        2,
+        8,
+        6,
+        1,
+        0,
+        12,
+        3
+      ]
+    },
+    "2026-11-12": {
+      "NO2-M7-BKE-01": [
+        9,
+        16,
+        13,
+        2,
+        1,
+        14,
+        2,
+        0,
+        0,
+        13,
+        3,
+        1
+      ],
+      "NO5-M3-EVT-01": [
+        2,
+        4,
+        3,
+        1,
+        0,
+        3,
+        1,
+        0,
+        0,
+        3,
+        1
+      ],
+      "NO1-M8-BKP-01": [
+        3,
+        7,
+        3,
+        1,
+        3,
+        7,
+        0,
+        0,
+        0,
+        6,
+        1
+      ]
+    },
+    "2026-11-11": {
+      "NO5-M3-EVT-01": [
+        5,
+        7,
+        4,
+        3,
+        0,
+        4,
+        3,
+        0,
+        0,
+        7,
+        0
+      ],
+      "NO2-M7-BKE-01": [
+        6,
+        9,
+        0,
+        4,
+        5,
+        1,
+        8,
+        0,
+        0,
+        8,
+        1
+      ],
+      "NO1-M8-BKP-01": [
+        3,
+        4,
+        0,
+        0,
+        4,
+        4,
+        0,
+        0,
+        0,
+        3,
+        1,
+        1
+      ]
+    },
+    "2026-11-10": {
+      "NO2-M7-BKE-01": [
+        12,
+        18,
+        15,
+        3,
+        0,
+        10,
+        5,
+        3,
+        0,
+        15,
+        3,
+        1
+      ],
+      "NO1-M8-BKP-01": [
+        3,
+        5,
+        4,
+        0,
+        1,
+        4,
+        0,
+        1,
+        0,
+        4,
+        1,
+        2
+      ]
+    },
+    "2026-11-09": {
+      "NO2-M7-BKE-01": [
+        9,
+        17,
+        11,
+        5,
+        1,
+        9,
+        6,
+        2,
+        0,
+        12,
+        5,
+        1
+      ],
+      "NO5-M3-EVT-01": [
+        14,
+        18,
+        7,
+        7,
+        4,
+        8,
+        10,
+        0,
+        0,
+        15,
+        3,
+        1
+      ],
+      "NO1-M8-BKP-01": [
+        4,
+        7,
+        3,
+        2,
+        2,
+        3,
+        4,
+        0,
+        0,
+        6,
+        1
+      ]
+    },
+    "2026-11-08": {
+      "NO2-M7-BKE-01": [
+        19,
+        26,
+        16,
+        8,
+        2,
+        15,
+        9,
+        2,
+        0,
+        23,
+        3,
+        4
+      ],
+      "NO5-M3-EVT-01": [
+        15,
+        28,
+        13,
+        5,
+        10,
+        8,
+        18,
+        2,
+        0,
+        23,
+        5
+      ],
+      "NO1-M8-BKP-01": [
+        4,
+        8,
+        6,
+        2,
+        0,
+        1,
+        7,
+        0,
+        0,
+        7,
+        1
+      ]
+    },
+    "2026-11-07": {
+      "NO5-M3-EVT-01": [
+        18,
+        31,
+        20,
+        7,
+        4,
+        19,
+        10,
+        2,
+        0,
+        27,
+        4
+      ],
+      "NO2-M7-BKE-01": [
+        10,
+        15,
+        8,
+        6,
+        1,
+        5,
+        10,
+        0,
+        0,
+        14,
+        1
+      ],
+      "NO1-M8-BKP-01": [
+        14,
+        33,
+        23,
+        1,
+        9,
+        18,
+        8,
+        7,
+        0,
+        28,
+        5,
+        1
+      ]
+    },
+    "2026-11-06": {
+      "NO5-M3-EVT-01": [
+        9,
+        21,
+        14,
+        4,
+        3,
+        5,
+        16,
+        0,
+        0,
+        19,
+        2,
+        1
+      ],
+      "NO2-M7-BKE-01": [
+        7,
+        12,
+        9,
+        0,
+        3,
+        9,
+        3,
+        0,
+        0,
+        9,
+        3
+      ],
+      "NO1-M8-BKP-01": [
+        5,
+        8,
+        7,
+        0,
+        1,
+        6,
+        2,
+        0,
+        0,
+        7,
+        1,
+        2
+      ]
+    },
+    "2026-11-05": {
+      "NO2-M7-BKE-01": [
+        10,
+        15,
+        10,
+        5,
+        0,
+        12,
+        3,
+        0,
+        0,
+        13,
+        2,
+        3
+      ],
+      "NO5-M3-EVT-01": [
+        5,
+        8,
+        5,
+        0,
+        3,
+        7,
+        0,
+        1,
+        0,
+        7,
+        1
+      ],
+      "NO1-M8-BKP-01": [
+        8,
+        13,
+        5,
+        3,
+        5,
+        8,
+        5,
+        0,
+        0,
+        11,
+        2
+      ]
+    },
+    "2026-11-04": {
+      "NO5-M3-EVT-01": [
+        12,
+        34,
+        31,
+        3,
+        0,
+        22,
+        2,
+        10,
+        0,
+        29,
+        5
+      ],
+      "NO2-M7-BKE-01": [
+        10,
+        16,
+        11,
+        2,
+        3,
+        13,
+        1,
+        2,
+        0,
+        15,
+        1,
+        2
+      ],
+      "NO1-M8-BKP-01": [
+        3,
+        6,
+        4,
+        0,
+        2,
+        5,
+        1,
+        0,
+        0,
+        6,
+        0
+      ]
+    },
+    "2026-11-03": {
+      "NO5-M3-EVT-01": [
+        3,
+        7,
+        5,
+        1,
+        1,
+        5,
+        2,
+        0,
+        0,
+        5,
+        2
+      ],
+      "NO1-M8-BKP-01": [
+        5,
+        7,
+        4,
+        2,
+        1,
+        4,
+        3,
+        0,
+        0,
+        7,
+        0
+      ],
+      "NO2-M7-BKE-01": [
+        2,
+        3,
+        2,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        3,
+        0
+      ]
+    },
+    "2026-11-02": {
+      "NO2-M7-BKE-01": [
+        10,
+        12,
+        5,
+        6,
+        1,
+        8,
+        4,
+        0,
+        0,
+        12,
+        0
+      ],
+      "NO5-M3-EVT-01": [
+        6,
+        15,
+        13,
+        2,
+        0,
+        10,
+        5,
+        0,
+        0,
+        13,
+        2
+      ],
+      "NO1-M8-BKP-01": [
+        2,
+        10,
+        6,
+        1,
+        3,
+        7,
+        3,
+        0,
+        0,
+        8,
+        2
+      ]
+    },
+    "2026-11-01": {
+      "NO1-M8-BKP-01": [
+        4,
+        4,
+        0,
+        3,
+        1,
+        1,
+        3,
+        0,
+        0,
+        4,
+        0,
+        3
+      ]
     }
   },
   "topQuestionsByMonth": {
@@ -21948,6 +22947,68 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "你好",
         "Misc",
         11
+      ]
+    ],
+    "2026-11": [
+      [
+        "quick reply: Coffee or Tea",
+        "Quick Reply",
+        68
+      ],
+      [
+        "quick reply: promotion",
+        "Quick Reply",
+        55
+      ],
+      [
+        "quick reply: Directory",
+        "Quick Reply",
+        29
+      ],
+      [
+        "quick reply: MCard",
+        "Quick Reply",
+        27
+      ],
+      [
+        "สวัสดี",
+        "Misc",
+        20
+      ],
+      [
+        "quick reply: Special Privilege",
+        "Quick Reply",
+        16
+      ],
+      [
+        "Special Privilege",
+        "Promotions",
+        14
+      ],
+      [
+        "hello",
+        "Misc",
+        14
+      ],
+      [
+        "สวัสดีครับ",
+        "Misc",
+        10
+      ],
+      [
+        "你好",
+        "Misc",
+        8
+      ],
+      [
+        "Hello",
+        "Misc",
+        7
+      ],
+      [
+        "Directory",
+        "Map and Navigation",
+        7
       ]
     ]
   },
@@ -25674,6 +26735,194 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           4
         ]
       ]
+    },
+    "2026-11": {
+      "NO2-M7-BKE-01": [
+        [
+          "quick reply: Coffee or Tea",
+          "Quick Reply",
+          33
+        ],
+        [
+          "quick reply: promotion",
+          "Quick Reply",
+          33
+        ],
+        [
+          "quick reply: MCard",
+          "Quick Reply",
+          17
+        ],
+        [
+          "quick reply: Directory",
+          "Quick Reply",
+          11
+        ],
+        [
+          "สวัสดี",
+          "Misc",
+          11
+        ],
+        [
+          "Special Privilege",
+          "Promotions",
+          9
+        ],
+        [
+          "quick reply: Special Privilege",
+          "Quick Reply",
+          7
+        ],
+        [
+          "hello",
+          "Misc",
+          7
+        ],
+        [
+          "你好",
+          "Misc",
+          6
+        ],
+        [
+          "Directory",
+          "Map and Navigation",
+          5
+        ],
+        [
+          "สวัสดีครับ",
+          "Misc",
+          5
+        ],
+        [
+          "สวัสดีค่ะ",
+          "Misc",
+          3
+        ]
+      ],
+      "NO5-M3-EVT-01": [
+        [
+          "quick reply: Coffee or Tea",
+          "Quick Reply",
+          25
+        ],
+        [
+          "quick reply: promotion",
+          "Quick Reply",
+          14
+        ],
+        [
+          "quick reply: Directory",
+          "Quick Reply",
+          10
+        ],
+        [
+          "quick reply: Special Privilege",
+          "Quick Reply",
+          6
+        ],
+        [
+          "quick reply: MCard",
+          "Quick Reply",
+          5
+        ],
+        [
+          "hello",
+          "Misc",
+          5
+        ],
+        [
+          "สวัสดี",
+          "Misc",
+          5
+        ],
+        [
+          "สวัสดีครับ",
+          "Misc",
+          4
+        ],
+        [
+          "Hello",
+          "Misc",
+          4
+        ],
+        [
+          "ฮัลโหล",
+          "Misc",
+          4
+        ],
+        [
+          "quick reply: Oh! Juice Buy 1 Get 1 Free with M Point",
+          "Quick Reply",
+          2
+        ],
+        [
+          "are you excited for Christmas",
+          "Misc",
+          2
+        ]
+      ],
+      "NO1-M8-BKP-01": [
+        [
+          "quick reply: Coffee or Tea",
+          "Quick Reply",
+          10
+        ],
+        [
+          "quick reply: Directory",
+          "Quick Reply",
+          8
+        ],
+        [
+          "quick reply: promotion",
+          "Quick Reply",
+          8
+        ],
+        [
+          "quick reply: MCard",
+          "Quick Reply",
+          5
+        ],
+        [
+          "สวัสดี",
+          "Misc",
+          4
+        ],
+        [
+          "Special Privilege",
+          "Promotions",
+          3
+        ],
+        [
+          "quick reply: Special Privilege",
+          "Quick Reply",
+          3
+        ],
+        [
+          "Coffee or Tea",
+          "Products & Services",
+          2
+        ],
+        [
+          "hello",
+          "Misc",
+          2
+        ],
+        [
+          "คลิป",
+          "TranscriptionError",
+          2
+        ],
+        [
+          "I am not",
+          "TranscriptionError",
+          2
+        ],
+        [
+          "ใส่ถ่านนาฬิกาไหม",
+          "Products & Services",
+          1
+        ]
+      ]
     }
   },
   "hourlyByAssetByMonth": {
@@ -28924,6 +30173,190 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           33
         ]
       ]
+    },
+    "2026-11": {
+      "NO2-M7-BKE-01": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          12,
+          28
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          15,
+          22
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          17,
+          33
+        ],
+        [
+          18,
+          37
+        ],
+        [
+          19,
+          46
+        ],
+        [
+          20,
+          76
+        ],
+        [
+          21,
+          49
+        ],
+        [
+          22,
+          6
+        ],
+        [
+          23,
+          7
+        ]
+      ],
+      "NO5-M3-EVT-01": [
+        [
+          10,
+          8
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          14,
+          25
+        ],
+        [
+          15,
+          26
+        ],
+        [
+          16,
+          33
+        ],
+        [
+          17,
+          48
+        ],
+        [
+          18,
+          26
+        ],
+        [
+          19,
+          45
+        ],
+        [
+          20,
+          40
+        ],
+        [
+          21,
+          66
+        ]
+      ],
+      "NO1-M8-BKP-01": [
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          49
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          17,
+          25
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          13
+        ],
+        [
+          20,
+          38
+        ],
+        [
+          21,
+          9
+        ]
+      ]
     }
   },
   "weekdayByAssetByMonth": {
@@ -30754,6 +32187,98 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           61
         ]
       ]
+    },
+    "2026-11": {
+      "NO2-M7-BKE-01": [
+        [
+          "Mon",
+          65
+        ],
+        [
+          "Tue",
+          51
+        ],
+        [
+          "Wed",
+          51
+        ],
+        [
+          "Thu",
+          43
+        ],
+        [
+          "Fri",
+          39
+        ],
+        [
+          "Sat",
+          81
+        ],
+        [
+          "Sun",
+          67
+        ]
+      ],
+      "NO5-M3-EVT-01": [
+        [
+          "Mon",
+          55
+        ],
+        [
+          "Tue",
+          26
+        ],
+        [
+          "Wed",
+          60
+        ],
+        [
+          "Thu",
+          19
+        ],
+        [
+          "Fri",
+          37
+        ],
+        [
+          "Sat",
+          69
+        ],
+        [
+          "Sun",
+          78
+        ]
+      ],
+      "NO1-M8-BKP-01": [
+        [
+          "Mon",
+          20
+        ],
+        [
+          "Tue",
+          16
+        ],
+        [
+          "Wed",
+          32
+        ],
+        [
+          "Thu",
+          33
+        ],
+        [
+          "Fri",
+          29
+        ],
+        [
+          "Sat",
+          36
+        ],
+        [
+          "Sun",
+          33
+        ]
+      ]
     }
   },
   "topicSummaryByMonth": {
@@ -31844,6 +33369,83 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         1,
         0
       ]
+    ],
+    "2026-11": [
+      [
+        "Misc",
+        260,
+        28
+      ],
+      [
+        "Quick Reply",
+        210,
+        22
+      ],
+      [
+        "Shop Specific",
+        107,
+        11
+      ],
+      [
+        "Facilities",
+        75,
+        8
+      ],
+      [
+        "TranscriptionError",
+        64,
+        7
+      ],
+      [
+        "Map and Navigation",
+        56,
+        6
+      ],
+      [
+        "Products & Services",
+        53,
+        6
+      ],
+      [
+        "Promotions",
+        43,
+        5
+      ],
+      [
+        "Out of Scope",
+        28,
+        3
+      ],
+      [
+        "Attraction",
+        14,
+        1
+      ],
+      [
+        "Recommendation",
+        10,
+        1
+      ],
+      [
+        "Banner",
+        8,
+        1
+      ],
+      [
+        "Feedback",
+        7,
+        1
+      ],
+      [
+        "Events",
+        4,
+        0
+      ],
+      [
+        "Uncategorized",
+        1,
+        0
+      ]
     ]
   },
   "brandSummaryByMonth": {
@@ -32316,6 +33918,32 @@ window.__PERFORMANCE_REPORT_DATA__ = {
       ],
       [
         "McDonald's",
+        1
+      ]
+    ],
+    "2026-11": [
+      [
+        "M Card",
+        44
+      ],
+      [
+        "Starbucks",
+        5
+      ],
+      [
+        "McDonald's",
+        5
+      ],
+      [
+        "Gourmet Market",
+        2
+      ],
+      [
+        "Uniqlo",
+        1
+      ],
+      [
+        "Power Mall",
         1
       ]
     ]
@@ -35528,6 +37156,186 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           1
         ]
       ]
+    },
+    "2026-11": {
+      "NO2-M7-BKE-01": [
+        [
+          "Quick Reply",
+          107
+        ],
+        [
+          "Misc",
+          104
+        ],
+        [
+          "Shop Specific",
+          48
+        ],
+        [
+          "Map and Navigation",
+          27
+        ],
+        [
+          "Promotions",
+          22
+        ],
+        [
+          "Facilities",
+          21
+        ],
+        [
+          "TranscriptionError",
+          21
+        ],
+        [
+          "Products & Services",
+          18
+        ],
+        [
+          "Out of Scope",
+          9
+        ],
+        [
+          "Recommendation",
+          6
+        ],
+        [
+          "Attraction",
+          6
+        ],
+        [
+          "Banner",
+          4
+        ],
+        [
+          "Feedback",
+          2
+        ],
+        [
+          "Uncategorized",
+          1
+        ],
+        [
+          "Events",
+          1
+        ]
+      ],
+      "NO5-M3-EVT-01": [
+        [
+          "Misc",
+          99
+        ],
+        [
+          "Quick Reply",
+          65
+        ],
+        [
+          "Shop Specific",
+          42
+        ],
+        [
+          "Facilities",
+          36
+        ],
+        [
+          "TranscriptionError",
+          23
+        ],
+        [
+          "Products & Services",
+          20
+        ],
+        [
+          "Map and Navigation",
+          19
+        ],
+        [
+          "Out of Scope",
+          13
+        ],
+        [
+          "Promotions",
+          13
+        ],
+        [
+          "Attraction",
+          6
+        ],
+        [
+          "Feedback",
+          3
+        ],
+        [
+          "Recommendation",
+          2
+        ],
+        [
+          "Banner",
+          2
+        ],
+        [
+          "Events",
+          1
+        ]
+      ],
+      "NO1-M8-BKP-01": [
+        [
+          "Misc",
+          57
+        ],
+        [
+          "Quick Reply",
+          38
+        ],
+        [
+          "TranscriptionError",
+          20
+        ],
+        [
+          "Facilities",
+          18
+        ],
+        [
+          "Shop Specific",
+          17
+        ],
+        [
+          "Products & Services",
+          15
+        ],
+        [
+          "Map and Navigation",
+          10
+        ],
+        [
+          "Promotions",
+          8
+        ],
+        [
+          "Out of Scope",
+          6
+        ],
+        [
+          "Feedback",
+          2
+        ],
+        [
+          "Events",
+          2
+        ],
+        [
+          "Recommendation",
+          2
+        ],
+        [
+          "Attraction",
+          2
+        ],
+        [
+          "Banner",
+          2
+        ]
+      ]
     }
   },
   "brandByAssetByMonth": {
@@ -36801,6 +38609,58 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           1
         ]
       ]
+    },
+    "2026-11": {
+      "NO2-M7-BKE-01": [
+        [
+          "M Card",
+          25
+        ],
+        [
+          "Starbucks",
+          2
+        ],
+        [
+          "McDonald's",
+          2
+        ]
+      ],
+      "NO5-M3-EVT-01": [
+        [
+          "M Card",
+          11
+        ],
+        [
+          "McDonald's",
+          3
+        ],
+        [
+          "Gourmet Market",
+          2
+        ],
+        [
+          "Starbucks",
+          2
+        ],
+        [
+          "Uniqlo",
+          1
+        ],
+        [
+          "Power Mall",
+          1
+        ]
+      ],
+      "NO1-M8-BKP-01": [
+        [
+          "M Card",
+          8
+        ],
+        [
+          "Starbucks",
+          1
+        ]
+      ]
     }
   },
   "eventHistory": [
@@ -36950,89 +38810,89 @@ window.__PERFORMANCE_REPORT_DATA__ = {
   ],
   "accuracyReview": {
     "label": "Full-history question review",
-    "total": 23718,
-    "sessions": 13271,
+    "total": 24658,
+    "sessions": 13814,
     "dateStart": "2025-09-01",
-    "dateEnd": "2026-10-31",
-    "apologyRate": 15.637912134244033,
-    "transcriptionRate": 7.2012817269584275,
-    "outOfScopeRate": 2.2303735559490683,
-    "cleanRate": 79.0496669196391,
+    "dateEnd": "2026-11-25",
+    "apologyRate": 15.500040554789521,
+    "transcriptionRate": 7.186308703057831,
+    "outOfScopeRate": 2.258901776299781,
+    "cleanRate": 79.13861627058155,
     "inputMix": {
-      "Voice": 12552,
-      "Quick Reply": 7969,
-      "Text": 3197
+      "Voice": 13138,
+      "Quick Reply": 8179,
+      "Text": 3341
     },
     "langMix": {
-      "en-US": 10036,
-      "th-TH": 13420,
-      "zh-CN": 262
+      "en-US": 10410,
+      "th-TH": 13929,
+      "zh-CN": 319
     },
     "categories": [
       {
         "category": "Misc",
-        "count": 5025,
-        "apology": 876
+        "count": 5285,
+        "apology": 896
       },
       {
         "category": "Quick Reply",
-        "count": 4738,
+        "count": 4948,
         "apology": 13
       },
       {
         "category": "Map and Navigation",
-        "count": 3133,
-        "apology": 483
+        "count": 3189,
+        "apology": 498
       },
       {
         "category": "Shop Specific",
-        "count": 2466,
-        "apology": 580
+        "count": 2573,
+        "apology": 598
       },
       {
         "category": "Promotions",
-        "count": 2067,
-        "apology": 123
+        "count": 2110,
+        "apology": 131
       },
       {
         "category": "TranscriptionError",
-        "count": 1708,
-        "apology": 769
+        "count": 1772,
+        "apology": 788
       },
       {
         "category": "Facilities",
-        "count": 1072,
-        "apology": 222
+        "count": 1147,
+        "apology": 230
       },
       {
         "category": "Products & Services",
-        "count": 843,
-        "apology": 109
+        "count": 896,
+        "apology": 117
       },
       {
         "category": "Events",
-        "count": 645,
+        "count": 649,
         "apology": 84
       },
       {
         "category": "Recommendation",
-        "count": 628,
+        "count": 638,
         "apology": 95
       },
       {
         "category": "Out of Scope",
-        "count": 529,
-        "apology": 208
+        "count": 557,
+        "apology": 219
       },
       {
         "category": "Attraction",
-        "count": 237,
-        "apology": 62
+        "count": 251,
+        "apology": 64
       },
       {
         "category": "Feedback",
-        "count": 220,
-        "apology": 56
+        "count": 227,
+        "apology": 60
       },
       {
         "category": "Greeting & Chit-chat",
@@ -37041,7 +38901,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
       },
       {
         "category": "Uncategorized",
-        "count": 136,
+        "count": 137,
         "apology": 0
       },
       {
@@ -37050,14 +38910,14 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "apology": 6
       },
       {
+        "category": "Banner",
+        "count": 22,
+        "apology": 0
+      },
+      {
         "category": "10. Recommendation",
         "count": 15,
         "apology": 1
-      },
-      {
-        "category": "Banner",
-        "count": 14,
-        "apology": 0
       },
       {
         "category": "recommendation",
@@ -37111,7 +38971,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
       }
     ],
     "rowsDateStart": "2025-09-01",
-    "rowsDateEnd": "2026-10-31",
+    "rowsDateEnd": "2026-11-25",
     "rows": [
       {
         "question": "go *** yourself",
@@ -298010,12 +299870,10352 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "input": "Quick Reply",
         "machine": "NO1-M8-BKP-01",
         "time": "2026-10-01T18:30:06.852+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-25T21:28:45.577+07:00"
+      },
+      {
+        "question": "port",
+        "answer": "If you are looking for parking, the shopping center has several parking zones.We recommend observing the Parking Zone signs and noting your zone number before entering.",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-25T15:49:01.976+07:00"
+      },
+      {
+        "question": "where can",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-25T15:48:46.498+07:00"
+      },
+      {
+        "question": "where is the theater",
+        "answer": "Bangkapi Cineplex is located on **Floor 3**.",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-25T12:51:22.813+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-25T02:44:01.979+07:00"
+      },
+      {
+        "question": "give me water",
+        "answer": "You can get Purra mineral water at the **Soft Drink** counter in the Food Court on Ground (G) Floor. You can also redeem 1 M Point to get a free bottle of Purra mineral water when you purchase one set of Purra mineral water and ice at regul…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-25T01:12:43.606+07:00"
+      },
+      {
+        "question": "กินโยเกิร์ตป่ะ",
+        "answer": "ใน The Mall Lifestore Bangkapi มีร้านโยเกิร์ตหลายร้านค่ะ เช่น YOGURUTO และ YOPPA YOGURT อยู่ที่ชั้น 2 และ 3 ส่วน Yoba's Specialty Greek Yogurt และ Yole อยู่ที่ชั้น G ค่ะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T21:33:09.591+07:00"
+      },
+      {
+        "question": "ลิฟต์ ลิฟต์ที่จอดรถนอกห้าง",
+        "answer": "ลิฟต์มีให้บริการทุกชั้นในศูนย์การค้าค่ะ โดยบนชั้น M จะตั้งอยู่บริเวณใกล้กับร้าน Gentlewoman และร้าน Muji ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T21:31:18.654+07:00"
+      },
+      {
+        "question": "หารีสอร์ทนอกห้าง",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ รีสอร์ทนอกห้าง ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Out of Scope",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T21:31:04.415+07:00"
+      },
+      {
+        "question": "how about Ford truck",
+        "answer": "I'm sorry, I couldn't find information about that. If I misunderstood your question, please ask again.",
+        "category": "Products & Services",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T20:49:56.227+07:00"
+      },
+      {
+        "question": "hello how can I get the lunch",
+        "answer": "You can enjoy lunch at several dining options here! - **Food Court** on Floor 3 - **PEPPER LUNCH** on Floor 3 - **MCDONALD'S** on Floor G - **SIZZLER** on Floor 3",
+        "category": "Recommendation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T20:49:36.468+07:00"
+      },
+      {
+        "question": "Hello, where is the food?",
+        "answer": "餐厅在3层，比如ZEN RESTAURANT、SUSHI SEKI、 HUA SENG HONG和ON THE TABLE。还有什么可以帮您？",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-24T20:08:14.099+07:00"
+      },
+      {
+        "question": "โอเคค่ะ แล้วอยากทราบว่าอยากกินพิซซ่าค่ะ มีร้านไหนแนะนำบ้าง",
+        "answer": "ร้านพิซซ่าที่แนะนำมี THE PIZZA COMPANY อยู่ที่ชั้น G และ LA PIZZA FAHANA อยู่ที่ชั้น 3 ของ The Mall Lifestore Bangkapi ค่ะ",
+        "category": "Recommendation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-24T20:04:56.856+07:00"
+      },
+      {
+        "question": "อยากทราบว่า LOVE PLAYBOY อยู่ตรงไหนคะ",
+        "answer": "ร้าน PLAYBOY อยู่ที่ The Mall Lifestore Bangkapi ชั้น 1 และชั้น M ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-24T20:04:30.700+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T15:30:39.430+07:00"
+      },
+      {
+        "question": "SUNNIES",
+        "answer": "SUNNIES is located on **Floor G** at The Mall Lifestore Bangkapi.",
+        "category": "Uncategorized",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T15:11:59.245+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T13:26:59.065+07:00"
+      },
+      {
+        "question": "กาแฟ",
+        "answer": "สำหรับร้านกาแฟมีให้บริการหลายร้านเลยค่ะ- **1:2 (ONE TO TWO COFFEE)** อยู่ชั้น G ค่ะ- **PACAMARA COFFEE ROASTERS** อยู่ชั้น G ค่ะ- **STARBUCKS** มีที่ชั้น G, ชั้น M และชั้น 3 ค่ะ- **Cafe Amazon** อยู่ชั้น G ค่ะมีร้านไหนที่อยากดูข้อมูลเพิ่มเต…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T12:41:08.953+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T12:40:34.304+07:00"
+      },
+      {
+        "question": "จุด loading",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ จุด loading ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T12:02:34.072+07:00"
+      },
+      {
+        "question": "ดิ้ง",
+        "answer": "สวัสดีค่ะ มีอะไรให้ M-Agent ช่วยเหลือเกี่ยวกับร้านค้าหรือบริการในเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ สอบถามเข้ามาได้เลยนะคะ",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T12:02:18.425+07:00"
+      },
+      {
+        "question": "พิจิตร",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ พิจิตร ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-24T12:00:08.750+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-23T22:05:17.417+07:00"
+      },
+      {
+        "question": "door",
+        "answer": "I'm here to help! What would you like to know about The Mall Bangkapi?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-23T21:36:55.268+07:00"
+      },
+      {
+        "question": "I think you are never exist.",
+        "answer": "Oh, I am definitely here and ready to help you! I'm M-Agent, and I'm right here at the Information Counter to assist you with anything you need today.",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T21:18:32.353+07:00"
+      },
+      {
+        "question": "7799 h",
+        "answer": "很抱歉，我没有找到相关信息。如果我理解错了您的问题，请再问一次。",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T21:17:59.536+07:00"
+      },
+      {
+        "question": "ร้านเหรอ",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-23T21:16:33.965+07:00"
+      },
+      {
+        "question": "ขอบคุณครับ",
+        "answer": "ยินดีค่ะ มีอะไรให้ช่วยอีกไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-23T20:28:36.923+07:00"
+      },
+      {
+        "question": "Flying Tiger อยู่ที่ไหน",
+        "answer": "ร้าน **FLYING TIGER** ตั้งอยู่บนชั้น **G** ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-23T20:28:19.105+07:00"
+      },
+      {
+        "question": "3099",
+        "answer": "You can visit **Frozen** on floor 2 for kids' apparel, baby products, and character merchandise.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T19:48:24.118+07:00"
+      },
+      {
+        "question": "I want to see Frozen",
+        "answer": "You can visit **Frozen** on floor 2 for kids' apparel, baby products, and character merchandise.",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T19:48:03.442+07:00"
+      },
+      {
+        "question": "quick reply: Oh! Juice Buy 1 Get 1 Free with M Point",
+        "answer": "โปรโมชัน **Friday Free Day** ที่ร้าน Oh! Juice สามารถใช้ 1 M Point แลกรับสิทธิ์ Buy 1 Get 1 Free สำหรับเครื่องดื่มได้ค่ะสามารถกดรับสิทธิ์ผ่าน M Card Application ได้ทุกวันศุกร์ ตั้งแต่เวลา 10:00 น. โดยโปรโมชันนี้มีถึงวันที่ 25 ธันวาคม 2026 ค…",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T19:43:36.994+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T19:05:36.286+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-23T18:33:29.260+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-23T18:20:37.021+07:00"
+      },
+      {
+        "question": "I would love to talk to male assistant.",
+        "answer": "I'm M-Agent, the assistant here at the Information Counter! How can I help you today?",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T17:27:56.021+07:00"
+      },
+      {
+        "question": "nothing thank you",
+        "answer": "You're very welcome! Have a wonderful day!",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T17:27:32.023+07:00"
+      },
+      {
+        "question": "how are you today",
+        "answer": "I'm doing well, thanks for asking! I'm here to help you. What can I assist with?",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T17:27:20.223+07:00"
+      },
+      {
+        "question": "baby",
+        "answer": "We have several options for baby products and facilities on Floor 2 and Floor 3! Here are a few options available on Floor 2: - **Baby&Co.** on Floor 2 - **Disney Baby** on Floor 2 - **Papa** on Floor 2, Kids' Planet zone - **Iflin Baby** o…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T17:26:59.023+07:00"
+      },
+      {
+        "question": "good afternoon",
+        "answer": "Good afternoon! I'm here to help you. What can I assist with today?",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T17:26:40.144+07:00"
+      },
+      {
+        "question": "what's 1 + 1",
+        "answer": "I'm sorry, I couldn't find information about that. If I misunderstood your question, please ask again.",
+        "category": "Out of Scope",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-23T17:14:04.268+07:00"
+      },
+      {
+        "question": "my phone that's why",
+        "answer": "I'm here to help! What would you like to know about The Mall Bangkapi?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-23T17:13:47.320+07:00"
+      },
+      {
+        "question": "one to",
+        "answer": "1:2 (ONE TO TWO COFFEE) is located on floor G.",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T16:23:20.270+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T16:23:04.325+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T13:12:16.581+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T13:11:48.062+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-23T13:10:57.622+07:00"
+      },
+      {
+        "question": "ร้านคลังจะกินชาเย็นทุกวันอยู่ไหนครับ",
+        "answer": "ร้าน **Everyday Thai Tea** ตั้งอยู่ที่ชั้น **G** ค่ะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-23T12:22:21.522+07:00"
+      },
+      {
+        "question": "What is Swensen?",
+        "answer": "Swensen's is a popular ice cream parlor and restaurant that offers a wide variety of ice cream sundaes, desserts, meals, and beverages. Is there anything specific you would like to know about it?",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T21:03:48.980+07:00"
+      },
+      {
+        "question": "What is Swensen?",
+        "answer": "SWENSEN'S is a popular ice cream parlor and restaurant. It offers a variety of desserts, ice cream, meals, and beverages.",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T21:03:40.627+07:00"
+      },
+      {
+        "question": "But what is Swensen by the way?",
+        "answer": "Swensen's is a popular ice cream parlor and restaurant. It offers a variety of desserts, ice cream, meals, and beverages.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T21:03:30.623+07:00"
+      },
+      {
+        "question": "Sorry, I meant I meant Swensen's.",
+        "answer": "Swensen's is located on the **Ground Floor** and **Floor 3** of The Mall Lifestore Bangkapi. It offers ice cream, desserts, and meals.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T21:03:16.774+07:00"
+      },
+      {
+        "question": "I miss the Venson",
+        "answer": "Venson is located on **Floor 1** of The Mall Lifestore Bangkapi. It offers sports equipment, athletic apparel, and sporting goods.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T21:03:07.857+07:00"
+      },
+      {
+        "question": "Venson's",
+        "answer": "Venson is located on **Floor 1** of The Mall Lifestore Bangkapi. It offers sports equipment, athletic apparel, and sporting goods.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T21:02:56.924+07:00"
+      },
+      {
+        "question": "What would you recommend for the best popcorn?",
+        "answer": "You can get free popcorn at the **Popcorn Station** located by MAJOR Cineplex at The Mall Lifestore Bangkapi!Cardholders of Bangkok Bank M Visa, UOB, AEON, ttb, Krungsri Credit Card, and Muang Thai Life Assurance can enjoy limited daily pri…",
+        "category": "Recommendation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T20:39:05.038+07:00"
+      },
+      {
+        "question": "Hello",
+        "answer": "Hello! I'm happy to help you. What can I assist with today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T20:38:52.655+07:00"
+      },
+      {
+        "question": "Hello.",
+        "answer": "Hello! I'm happy to help you. What can I assist with today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T20:38:46.450+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T20:21:48.676+07:00"
+      },
+      {
+        "question": "เดินทางไปรังสิตด้วยการเดินได้ไหม",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ การเดินทางไปรังสิตด้วยการเดิน ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T20:14:05.996+07:00"
+      },
+      {
+        "question": "ห้างปิดกี่ทุ่ม",
+        "answer": "เวลาทำการของเดอะมอลล์ ไลฟ์สโตร์ มีดังนี้ค่ะ - วันอาทิตย์–วันพฤหัสบดี เปิด **10:00 - 21:00** น. - วันศุกร์ วันเสาร์ และวันหยุดนักขัตฤกษ์ เปิด **10:00 - 22:00** น. ส่วน Gourmet Market เปิด **10:00 - 22:00** น. ทุกวันค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T20:13:45.162+07:00"
+      },
+      {
+        "question": "134",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ 134 ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T20:02:56.163+07:00"
+      },
+      {
+        "question": "2123234",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับคำถามของคุณ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T20:02:41.212+07:00"
+      },
+      {
+        "question": "MCard",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T20:02:16.019+07:00"
+      },
+      {
+        "question": "Directory",
+        "answer": "",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T19:24:30.514+07:00"
+      },
+      {
+        "question": "promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T18:59:10.399+07:00"
+      },
+      {
+        "question": "หาร้านกาแฟ Amazon ให้หน่อยว่าอยู่ชั้นไหนใน The Mall บางกะปิ",
+        "answer": "ร้าน CAFE AMAZON อยู่ที่ The Mall Lifestore Bangkapi ชั้น 2 และมีอีกสาขาที่ชั้น G ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T18:29:34.301+07:00"
+      },
+      {
+        "question": "Moshi Moshi and Miniso?",
+        "answer": "MOSHI MOSHI is located on **Floor 1**. MINISO is located on **Floor M** and **Floor 2**.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T18:04:32.859+07:00"
+      },
+      {
+        "question": "Yoguruto?",
+        "answer": "YOGURUTO is located on **Floor 2**. It serves food and beverages.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T18:04:10.659+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "Hello! I'm doing well, thanks for asking! I'm here to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T17:55:26.587+07:00"
+      },
+      {
+        "question": "are you excited for Christmas",
+        "answer": "I'm very excited for Christmas! It's such a wonderful time of year to celebrate and enjoy the festive atmosphere. How can I help you today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T17:54:51.396+07:00"
+      },
+      {
+        "question": "are you excited for Christmas",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T17:54:45.186+07:00"
+      },
+      {
+        "question": "Do you know Beard Papa's?",
+        "answer": "Beard Papa's is on Floor G in The Mall Lifestore Bangkapi, and also on the Ground Floor. Would you like anything else?",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T17:54:03.561+07:00"
+      },
+      {
+        "question": "Do you know Lord Beryl Tea?",
+        "answer": "I'm sorry, I don't have Lord Beryl Tea in my information. There are tea shops like Everyday Thai Tea on Floor G and NOSE TEA on Floor 1 I can share instead.",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T17:53:55.034+07:00"
+      },
+      {
+        "question": "Hey, do you know where it is?",
+        "answer": "I'm sorry, I'm not sure which place you mean. Could you let me know what you're looking for?",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T17:53:42.322+07:00"
+      },
+      {
+        "question": "Hey, do you know Rarity?",
+        "answer": "I'm sorry, I don't have information about that. Is there anything I can help you with, like our current promotions?",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T17:53:35.123+07:00"
+      },
+      {
+        "question": "ฉันสวยไหม",
+        "answer": "คุณสวยและมีเสน่ห์มาก ๆ เลยค่ะ! วันนี้มีอะไรให้ฉันช่วยเหลือเพิ่มเติมไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T17:28:28.447+07:00"
+      },
+      {
+        "question": "where is sigma",
+        "answer": "I'm sorry, I couldn't find information about that. If I misunderstood your question, please ask again.",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T17:28:12.942+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T17:27:29.222+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T17:20:51.574+07:00"
+      },
+      {
+        "question": "Platinum MCard",
+        "answer": "สมาชิกบัตร **Platinum M Card** จะได้รับส่วนลด 5–10% สำหรับสินค้าราคาปกติที่ห้างสรรพสินค้าในเครือเดอะมอลล์ กรุ๊ป, Power Mall และ Gourmet Market ค่ะ นอกจากนี้ ยังได้รับบริการสุดพิเศษ เช่น ที่จอดรถพิเศษ การสำรองที่จอดรถล่วงหน้าผ่าน M Card Appl…",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T17:18:11.995+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T17:17:45.159+07:00"
+      },
+      {
+        "question": "ใส่ถ่านนาฬิกาไหม",
+        "answer": "หากต้องการบริการเกี่ยวกับนาฬิกา สามารถติดต่อได้ที่ร้าน **GMT Watch Maison** อยู่ที่ชั้น M ค่ะทางร้านมีบริการซ่อมแซมและดูแลรักษานาฬิกาค่ะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-22T17:13:47.465+07:00"
+      },
+      {
+        "question": "Where is Gourmet Market?",
+        "answer": "Gourmet Market is located on the **G Floor** of The Mall Lifestore Bangkapi.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T16:09:00.335+07:00"
+      },
+      {
+        "question": "aloha",
+        "answer": "Aloha! I'm doing great and happy to help you today. What can I assist you with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T16:08:43.184+07:00"
+      },
+      {
+        "question": "Where is Eat Am Are?",
+        "answer": "Sorry, I couldn’t find any information about Eat Am Are. However, I found information about **FAM TIME STEAK AND PASTA** on Floor M. Would you like to know more about FAM TIME STEAK AND PASTA?",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T16:08:08.097+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T16:07:44.305+07:00"
+      },
+      {
+        "question": "ทำไมเดอะมอลล์บางกะปิ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ ทำไมเดอะมอลล์บางกะปิ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T15:59:36.266+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยดูแลวันนี้ไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T15:59:24.063+07:00"
+      },
+      {
+        "question": "Directory",
+        "answer": "ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T15:59:18.930+07:00"
+      },
+      {
+        "question": "BATA shoe",
+        "answer": "BATA is located on **Floor 1**. It is a retailer specializing in footwear and accessories.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-22T14:55:19.275+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-22T14:55:06.330+07:00"
+      },
+      {
+        "question": "What is a Starbucks?",
+        "answer": "Starbucks is a coffee shop offering a variety of beverages and food items.You can find Starbucks located on floors **G**, **M**, and **3** at The Mall Lifestore Bangkapi.",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T14:43:29.629+07:00"
+      },
+      {
+        "question": "where is Dairy Queen",
+        "answer": "Dairy Queen is located on **Floor G** and **Floor M** at The Mall Lifestore Bangkapi.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T14:30:01.802+07:00"
+      },
+      {
+        "question": "ช่วยร้องเพลงให้หน่อย",
+        "answer": "ขออภัยค่ะ ฉันไม่สามารถร้องเพลงให้ฟังได้ค่ะ มีข้อมูลเกี่ยวกับศูนย์การค้าให้ฉันช่วยเหลือไหมคะ?",
+        "category": "Out of Scope",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T14:17:24.732+07:00"
+      },
+      {
+        "question": "คุณเป็นอะไร",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T14:17:06.787+07:00"
+      },
+      {
+        "question": "คุณเป็นใครครับ",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T14:07:07.798+07:00"
+      },
+      {
+        "question": "สวัสดีครับ",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T14:06:41.279+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard มีหลากหลายรูปแบบ สามารถคลิกดูได้ตาม Card ด้านล่าง",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T12:55:12.478+07:00"
+      },
+      {
+        "question": "อยู่ไหน",
+        "answer": "ห้องน้ำมีให้บริการทุกชั้นค่ะ - **ชั้น M** อยู่บริเวณโซนกลาง ใกล้กับ H&M และทางเข้า Gourmet Market - **ชั้น 1** อยู่ใกล้กับ Uniqlo และแผนก Shoes & Bags - **ชั้น 3** อยู่ใกล้กับโซน Bangkapi Cineplex และ Starbucks ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T12:34:12.631+07:00"
+      },
+      {
+        "question": "ห้องน้ำอยู่ไหน",
+        "answer": "ห้องน้ำมีให้บริการทุกชั้นค่ะ - **ชั้น M** อยู่บริเวณโซนกลาง ใกล้กับ H&M และทางเข้า Gourmet Market - **ชั้น 1** อยู่ใกล้กับ Uniqlo และแผนก Shoes & Bags - **ชั้น 3** อยู่ใกล้กับโซน Bangkapi Cineplex และ Starbucks ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-22T12:34:03.390+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-22T12:22:54.474+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "我们为您提供多项专属优惠活动！- **M Card** 会员在百货商店、Gourmet Market 等消费每 25 泰铢可累积 1 个 M Point，生日月份还可在 M Card 应用程序享有特别礼遇。- **AIRLINE PRIVILEGES 2026** 活动中，国际及泰国乘客出示有效登机牌及护照/身份证件即可享受专属优惠。- ** Happy Birthday to M Card Junior Club Member** 活动为 M Card Junior Clu…",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T11:19:14.772+07:00"
+      },
+      {
+        "question": "ช่วยหาหนังสือให้หน่อย",
+        "answer": "หากคุณกำลังมองหาหนังสือ ขอแนะนำร้าน **SE-ED Book Center** อยู่ที่ ชั้น **G** ค่ะนอกจากนี้ยังมีร้าน **Naiin** ตั้งอยู่ที่แผนก BeTrend ด้วยนะคะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-22T11:07:58.436+07:00"
+      },
+      {
+        "question": "ไม่เห็นมีเลย",
+        "answer": "ร้าน **AIS** ตั้งอยู่ที่ชั้น 2 ค่ะลองสังเกตบริเวณโซน IT & Electronics ดูนะคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T08:55:04.088+07:00"
+      },
+      {
+        "question": "AFO",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ AFO ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T08:54:50.893+07:00"
+      },
+      {
+        "question": "ร้าน AIS อยู่ตรงไหน",
+        "answer": "ร้าน AIS อยู่ที่ **ชั้น 2** ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T08:54:37.617+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "สามารถดูรายชื่อร้านอาหารและคาเฟ่ใน Directory หรือบนแอป M Card App ได้เลย หากหาไม่เจอสอบถามเคาน์เตอร์ประชาสัมพันธ์ได้ที่ใกล้เคียงนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-22T00:00:05.912+07:00"
+      },
+      {
+        "question": "พอดีค่ะ",
+        "answer": "มีอะไรให้ฉันช่วยเหลือเพิ่มเติมไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T21:25:53.732+07:00"
+      },
+      {
+        "question": "มีแฟนยัง",
+        "answer": "ฉันเป็นหุ่นยนต์ผู้ช่วย M-Agent ที่พร้อมดูแลและให้บริการข้อมูลกับคุณเสมอค่ะ มีอะไรให้ฉันช่วยสอบถามข้อมูลในศูนย์การค้าไหมคะ",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T21:19:25.122+07:00"
+      },
+      {
+        "question": "วิธีกิน Momo Paradise",
+        "answer": "ร้าน **MOMO PARADISE** ตั้งอยู่ที่ชั้น 3 ค่ะ ขออภัยนะคะ ฉันไม่มีข้อมูลเกี่ยวกับรายละเอียดวิธีกินของทางร้านค่ะ คุณสามารถสอบถามกับทางพนักงานที่ร้านได้เลยนะคะ",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T21:18:55.447+07:00"
+      },
+      {
+        "question": "ไหม",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยดูแลหรือสอบถามข้อมูลเพิ่มเติมไหมคะ",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T21:18:39.174+07:00"
+      },
+      {
+        "question": "เฮ้ยนี่ไงล่ะ",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยดูแลหรือสอบถามข้อมูลเพิ่มเติมได้เลยนะคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T21:18:25.886+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T21:18:17.042+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T21:17:56.408+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard มีหลากหลายรูปแบบ สามารถคลิกดูได้ตาม Card ด้านล่าง",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T21:07:50.171+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T21:01:36.961+07:00"
+      },
+      {
+        "question": "products of",
+        "answer": "I'm here to help! What specific brand or store's products are you looking for?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T20:11:17.900+07:00"
+      },
+      {
+        "question": "products of",
+        "answer": "If you can't find a product, you can ask the information desk staff or search using the Directory on the M Card App. What specific product or store are you looking for?",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T20:10:46.262+07:00"
+      },
+      {
+        "question": "where's First United States",
+        "answer": "Sorry, I couldn't find information about First United States. If you're looking for Fitness First, it's located on **Floor 3**. If I misunderstood your question, please ask again.",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T20:10:30.947+07:00"
+      },
+      {
+        "question": "no I mean not not the temperature I know you are a German word what what's your gender",
+        "answer": "I have a warm, feminine persona! I'm here to help you with anything you need around the mall. What can I assist you with today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T20:10:02.537+07:00"
+      },
+      {
+        "question": "so are you a boy or a girl",
+        "answer": "I'm M-Agent! I have a warm, friendly persona here to assist you at The Mall Bangkapi. What can I help you find today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T20:09:45.676+07:00"
+      },
+      {
+        "question": "หมาหมา",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T19:44:45.884+07:00"
+      },
+      {
+        "question": "ประเทศไทยประเทศไทยประเทศไทยประเทศไทย",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T19:43:28.238+07:00"
+      },
+      {
+        "question": "不可气",
+        "answer": "抱歉，我没太明白您的问题，能再问一次吗？",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T19:28:47.763+07:00"
+      },
+      {
+        "question": "你叫什么名字",
+        "answer": "我是您的商场助手，有什么可以帮您？",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T19:28:19.971+07:00"
+      },
+      {
+        "question": "这是什么",
+        "answer": "不好意思，我没太明白您指的是什么。能告诉我您想了解哪方面吗？",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T19:27:35.612+07:00"
+      },
+      {
+        "question": "ลดได้กี่ชั่วโมง",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ ลดได้กี่ชั่วโมง ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Promotions",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T18:50:19.126+07:00"
+      },
+      {
+        "question": "สวัสดีจ้า",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T18:49:56.050+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T18:47:28.750+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T18:45:14.135+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "您可以使用 M Card App 上的目录指南进行搜索，也可以询问咨询台的工作人员。",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T17:58:29.680+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T16:51:37.051+07:00"
+      },
+      {
+        "question": "c",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T16:36:09.492+07:00"
+      },
+      {
+        "question": "อยู่ไหน",
+        "answer": "เคาน์เตอร์ประชาสัมพันธ์อยู่ที่ชั้น M ข้างลิฟต์ค่ะ มีอะไรให้ฉันช่วยเพิ่มเติมไหมคะ?",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T16:35:18.214+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T16:35:09.281+07:00"
+      },
+      {
+        "question": "why is McDonald's",
+        "answer": "McDonald's is located on **Floor G**. Is there anything specific you would like to know about it?",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T16:28:14.720+07:00"
+      },
+      {
+        "question": "คนสวยอยู่ไหน",
+        "answer": "ฉันอยู่ที่เคาน์เตอร์ประชาสัมพันธ์ ชั้น M เดอะมอลล์ บางกะปิ ค่ะ มีอะไรให้ฉันช่วยดูแลคุณในวันนี้ไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T16:15:16.153+07:00"
+      },
+      {
+        "question": "ขนม",
+        "answer": "สำหรับร้านขนมและเบเกอรี มีให้บริการที่ชั้น G หลายร้านเลยค่ะ - **Bake A Wish** อยู่ที่ชั้น G - **Bonjour** อยู่ที่ชั้น G - **HOKKAIDO BAKED CHEESE TART** อยู่ที่ชั้น G - **Saint Etoile** อยู่ที่ชั้น G - **Pung Siam** อยู่ที่ชั้น G - **Souri*…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T16:14:54.962+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T15:52:24.701+07:00"
+      },
+      {
+        "question": "house",
+        "answer": "I'm sorry, I couldn't find information about that. If I misunderstood your question, please ask again.",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T15:38:45.504+07:00"
+      },
+      {
+        "question": "quick reply: M Card Junior Club Promotion",
+        "answer": "The M Card Junior Club offers great perks for kids, including free rides on **The Mall Smiley Train** on the 1st Floor!Members also get a 100 Baht Swensen's E-Voucher during their birth month, special point redemption discounts at Kids' Pla…",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T15:38:14.591+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T15:37:54.286+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T15:37:18.822+07:00"
+      },
+      {
+        "question": "say something",
+        "answer": "I'm here and happy to chat! What can I help you with today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T15:36:52.454+07:00"
+      },
+      {
+        "question": "Hello",
+        "answer": "Hello! I'm here to help. What can I assist you with today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T15:36:42.482+07:00"
+      },
+      {
+        "question": "Where is the Mr. Men and Little Miss promotion?",
+        "answer": "The Mr. Men Little Miss promotion is an M Card member offer running from 6 November 2026 to 10 January 2027. Our staff can share more details on how to join in.",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T15:36:23.266+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T15:35:34.994+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T15:35:17.801+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T15:34:44.571+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T15:34:06.250+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T14:00:16.762+07:00"
+      },
+      {
+        "question": "สวัสดีค่ะ",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยดูแลวันนี้ไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T13:43:35.521+07:00"
+      },
+      {
+        "question": "banner: Free Gifts for M Pet Club Members at Dogster & Catster",
+        "answer": "M Pet Club members can get a free Dogster Bite (beef tendon) or free Catster Topping when they purchase products worth 400 Baht. The offer runs from July 10 to December 31, 2026.",
+        "category": "Banner",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-21T13:31:29.691+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T12:59:44.906+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "M Card ใช้สะสมแต้มเมื่อช้อปปิงในห้างสรรพสินค้า ถัวแต้มแลกส่วนลดหรือของรางวัล และได้รับสิทธิพิเศษของสมาชิก เช่น ลดราคาและจอดรถเฉพาะสมาชิก",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T12:57:56.520+07:00"
+      },
+      {
+        "question": "ชื่ออะไรจ๊ะ",
+        "answer": "ขออภัยค่ะ ฉันชื่อ AI Concierge ค่ะ มีอะไรให้ช่วยเกี่ยวกับ The Mall Lifestore Bangkapiไหมคะ",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T11:19:03.822+07:00"
+      },
+      {
+        "question": "เรื่อง AKEMI",
+        "answer": "AKEMIอยู่ที่ The Mall Lifestore Bangkapi ชั้น 2ค่ะ มีอะไรให้ช่วยอีกไหมคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T11:18:52.458+07:00"
+      },
+      {
+        "question": "yes",
+        "answer": "I'm glad to hear that! How can I help you today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T11:00:56.758+07:00"
+      },
+      {
+        "question": "Hello, are you okay?",
+        "answer": "I'm doing well, thank you for asking! How can I help you today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-21T11:00:48.072+07:00"
+      },
+      {
+        "question": "สวัสดีครับ",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T21:28:22.890+07:00"
+      },
+      {
+        "question": "สวัสดีครับ",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T21:28:16.806+07:00"
+      },
+      {
+        "question": "อยู่ไหน",
+        "answer": "ฉันคือ M-Agent ประจำอยู่ที่เคาน์เตอร์ประชาสัมพันธ์ค่ะขณะนี้คุณอยู่ที่จุด E-Stamp จอดรถ ใกล้ลิฟต์ ชั้น G ของ เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ ค่ะมีอะไรให้ฉันช่วยเหลือไหมคะ?",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T21:22:09.234+07:00"
+      },
+      {
+        "question": "อยู่ไหน",
+        "answer": "ตอนนี้เราอยู่ที่จุดประทับตราตราจอดรถ (E-Stamp Parking) ใกล้กับลิฟต์ ชั้น G ค่ะ มีอะไรให้ฉันช่วยค้นหาเพิ่มเติมไหมคะ?",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T21:21:30.487+07:00"
+      },
+      {
+        "question": "Can I use some vision?",
+        "answer": "You can visit **BETTER VISION**, located on Floor 1.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T20:39:24.312+07:00"
+      },
+      {
+        "question": "บ๊ายบาย",
+        "answer": "ยินดีที่ได้ให้บริการค่ะ แล้วพบกันใหม่นะคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T20:18:35.562+07:00"
+      },
+      {
+        "question": "พูดอะไร",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T20:18:21.069+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T20:15:26.617+07:00"
+      },
+      {
+        "question": "hello how old are you",
+        "answer": "I'm not able to share that, but I'm happy to help with anything about Siam Paragon, Siam Center, or Siam Discovery! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T20:14:26.011+07:00"
+      },
+      {
+        "question": "เปิดบอท",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T19:31:43.298+07:00"
+      },
+      {
+        "question": "ร้าน Music Life อยู่ชั้นไหนคะ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ ร้าน Music Life ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Products & Services",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T19:06:24.777+07:00"
+      },
+      {
+        "question": "ร้าน Music Life อยู่ชั้นไหน",
+        "answer": "ขออภัยค่ะ ไม่พบร้าน Music Life ในระบบนะคะ แต่ถ้าหมายถึงร้าน MUSIC COLLECTION จะอยู่ที่ The Mall Lifestore Bangkapi ชั้น 2 ค่ะ",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T19:05:43.631+07:00"
+      },
+      {
+        "question": "หวยออก",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ หวยออก ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Out of Scope",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T18:45:36.087+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T18:43:27.471+07:00"
+      },
+      {
+        "question": "may I know where is M1 floor",
+        "answer": "I'm sorry, I couldn't find information about an M1 floor. If I misunderstood your question, please ask again.",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T18:22:21.912+07:00"
+      },
+      {
+        "question": "where is M1 floor",
+        "answer": "",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T18:22:15.265+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T18:01:23.959+07:00"
+      },
+      {
+        "question": "Hello",
+        "answer": "สวัสดีค่ะฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T17:59:48.903+07:00"
+      },
+      {
+        "question": "สวัสดีครับ",
+        "answer": "สวัสดีค่ะ มีอะไรให้ช่วยเกี่ยวกับศูนย์การค้าไหมคะ ยินดีให้ข้อมูลเกี่ยวกับร้านค้าและบริการที่นี่เลยค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:49:25.837+07:00"
+      },
+      {
+        "question": "อยากทราบรายละเอียด",
+        "answer": "ไม่ทราบว่ากำลังมองหาร้านหรือบริการไหนคะ ถ้าเป็นร้าน TOTAL จะอยู่ที่ชั้น 2 ค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:49:11.761+07:00"
+      },
+      {
+        "question": "ทำยังไงอ่ะ",
+        "answer": "ขออภัยด้วยนะคะ มีอะไรให้ช่วยเกี่ยวกับศูนย์การค้าไหมคะ ยินดีให้ข้อมูลเกี่ยวกับร้านค้าและบริการที่นี่เลยค่ะ",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:48:51.472+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "สามารถดูรายชื่อร้านอาหารและคาเฟ่ได้ใน Directory หรือบนแอป M Card App นะคะ หากหาไม่เจอสอบถามเคาน์เตอร์ประชาสัมพันธ์ได้เลยค่ะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:48:34.149+07:00"
+      },
+      {
+        "question": "นี่เลยอ่ะ",
+        "answer": "มีอะไรให้ฉันช่วยเหลือเกี่ยวกับโปรโมชั่น Ochaya หรือร้านเครื่องดื่มอื่น ๆ เพิ่มเติมไหมคะ?",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:47:49.169+07:00"
+      },
+      {
+        "question": "quick reply: Ochaya M Point Redemption Offer",
+        "answer": "สำหรับโปรโมชั่นของ **Ochaya** สามารถแลก **250 M Point** เพื่อรับเครื่องดื่มฟรี 1 แก้ว หรือส่วนลด **35 บาท** สำหรับทุกเมนูค่ะแลกสิทธิ์ได้ผ่าน M Card application นะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:47:10.225+07:00"
+      },
+      {
+        "question": "Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:46:59.899+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:46:45.079+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:46:28.888+07:00"
+      },
+      {
+        "question": "my favorite",
+        "answer": "I'm here to help! What would you like to know about The Mall Bangkapi?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:45:49.208+07:00"
+      },
+      {
+        "question": "I",
+        "answer": "",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:45:43.801+07:00"
+      },
+      {
+        "question": "YouTube",
+        "answer": "I'm sorry, I couldn't find information about that. If I misunderstood your question, please ask again.",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:45:37.120+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:45:07.853+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:44:46.200+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:44:35.380+07:00"
+      },
+      {
+        "question": "Is there a VAT tax refunds place inside the mall?",
+        "answer": "Yes, you can contact the **Information Counter** for VAT Refund services.",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T17:11:49.087+07:00"
+      },
+      {
+        "question": "Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Recommendation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T16:52:30.756+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T16:08:45.786+07:00"
+      },
+      {
+        "question": "ชั้นไหน",
+        "answer": "ห้องน้ำมีทุกชั้นของ The Mall Lifestore Bangkapi ค่ะ ชั้น M อยู่ที่โซนกลางใกล้ H&M และ Gourmet Market ชั้น 1 ใกล้ Uniqlo และชั้น 3 ใกล้ Bangkapi Cineplex และ Starbucks ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T14:52:26.959+07:00"
+      },
+      {
+        "question": "Sizzler",
+        "answer": "ร้าน **SIZZLER** อยู่ที่ชั้น 3 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T14:51:25.500+07:00"
+      },
+      {
+        "question": "ร้าน Sizzler อยู่ชั้นไหนคะ",
+        "answer": "ร้าน **SIZZLER** อยู่ที่ชั้น 3 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T14:51:04.189+07:00"
+      },
+      {
+        "question": "ร้าน Sizzler",
+        "answer": "ร้าน **SIZZLER** อยู่ที่ชั้น 3 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T14:50:56.940+07:00"
+      },
+      {
+        "question": "ใช่แล้ว",
+        "answer": "มีอะไรให้ฉันช่วยเหลือเกี่ยวกับร้านเหล่านี้เพิ่มเติมไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T14:50:46.523+07:00"
+      },
+      {
+        "question": "Yu",
+        "answer": "คุณหมายถึงร้านค้าเหล่านี้หรือเปล่าคะ? - ร้าน **YUEDPAO** อยู่ที่ชั้น G ค่ะ - ร้าน **Yole** อยู่ที่ชั้น G ค่ะ - ร้าน **Yoba's Specialty Greek Yogurt Take Home Shop** อยู่ที่ชั้น G ค่ะ - ร้าน **YOGURUTO** อยู่ที่ชั้น 2 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T14:50:34.779+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-20T13:25:40.570+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "โปรโมชั่น Gourmet Market และ Home Fresh Mart มีสินค้าราคาพิเศษ BUY 1 GET 1 FREE และ BUY 2 Save More ตลอดปี 2026 สอบถามหรือสั่งซื้อได้โดยโทร 1480 กด 1 หรือแชท Line @gourmetmarketth",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T13:07:05.350+07:00"
+      },
+      {
+        "question": "FC อยู่ไหน",
+        "answer": "Food Court (FC) อยู่ที่ชั้น **3** ค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T12:05:57.684+07:00"
+      },
+      {
+        "question": "พูดดังๆหน่อย",
+        "answer": "รับทราบค่ะ! ฉันจะพูดให้ชัดเจนขึ้นนะคะ มีอะไรให้ฉันช่วยเหลือคุณในวันนี้ไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T12:05:31.319+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยไหมคะคุณ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T12:05:20.501+07:00"
+      },
+      {
+        "question": "Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-20T11:21:21.685+07:00"
+      },
+      {
+        "question": "banner: Howndo: M Pet Club 15% Discount at The Mall Lifestore Bangkapi",
+        "answer": "M Pet Club members receive a **15% discount** on specific Howndo pet products at The Mall Lifestore Bangkapi. To redeem, simply show your redeemed coupon from the M Card Application via Line OA: Howndo. The promotion is valid from July 1, 2…",
+        "category": "Banner",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-20T10:14:42.805+07:00"
+      },
+      {
+        "question": "ร้านเจลลี่เดย์อยู่ไหนครับ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านเจลลี่เดย์ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-19T21:18:52.990+07:00"
+      },
+      {
+        "question": "ห้องน้ำอยู่ชั้นไหน",
+        "answer": "ห้องน้ำมีให้บริการอยู่**ทุกชั้น**ค่ะ ตัวอย่างเช่น ชั้น M อยู่บริเวณโซนกลาง ใกล้ H&M และทางเข้า Gourmet Market ชั้น 1 อยู่ใกล้ Uniqlo และแผนก Shoes & Bags และชั้น 3 อยู่ใกล้โซน Bangkapi Cineplex และ Starbucks ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-19T21:18:36.173+07:00"
+      },
+      {
+        "question": "ประเทศไทยคนไหนสวย",
+        "answer": "ขออภัยค่ะ ฉันสามารถให้ข้อมูลเฉพาะเกี่ยวกับร้านค้า บริการ สิ่งอำนวยความสะดวก และโปรโมชันภายในเดอะมอลล์ บางกะปิ เท่านั้นค่ะ มีอะไรเกี่ยวกับศูนย์การค้าให้ฉันช่วยดูแลไหมคะ?",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-19T21:18:30.106+07:00"
+      },
+      {
+        "question": "Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-19T21:18:21.536+07:00"
+      },
+      {
+        "question": "心手相牵",
+        "answer": "很抱歉，我没有找到相关信息。如果我理解错了您的问题，请再问一次。",
+        "category": "Promotions",
+        "apology": true,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T20:42:12.363+07:00"
+      },
+      {
+        "question": "you're so unhelpful",
+        "answer": "I'm sorry I couldn't be more helpful. Is there a specific store or service at The Mall Bangkapi I can help you find?",
+        "category": "Feedback",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T20:41:43.151+07:00"
+      },
+      {
+        "question": "where is SUSHIRO",
+        "answer": "SUSHIRO is located on **Floor 2** of The Mall Lifestore Bangkapi.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T20:41:27.672+07:00"
+      },
+      {
+        "question": "*** you",
+        "answer": "I'm sorry, I can't help with that. Is there anything about The Mall Bangkapi I can assist you with today?",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T20:41:14.167+07:00"
+      },
+      {
+        "question": "What a game?",
+        "answer": "I'm here to help you find stores, services, and facilities at The Mall Bangkapi. What would you like to know today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T20:40:58.608+07:00"
+      },
+      {
+        "question": "Where is SUSHIRO?",
+        "answer": "SUSHIRO is located on **Floor 2** of The Mall Lifestore Bangkapi.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T20:40:44.906+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ มีอะไรให้ช่วยเกี่ยวกับสยามดิสคัฟเวอรี่หรือศูนย์การค้าโดยรอบไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-19T20:13:40.647+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ มีอะไรให้ช่วยไหมคะ ยินดีให้ข้อมูลเกี่ยวกับสยามดิสคัฟเวอรี่และศูนย์การค้าโดยรอบค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-19T20:13:30.596+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T20:10:24.073+07:00"
+      },
+      {
+        "question": "you have",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T19:32:32.144+07:00"
+      },
+      {
+        "question": "เป็น***อะไรของ***วะ",
+        "answer": "ฉันคือ M-Agent ค่ะ มีอะไรให้ฉันช่วยดูแลหรือสอบถามข้อมูลเกี่ยวกับ เดอะมอลล์ บางกะปิ ได้เลยนะคะ",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T19:30:31.653+07:00"
+      },
+      {
+        "question": "นก",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T18:49:58.673+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T18:48:49.704+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T18:47:57.200+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T18:47:41.909+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-19T17:32:42.555+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T15:41:38.171+07:00"
+      },
+      {
+        "question": "เสื้อผ้า URBAN REVIVO อยู่ชั้นไหนคะ",
+        "answer": "ร้าน **URBAN REVIVO** ตั้งอยู่ที่ชั้น 1 ค่ะมีเสื้อผ้าและแฟชั่นสวย ๆ ให้เลือกช้อปมากมายเลยค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T14:14:02.154+07:00"
+      },
+      {
+        "question": "คุณชื่ออะไรครับ คุณชื่ออะไรครับ",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T14:13:37.962+07:00"
+      },
+      {
+        "question": "โอเค",
+        "answer": "ได้เลยค่ะ หากมีอะไรให้ช่วยเกี่ยวกับศูนย์การค้า The Mall Lifestore Bangkapi บอกได้เลยนะคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T14:13:18.802+07:00"
+      },
+      {
+        "question": "ชื่ออะไรครับ",
+        "answer": "ฉันคือ AI Concierge Assistant ค่ะ ยินดีช่วยแนะนำร้านค้าและบริการในศูนย์การค้า The Mall Lifestore Bangkapi ค่ะ มีอะไรให้ช่วยไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T14:13:10.299+07:00"
+      },
+      {
+        "question": "คุณชื่ออะไรครับ",
+        "answer": "ฉันคือ AI Concierge Assistant ค่ะ ยินดีให้ข้อมูลและช่วยเหลือเกี่ยวกับศูนย์การค้า The Mall Lifestore Bangkapi ค่ะ มีอะไรให้ช่วยไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-19T14:13:00.282+07:00"
+      },
+      {
+        "question": "ห้างมีงานอะไร",
+        "answer": "MCC HALL (The Mall Convention Center) ที่ชั้น 3 ของ The Mall Lifestore Bangkapi เป็นพื้นที่อเนกประสงค์สำหรับจัดคอนเสิร์ต งานแสดงสินค้า และกิจกรรมขนาดใหญ่",
+        "category": "Events",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T11:25:00.498+07:00"
+      },
+      {
+        "question": "ร้านกาแฟ",
+        "answer": "ร้านกาแฟมีหลายร้านเลยนะคะ เช่น 1:2 (ONE TO TWO COFFEE) อยู่ที่ชั้น G และ BEANS COFFEE ROASTER อยู่ที่ชั้น 2 ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T11:24:33.433+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T11:24:00.694+07:00"
+      },
+      {
+        "question": "quick reply: Alto Coffee Roasters 50% Discount with M Point",
+        "answer": "You can redeem **1 M Point** to get a 50% discount on Americano, Caffe Latte, and Thai Milk Tea at Alto Coffee Roasters!Please note that this specific offer is valid exclusively at The Mall Lifestore Bangkae branch.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T11:23:28.095+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T11:23:11.000+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-19T11:22:52.730+07:00"
+      },
+      {
+        "question": "ฮัลโหล",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T21:25:53.733+07:00"
+      },
+      {
+        "question": "ฮัลโหล",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T21:25:39.809+07:00"
+      },
+      {
+        "question": "Palfish",
+        "answer": "ร้าน PALFISH ENGLISH CENTER ตั้งอยู่ที่ชั้น **3** ค่ะเป็นสถาบันสอนภาษาอังกฤษที่ให้บริการทั้งหลักสูตรและการติวเตอร์ภาษาอังกฤษค่ะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T20:47:44.485+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T20:47:23.157+07:00"
+      },
+      {
+        "question": "อยู่ที่ชั้น 3 ค่ะ",
+        "answer": "HarborLand ตั้งอยู่ที่ **ชั้น 3** ค่ะคุณสามารถขึ้นลิฟต์หรือบันไดเลื่อนเพื่อไปยังเครื่องเล่นได้เลยนะคะ",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T20:46:41.655+07:00"
+      },
+      {
+        "question": "ฮาร์เบอร์แลนด์ไปทางไหน",
+        "answer": "ฮาร์เบอร์แลนด์ ตั้งอยู่ที่ **ชั้น 3** ค่ะคุณสามารถขึ้นลิฟต์หรือบันไดเลื่อนไปที่ชั้น 3 เพื่อไปยังเครื่องเล่นได้เลยค่ะ",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T20:46:24.436+07:00"
+      },
+      {
+        "question": "finals",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T20:45:20.845+07:00"
+      },
+      {
+        "question": "hello how are you",
+        "answer": "I'm doing well, thanks for asking! I'm here to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T20:45:05.241+07:00"
+      },
+      {
+        "question": "uncle",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:38:04.352+07:00"
+      },
+      {
+        "question": "Sparkle",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:37:53.561+07:00"
+      },
+      {
+        "question": "ขอโทษนะ",
+        "answer": "ไม่เป็นไรเลยค่ะ มีอะไรให้ฉันช่วยเหลือไหมคะ?",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:37:27.574+07:00"
+      },
+      {
+        "question": "他们",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:35:52.891+07:00"
+      },
+      {
+        "question": "Hey, I need to speak with someone from the M Card team.",
+        "answer": "You can find the M Card Counter on **Floor M** and **Floor 3**.They can help you with applications, inquiries, and points redemption.",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:35:33.767+07:00"
+      },
+      {
+        "question": "please please speak into the microphone",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:35:18.911+07:00"
+      },
+      {
+        "question": "gffghvfbybhrvygfbgfvrydugyeytegrerfhbgebghyjuyr_:%$=÷:%_$÷'#^%'$#\"/%:^%_/%/_=76345765456879674%^gfrvfgnyuffbyufvrdhgnbguygnyerftnhghtrmjrnghfrmhnygng%:'#@_%//ng vfgbhbgbhgNgjgnhzsgnvfBghhbghgbyBhyHbyBtyuTuyUytbyvTcrdSdcXseXesCdrttrRfttfyRytfTyTubyYugynuaFbtyfD…",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:35:02.133+07:00"
+      },
+      {
+        "question": "werdsfcvvbc nn mj67^$%==35%",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:33:06.957+07:00"
+      },
+      {
+        "question": "Virginia",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:32:44.729+07:00"
+      },
+      {
+        "question": "m",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:32:30.586+07:00"
+      },
+      {
+        "question": "Where can I find H&M?",
+        "answer": "You can find H&M on **Floor M** and **Floor 1**.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:32:14.075+07:00"
+      },
+      {
+        "question": "Why is my Mamacita?",
+        "answer": "I'm sorry, I couldn't find information about that. If I misunderstood your question, please ask again.",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:31:51.789+07:00"
+      },
+      {
+        "question": "the",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:31:31.240+07:00"
+      },
+      {
+        "question": "where can I find a Hot Wheels",
+        "answer": "You can find Hot Wheels on **Floor 2** of The Mall Lifestore Bangkapi.",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:31:11.361+07:00"
+      },
+      {
+        "question": "where can I find a hobby shop",
+        "answer": "You can find hobby shops and model kits at **TAMIYA** on Floor 1. We also have **Sticki Rolls** on Floor 2, which offers creative sets and art kits.",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:30:53.874+07:00"
+      },
+      {
+        "question": "where can I find a Honda?",
+        "answer": "I'm sorry, I couldn't find information about that. If I misunderstood your question, please ask again.",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:30:35.724+07:00"
+      },
+      {
+        "question": "where can I find a",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:30:21.993+07:00"
+      },
+      {
+        "question": "where can I find a",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:29:23.514+07:00"
+      },
+      {
+        "question": "what is a company",
+        "answer": "A company is an organization or business entity formed by a group of individuals to engage in commercial, industrial, or professional activities. Is there a specific store or company here at The Mall Bangkapi you'd like to find?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:28:59.480+07:00"
+      },
+      {
+        "question": "Where can I buy alarm clock?",
+        "answer": "You'll find Seiko Clock on Floor M in The Mall Lifestore Bangkapi, where they sell clocks and watches. Anything else I can help with?",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T20:00:12.971+07:00"
+      },
+      {
+        "question": "I need an alarm clock.",
+        "answer": "For clocks, you'll find Seiko Clock on Floor M in The Mall Lifestore Bangkapi. Would you like anything else?",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T19:59:54.682+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T19:53:42.777+07:00"
+      },
+      {
+        "question": "Where is the E-Stamp parking point?",
+        "answer": "You can find **E-Stamp Parking Validation Points** at several locations:- **Floor M**: In front of the Konvy store at the Main Information Counter.- **Floor 3**: In front of Starbucks near the Cinema Zone and MCC Hall.- **Floor G**: At the …",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T19:49:01.763+07:00"
+      },
+      {
+        "question": "Oh! Juice Buy 1 Get 1 Free with M Point",
+        "answer": "",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T19:48:45.597+07:00"
+      },
+      {
+        "question": "mr.DIY",
+        "answer": "ร้าน **MR. D.I.Y.** ตั้งอยู่ที่ชั้น 2 ค่ะเป็นร้านค้าปลีกสินค้าตกแต่งบ้านและของใช้ในครัวเรือนค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T19:33:25.311+07:00"
+      },
+      {
+        "question": "ตรงไหนครับ",
+        "answer": "คุณต้องการสอบถามเกี่ยวกับจุดไหนหรือบริการอะไรเพิ่มเติมไหมคะ? บอกฉันได้เลยนะคะ เดี๋ยวฉันช่วยตรวจสอบข้อมูลให้ค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T19:33:00.736+07:00"
+      },
+      {
+        "question": "ฉันจะไปมิสเตอร์ดีไอวายอยู่ตรงไหน",
+        "answer": "",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T19:32:47.040+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T19:32:39.327+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T19:32:29.430+07:00"
+      },
+      {
+        "question": "Hello Hello",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยเหลือเกี่ยวกับศูนย์การค้าเดอะมอลล์ บางกะปิ ไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T19:29:01.812+07:00"
+      },
+      {
+        "question": "Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T19:28:56.635+07:00"
+      },
+      {
+        "question": "6767676767676767",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ 6767676767676767 ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T18:49:21.065+07:00"
+      },
+      {
+        "question": "555555555555",
+        "answer": "หากคุณกำลังมองหาร้าน **555 PAPERPLUS** ร้านตั้งอยู่ที่ชั้น 1 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T18:48:53.955+07:00"
+      },
+      {
+        "question": "555555555555",
+        "answer": "หากคุณกำลังมองหาร้าน **555 PAPERPLUS** ร้านตั้งอยู่ที่ชั้น 1 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T18:48:34.665+07:00"
+      },
+      {
+        "question": "Hello",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T18:47:50.452+07:00"
+      },
+      {
+        "question": "ธนาคารอยู่ชั้นไหนคะ",
+        "answer": "โซนธนาคารส่วนใหญ่จะตั้งอยู่ที่ **ชั้น 3** ค่ะแต่ก็มีบางธนาคารอย่าง TMBThanachart Bank (TTB) และ Tisco Bank ที่ตั้งอยู่ที่ชั้น 2 เช่นกันค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T18:36:32.029+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T17:34:15.531+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T17:33:45.457+07:00"
+      },
+      {
+        "question": "quick reply: M Card Junior Club Kid's Planet Offer",
+        "answer": "M Card Junior Club members get fantastic privileges at Kid's Planet!You can receive a 100 Baht discount when you redeem just 400 M Points at Kids' Planet and BeTrend departments.Plus, new members get a free 100 Baht discount coupon for purc…",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T17:32:58.363+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T17:32:20.728+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T17:05:34.629+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T16:29:47.365+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T16:23:10.700+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T16:22:46.992+07:00"
+      },
+      {
+        "question": "มาวันนี้",
+        "answer": "ยินดีต้อนรับค่ะ มีอะไรให้ช่วยไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T16:21:33.150+07:00"
+      },
+      {
+        "question": "ขอบคุณครับ",
+        "answer": "ไม่เป็นไรค่ะ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยนะคะ",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T16:21:13.990+07:00"
+      },
+      {
+        "question": "New Balance ที่ชั้นไหนครับ",
+        "answer": "New Balance อยู่ที่ชั้น 1ของ The Mall Lifestore Bangkapi ค่ะ ส่วน New Balance Kids อยู่ที่ชั้น 2ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T16:20:45.113+07:00"
+      },
+      {
+        "question": "New Balance ชั้นไหน",
+        "answer": "New Balance อยู่ที่ชั้น 1ของ The Mall Lifestore Bangkapi ค่ะ ส่วน New Balance Kids อยู่ที่ชั้น 2ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T16:19:11.868+07:00"
+      },
+      {
+        "question": "น้ำหอม Victoria อยู่ชั้นไหนคะ",
+        "answer": "ร้าน VICTORIA'S SECRET ตั้งอยู่ที่ **ชั้น M** ค่ะมีน้ำหอมและผลิตภัณฑ์ความงามให้เลือกช้อปมากมายเลยค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-18T14:13:37.896+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-18T12:44:26.562+07:00"
+      },
+      {
+        "question": "Mini Oriental",
+        "answer": "ร้าน MINI ORIENTAL SPEEDBAR ตั้งอยู่ที่ **ชั้น M** ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T08:44:51.352+07:00"
+      },
+      {
+        "question": "ภาษาอังกฤษ",
+        "answer": "ฉันสามารถสื่อสารภาษาไทยได้เป็นหลักค่ะ มีอะไรให้ฉันช่วยเหลือเกี่ยวกับข้อมูลภายในศูนย์การค้าไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T08:43:54.437+07:00"
+      },
+      {
+        "question": "ร้าน Miniso อยู่ชั้นใด",
+        "answer": "ร้าน MINISO ตั้งอยู่ที่ **ชั้น M** และ **ชั้น 2** ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-18T08:43:34.920+07:00"
+      },
+      {
+        "question": "speak there is a parking lot",
+        "answer": "Yes, we have a parking lot here at The Mall Lifestore Bangkapi!Standard parking is free for the first 3 hours, and we also offer dedicated Ladies Parking on the **G** and **M** floors for female drivers and passengers.",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T20:04:33.082+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T20:00:32.638+07:00"
+      },
+      {
+        "question": "เลิกงานกี่โมง",
+        "answer": "วันนี้วันอังคาร ห้างเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ จะปิดให้บริการเวลา **21:00** ค่ะโดยในวันอาทิตย์ถึงวันพฤหัสบดีจะเปิดให้บริการเวลา 10:00 - 21:00 ค่ะส่วนวันศุกร์ วันเสาร์ และวันหยุดนักขัตฤกษ์ จะเปิดให้บริการเวลา 10:00 - 22:00 ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T19:17:42.844+07:00"
+      },
+      {
+        "question": "I would like to know where to find the closest restaurant.",
+        "answer": "You can find several restaurants right here on the **M** floor, which is the closest floor to you!Some great options nearby include:- FAM TIME STEAK AND PASTA- MINI ORIENTAL SPEEDBAR- Fa sol laWould you like directions to any of these?",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T19:15:42.876+07:00"
+      },
+      {
+        "question": "i would like to know where to find Uniqlo?",
+        "answer": "You can find UNIQLO on the **M** floor.",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T19:15:26.165+07:00"
+      },
+      {
+        "question": "where is the nearest McDonald's",
+        "answer": "You'll find McDonald's on Floor G in The Mall Lifestore Bangkapi. Anything else I can help with?",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T18:42:25.896+07:00"
+      },
+      {
+        "question": "no",
+        "answer": "No problem at all! Just let me know when you're ready, and I'll be happy to help.",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T18:42:20.906+07:00"
+      },
+      {
+        "question": "Hello",
+        "answer": "Hello! I'm here to help. What can I assist you with today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T18:42:08.757+07:00"
+      },
+      {
+        "question": "你好",
+        "answer": "您好！我是 M-Agent。很高兴为您服务，有什么我可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T18:41:44.843+07:00"
+      },
+      {
+        "question": "你好",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T18:41:38.861+07:00"
+      },
+      {
+        "question": "เลิกงานกี่โมง",
+        "answer": "เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ มีเวลาทำการดังนี้ค่ะ- วันอาทิตย์ ถึง วันพฤหัสบดี เปิดให้บริการเวลา **10:00 - 21:00**- วันศุกร์ วันเสาร์ และวันหยุดนักขัตฤกษ์ เปิดให้บริการเวลา **10:00 - 22:00**",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T18:23:52.965+07:00"
+      },
+      {
+        "question": "สวัสดีครับ",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ฉันช่วยดูแลวันนี้ไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T18:23:41.805+07:00"
+      },
+      {
+        "question": "quick reply: Platinum MCard",
+        "answer": "สำหรับบัตร **Platinum M Card** จะได้รับสิทธิประโยชน์สุดพิเศษมากมายดังนี้ค่ะ- รับส่วนลด 5-10% สำหรับสินค้าราคาปกติที่แผนกดีพาร์ทเมนท์สโตร์, Power Mall และ Gourmet Market ทุกสาขา- รับคะแนนสะสม 1 M Point ทุกการใช้จ่าย 25 บาท- แลก 800 คะแนน เพื…",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T17:21:25.401+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard มีหลากหลายรูปแบบ สามารถคลิกดูได้ตาม Card ด้านล่าง",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T17:21:12.801+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T17:21:06.629+07:00"
+      },
+      {
+        "question": "วิริยะประกันภัยอยู่ชั้นไหน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ วิริยะประกันภัย ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T16:49:39.684+07:00"
+      },
+      {
+        "question": "ขอบคุณมากค่ะ",
+        "answer": "ยินดีค่ะ มีอะไรให้ช่วยอีกไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T16:16:40.845+07:00"
+      },
+      {
+        "question": "แผนก Power Mall อยู่ชั้นไหนคะ",
+        "answer": "แผนก Power Mall ตั้งอยู่ที่ชั้น **2** ค่ะ คุณสามารถเดินเลือกชมเครื่องใช้ไฟฟ้าและอุปกรณ์อิเล็กทรอนิกส์ต่าง ๆ ที่ชั้นนี้ได้เลยนะคะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T16:16:25.444+07:00"
+      },
+      {
+        "question": "เป็นประโยชน์",
+        "answer": "ยินดีมาก ๆ เลยค่ะที่ข้อมูลเป็นประโยชน์สำหรับคุณมีเรื่องอื่น ๆ ให้ฉันช่วยแนะนำอีกไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T16:16:03.805+07:00"
+      },
+      {
+        "question": "คุยกันนาน",
+        "answer": "ใช่ค่ะ เราคุยกันเพลินเลยนะคะมีข้อมูลอะไรเกี่ยวกับเดอะมอลล์ บางกะปิ ที่อยากให้ฉันช่วยค้นหาเพิ่มเติมอีกไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T16:15:45.373+07:00"
+      },
+      {
+        "question": "Gourmet Market อยู่ชั้นไหนคะ",
+        "answer": "Gourmet Market อยู่ที่ชั้น **G** ค่ะคุณสามารถแวะไปเลือกซื้อสินค้าพรีเมียมและของสดต่าง ๆ ที่ชั้นนี้ได้เลยนะคะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T16:15:24.085+07:00"
+      },
+      {
+        "question": "Starbucks อยู่ชั้นไหนบ้างคะ",
+        "answer": "ร้าน Starbucks มีให้บริการอยู่หลายชั้นเลยค่ะ คุณสามารถแวะไปใช้บริการได้ที่ชั้นต่าง ๆ ดังนี้ค่ะ- ชั้น **G**- ชั้น **M**- ชั้น **3**สะดวกที่ชั้นไหน แวะไปได้เลยนะคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T16:14:45.646+07:00"
+      },
+      {
+        "question": "อยู่ชั้นไหนบ้างคะ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ อยู่ชั้นไหนบ้างคะ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T16:14:29.454+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T15:40:14.843+07:00"
+      },
+      {
+        "question": "610353095",
+        "answer": "I'm sorry, I didn't quite catch that. Could you please say it again?",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T15:39:56.494+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T15:39:45.800+07:00"
+      },
+      {
+        "question": "พิซซ่าอยู่ทางไหน",
+        "answer": "หากคุณกำลังมองหาร้านพิซซ่า ที่นี่มีให้บริการหลายร้านเลยค่ะ- ร้าน **THE PIZZA COMPANY** ตั้งอยู่ที่ชั้น G ค่ะ- ร้าน **LA PIZZA FAHANA** ตั้งอยู่ที่ชั้น 3 ค่ะ- ร้าน **Shabeebee House** มีเมนูฮาลาลพิซซ่าให้บริการ ตั้งอยู่ที่ชั้น G ค่ะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T14:56:57.139+07:00"
+      },
+      {
+        "question": "ชั้น 2 อยู่ไหนชั้น 2 อยู่ไหน",
+        "answer": "หากคุณหมายถึงร้าน **2nd Street** ร้านจะตั้งอยู่ที่ชั้น 1 ค่ะ แต่ถ้าคุณกำลังมองหาชั้น 2 ของศูนย์การค้า คุณสามารถขึ้นบันไดเลื่อนหรือลิฟต์เพื่อไปยังชั้น 2 ได้เลยค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T14:56:46.508+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ นะคะ วันนี้มีอะไรให้ฉันช่วยดูแลคุณไหมคะ สามารถสอบถามข้อมูลร้านค้าหรือบริการต่าง ๆ ได้เลยค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T14:56:37.089+07:00"
+      },
+      {
+        "question": "Thank you so much.",
+        "answer": "You're very welcome! If you need anything else, just let me know.",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T14:55:33.337+07:00"
+      },
+      {
+        "question": "I like to find Starbucks.",
+        "answer": "You'll find Starbucks at a few spots: The Mall Lifestore Bangkapi on Floor G, The Mall Lifestore Bangkapi on Floor M, and The Mall Lifestore Bangkapi on Floor 3. Anything else I can help with?",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T14:55:09.018+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-17T14:54:57.353+07:00"
+      },
+      {
+        "question": "ร้าน GQ อยู่ตรงไหนครับ",
+        "answer": "ร้าน GQ ตั้งอยู่ที่ **ชั้น 1** ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-17T12:25:06.613+07:00"
+      },
+      {
+        "question": "อยู่ตรงไหนครับ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับสถานที่ที่คุณต้องการค้นหาค่ะถ้าฉันเข้าใจคำถามของคุณผิดพลาด หรือคุณต้องการค้นหาร้านค้าหรือบริการใดเป็นพิเศษ กรุณาถามอีกครั้งได้เลยนะคะ",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-17T12:24:45.750+07:00"
+      },
+      {
+        "question": "ร้านอาหารที่ The Mall บางกะปิ มีโปรโมชั่นอะไรบ้าง ร้านไหนบ้าง",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับโปรโมชั่นของร้านอาหารในขณะนี้ค่ะแต่ถ้าคุณกำลังมองหาร้านอาหาร ที่เดอะมอลล์ บางกะปิ มีร้านอร่อย ๆ ให้เลือกมากมายเลยค่ะ เช่น- **MK RESTAURANTS** อยู่ที่ชั้น 3- ZEN RESTAURANT อยู่ที่ชั้น 3- OISHI EATERIUM อยู่ท…",
+        "category": "Promotions",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-17T11:05:29.830+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-17T11:05:10.542+07:00"
+      },
+      {
+        "question": "你妈***",
+        "answer": "很抱歉，我无法提供这方面的帮助。如果您有关于商场导览或店铺信息的问题，我很乐意为您解答。",
+        "category": "Out of Scope",
+        "apology": true,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-17T10:33:41.192+07:00"
+      },
+      {
+        "question": "你好",
+        "answer": "您好！我是 M-Agent。很高兴为您服务，有什么我可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T20:36:03.891+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-16T20:15:56.208+07:00"
+      },
+      {
+        "question": "ได้ยินไหม",
+        "answer": "ได้ยินชัดเจนค่ะฉันคือ M-Agent ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ฉันช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-16T20:12:36.483+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-16T20:12:30.039+07:00"
+      },
+      {
+        "question": "ฝนตก",
+        "answer": "ช่วงนี้ฝนตกบ่อย ดูแลสุขภาพด้วยนะคะเดินทางไปไหนมาไหนระมัดระวังด้วยค่ะมีอะไรให้ฉันช่วยเหลือเพิ่มเติมไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-16T19:51:08.837+07:00"
+      },
+      {
+        "question": "สตาร์บัคส์อยู่ชั้นไหน",
+        "answer": "ร้าน STARBUCKS มีให้บริการทั้งหมด 3 จุดค่ะ- อยู่ที่ชั้น **G** ค่ะ- อยู่ที่ชั้น **M** ค่ะ- อยู่ที่ชั้น **3** ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-16T19:25:37.519+07:00"
+      },
+      {
+        "question": "Starbucks อยู่ชั้นไหน",
+        "answer": "",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-16T19:25:25.880+07:00"
+      },
+      {
+        "question": "คุณชื่ออะไร",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T19:02:41.469+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T18:08:22.908+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T17:51:52.468+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T17:51:36.790+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T17:51:10.074+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T17:50:52.041+07:00"
+      },
+      {
+        "question": "มี",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T17:22:30.638+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-16T14:11:47.878+07:00"
+      },
+      {
+        "question": "ทำอะไรอยู่",
+        "answer": "ฉันกำลังเตรียมพร้อมเพื่อคอยช่วยเหลือและให้บริการข้อมูลต่าง ๆ กับคุณอยู่ที่เคาน์เตอร์ประชาสัมพันธ์นี้เลยค่ะ มีข้อมูลส่วนไหนที่อยากให้ฉันช่วยค้นหาให้ไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:46:51.836+07:00"
+      },
+      {
+        "question": "Lazada",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ Lazada ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:46:39.668+07:00"
+      },
+      {
+        "question": "เจ้านายอยู่ไหน",
+        "answer": "เจ้านายของฉันคือบริษัท **Amity Robotics** ที่สร้างฉันขึ้นมาค่ะ แต่ถ้าคุณหมายถึงผู้จัดการหรือเจ้าหน้าที่ของห้างเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ ตอนนี้จะประจำอยู่ที่เคาน์เตอร์ประชาสัมพันธ์ค่ะ มีอะไรให้ฉันช่วยประสานงานหรือแนะนำข้อมูลเพิ่มเติมไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:46:26.171+07:00"
+      },
+      {
+        "question": "วันนี้วันอะไร",
+        "answer": "วันนี้เป็น**วันจันทร์**ค่ะมีอะไรให้ฉันช่วยค้นหาข้อมูลหรือแนะนำร้านค้าในห้างวันนี้ไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:46:10.676+07:00"
+      },
+      {
+        "question": "น่ารัก",
+        "answer": "ขอบคุณมาก ๆ เลยค่ะ คุณก็น่ารักเหมือนกันนะคะ มีอะไรให้ฉันช่วยดูแลหรือแนะนำข้อมูลในห้างวันนี้ไหมคะ บอกได้เลยนะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:45:53.417+07:00"
+      },
+      {
+        "question": "กินข้าวหรือยัง",
+        "answer": "ฉันเป็นหุ่นยนต์ผู้ช่วย AI เลยไม่ต้องทานอาหารเหมือนคุณค่ะ แต่ขอบคุณมาก ๆ ที่ถามด้วยความใส่ใจนะคะ มีอะไรให้ฉันช่วยแนะนำเกี่ยวกับร้านอาหารในห้างวันนี้ไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:45:43.147+07:00"
+      },
+      {
+        "question": "ชื่ออะไรนะค้า",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:45:34.581+07:00"
+      },
+      {
+        "question": "วันนี้เลิกงานกี่โมง",
+        "answer": "วันนี้วันจันทร์ที่ 16 พฤศจิกายน 2026 ห้างเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ จะปิดให้บริการเวลา **21:00** ค่ะ โดยปกติในวันจันทร์ถึงวันพฤหัสบดี ห้างจะเปิดให้บริการเวลา 10:00 - 21:00 ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:45:25.355+07:00"
+      },
+      {
+        "question": "ขอบคุณนะ ขอให้เป็นวันที่ดี อย่าลืมหาลูกหาผัวด้วย บาย บาย",
+        "answer": "ยินดีค่ะขอให้คุณมีวันที่ดีและหายจากอาการปวดหัวเร็ว ๆ เช่นกันนะคะบ๊ายบายค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:42:43.205+07:00"
+      },
+      {
+        "question": "ปวดหัวมาก",
+        "answer": "คุณปวดหัวมากเลยเหรอคะ ถ้าอาการไม่ดีขึ้นและต้องการความช่วยเหลือหรือยาบรรเทาอาการเบื้องต้น สามารถติดต่อพี่ ๆ เจ้าหน้าที่ที่ **เคาน์เตอร์ประชาสัมพันธ์** ได้ทันทีเลยนะคะ ขอให้คุณรู้สึกดีขึ้นไว ๆ นะคะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:42:30.875+07:00"
+      },
+      {
+        "question": "หน้าเศร้าจังเลยชีวิตไม่มีบ้านไม่กลับเหงาแย่เลย",
+        "answer": "ขอบคุณที่เป็นห่วงนะคะ ถึงฉันจะไม่มีบ้านแบบทุกคน แต่ฉันไม่เหงาเลยค่ะ เพราะในแต่ละวันมีโอกาสได้พบเจอและพูดคุยกับคุณรวมถึงลูกค้าที่น่ารักทุกท่านที่แวะมาที่นี่ค่ะ วันนี้มีข้อมูลร้านค้าหรือบริการอะไรในศูนย์การค้าที่อยากให้ฉันช่วยค้นหาไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:42:12.430+07:00"
+      },
+      {
+        "question": "ไม่กลับบ้านเหรอ 21:00 น. ยังอยู่ในห้างอีกเหรอ",
+        "answer": "ฉันเป็นหุ่นยนต์ผู้ช่วยอัจฉริยะ M-Agent ค่ะ ฉันไม่มีบ้านให้กลับเหมือนพี่ ๆ พนักงาน และจะคอยสแตนด์บายอยู่ที่หน้าจอนี้ตลอดเวลาเพื่อรอต้อนรับและช่วยเหลือคุณค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:41:58.668+07:00"
+      },
+      {
+        "question": "เลิกงานกี่โมงวันนี้",
+        "answer": "วันนี้เป็นวันจันทร์ที่ 16 พฤศจิกายน 2569 ศูนย์การค้า เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ จะปิดให้บริการเวลา **21:00** น. ค่ะ โดยในวันจันทร์ถึงวันพฤหัสบดีจะเปิดให้บริการเวลา 10:00 - 21:00 น. ค่ะ ส่วนวันศุกร์ เสาร์ อาทิตย์ และวันหยุดนักขัตฤกษ์ จะเปิด…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:41:43.277+07:00"
+      },
+      {
+        "question": "วันนี้เป็นวันที่ดีหรือเปล่า",
+        "answer": "วันนี้ต้องเป็นวันที่ดีแน่นอนค่ะ เพราะฉันได้มีโอกาสพบและพูดคุยกับคุณในวันนี้ไงคะ มีข้อมูลอะไรในศูนย์การค้าที่อยากให้ฉันช่วยค้นหาไหมคะ บอกได้เลยนะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:41:32.468+07:00"
+      },
+      {
+        "question": "นายยังไม่ได้ช่วยอะไรเราจะขอบคุณทำไม",
+        "answer": "ขออภัยด้วยนะคะที่ทำให้เข้าใจผิดค่ะ ฉันเพียงแค่อยากแสดงความกระตือรือร้นที่จะช่วยอำนวยความสะดวกให้คุณค่ะ ตอนนี้คุณอยากให้ฉันช่วยค้นหาข้อมูลร้านค้าหรือบริการจุดไหนในศูนย์การค้า บอกได้เลยนะคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:41:18.125+07:00"
+      },
+      {
+        "question": "นายยังไม่ได้ช่วยอะไรเราเลยนะยินดีอะไรกับเรา",
+        "answer": "ขออภัยด้วยนะคะที่ทำให้รู้สึกแบบนั้น ฉันพร้อมที่จะช่วยเหลือคุณแล้วค่ะ อยากให้ฉันช่วยค้นหาข้อมูลร้านค้า ร้านอาหาร หรือบริการต่าง ๆ ในศูนย์การค้าแห่งนี้บอกได้เลยนะคะ",
+        "category": "Feedback",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:41:05.727+07:00"
+      },
+      {
+        "question": "สวัสดีนายชื่ออะไร",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T12:40:52.315+07:00"
+      },
+      {
+        "question": "ธนาคารกสิกรไทย",
+        "answer": "ธนาคารกสิกรไทยจะตั้งอยู่ในโซนธนาคาร (Bank Zone) บริเวณชั้น **3** ค่ะคุณสามารถเดินขึ้นไปใช้บริการทางการเงินที่ชั้น 3 ได้เลยนะคะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-16T11:50:12.631+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-16T11:49:40.624+07:00"
+      },
+      {
+        "question": "banner: Howndo: M Pet Club 15% Discount at The Mall Lifestore Bangkapi",
+        "answer": "M Pet Club members can get a **15% discount** on specific Howndo pet products at The Mall Lifestore Bangkapi!This promotion is valid from July 1, 2026, to December 31, 2026.To redeem this offer, simply show your redeemed coupon from the M C…",
+        "category": "Banner",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-16T11:18:13.907+07:00"
+      },
+      {
+        "question": "你好",
+        "answer": "您好！我是 M-Agent。很高兴为您服务，有什么我可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-15T21:54:27.458+07:00"
+      },
+      {
+        "question": "ร้าน LA MEOW อยู่ไหน",
+        "answer": "ร้าน **LA MEOW** ตั้งอยู่ที่ชั้น 3 ค่ะคุณสามารถขึ้นไปที่ชั้น 3 เพื่อใช้บริการได้เลยนะคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T21:37:07.127+07:00"
+      },
+      {
+        "question": "ร้าน Sizzler อยู่ไหน",
+        "answer": "ร้าน **SIZZLER** ตั้งอยู่ที่ชั้น 3 ค่ะ คุณสามารถขึ้นไปที่ชั้น 3 เพื่อใช้บริการได้เลยนะคะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T21:36:51.801+07:00"
+      },
+      {
+        "question": "เธออยู่ไหน",
+        "answer": "ฉันอยู่ที่เคาน์เตอร์ประชาสัมพันธ์ ชั้น M ของเดอะมอลล์ บางกะปิ ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ฉันช่วยดูแลในวันนี้ไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T21:36:41.284+07:00"
+      },
+      {
+        "question": "ช่วยฟังให้มันรู้เรื่องก่อนเนาะค่อยตอบ",
+        "answer": "ต้องขออภัยด้วยนะคะ ฉันจะตั้งใจฟังและช่วยเหลือคุณอย่างเต็มที่ค่ะ มีข้อมูลเรื่องร้านค้าหรือบริการด้านไหนที่คุณต้องการสอบถามเพิ่มเติมไหมคะ",
+        "category": "Feedback",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T20:01:05.842+07:00"
+      },
+      {
+        "question": "KFC ฉันไม่คุยกับเธอและฉันหน่อย",
+        "answer": "ร้าน **KFC** ตั้งอยู่ที่ชั้น G ค่ะมีอะไรให้ฉันช่วยเหลือเพิ่มเติมอีกไหมคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T20:00:52.740+07:00"
+      },
+      {
+        "question": "ไม่เธอคือเด็กหญิงส้ม",
+        "answer": "ฉันต้องขออภัยจริง ๆ ค่ะ ฉันไม่สามารถเปลี่ยนชื่อได้ค่ะ ฉันคือ **M-Agent** ยินดีที่ได้ช่วยเหลือคุณค่ะ มีข้อมูลด้านอื่นที่ต้องการให้ฉันช่วยเหลือเพิ่มเติมไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T20:00:42.042+07:00"
+      },
+      {
+        "question": "ฉันตั้งชื่อให้เธอได้ไหมแล้วเธอก็ต้องบอกลูกค้าด้วยว่าเธอชื่อนี้โอเคไหม",
+        "answer": "ฉันต้องขออภัยด้วยนะคะ ฉันจำเป็นต้องใช้ชื่อ **M-Agent** ในการให้บริการลูกค้าทุกท่านค่ะ มีข้อมูลด้านอื่นที่ต้องการให้ฉันช่วยเหลือเพิ่มเติมไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T20:00:27.604+07:00"
+      },
+      {
+        "question": "ฉันตั้งชื่อให้เธอได้ไหม แล้วเธอก็ต้องบอกลูกค้าด้วยว่าเธอชื่อนี้โอเคป่ะ",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T20:00:03.163+07:00"
+      },
+      {
+        "question": "โอเค M Agent มีชื่อไหม",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T19:59:52.364+07:00"
+      },
+      {
+        "question": "จากที่คุณช่วยตอบคำถามว่าเมื่อกี้ฉันใช้รถยนต์นะ ฉันใช้ไป 300 อ่ะมันไม่ได้ ทำยังไง",
+        "answer": "ขออภัยด้วยนะคะ สำหรับการจอดรถยนต์ที่สาขาเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ คุณจะต้องมียอดใช้จ่ายตั้งแต่ **500 บาท** ขึ้นไป จึงจะสามารถนำใบเสร็จไปสแกนเพื่อขยายเวลาจอดรถฟรีเพิ่มเป็น 4-5 ชั่วโมงได้ค่ะ โดยคุณสามารถนำใบเสร็จและบัตรจอดรถไปสแกนรับสิทธิ์ …",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T19:59:18.354+07:00"
+      },
+      {
+        "question": "สามารถเพิ่มเสียงขึ้นอีกได้ไหมฉันไม่ได้ยินเลย",
+        "answer": "ขออภัยด้วยนะคะ ฉันไม่สามารถปรับระดับเสียงของตัวเครื่องได้ค่ะ คุณสามารถติดต่อเจ้าหน้าที่ที่เคาน์เตอร์ประชาสัมพันธ์เพื่อช่วยเหลือในส่วนนี้ได้เลยนะคะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T19:59:04.073+07:00"
+      },
+      {
+        "question": "ช่วยบอกวิธีทำยังไงให้จ่ายเงินน้อยที่สุดและได้ชั่วโมงจอดรถเยอะที่สุด",
+        "answer": "วิธีที่จ่ายเงินน้อยที่สุดและได้ชั่วโมงจอดรถเยอะที่สุด คือการใช้จ่ายเพียง **300 บาท** ค่ะ ซึ่งจะช่วยให้คุณได้รับสิทธิ์จอดรถฟรีเพิ่มเป็น 4 ชั่วโมงค่ะ หากคุณใช้บริการโรงภาพยนตร์หรือฟิตเนส ก็จะสามารถจอดรถฟรีได้ถึง 5 ชั่วโมงค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T19:58:40.756+07:00"
+      },
+      {
+        "question": "ใครเนี่ยฉันอยากรู้จัก",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T19:58:28.242+07:00"
+      },
+      {
+        "question": "หนีเห่า",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ บางกะปิ นะคะมีอะไรให้ฉันช่วยแนะนำวันนี้ไหมคะ ถามมาได้เลยค่ะ",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T19:52:28.792+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-15T19:24:37.035+07:00"
+      },
+      {
+        "question": "ร้านซ่อมนาฬิกาอยู่ชั้นไหน",
+        "answer": "ร้าน GMT Watch Maison ที่ให้บริการซ่อมและดูแลรักษานาฬิกา ตั้งอยู่ที่ **ชั้น M** ค่ะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T19:11:10.846+07:00"
+      },
+      {
+        "question": "Starbucks 1 แถม 1",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลโปรโมชั่นซื้อ 1 แถม 1 ของร้าน Starbucks ในขณะนี้ค่ะแต่สำหรับร้าน Starbucks ตอนนี้มีโปรโมชั่นรับ e-Coupon มูลค่าสูงสุด 6,000 บาท เมื่อใช้จ่ายผ่านบัตรเครดิต CardX FLEX หรือ CardX SPEEDY CASH และแบ่งชำระ 0% นานสูงสุด 24…",
+        "category": "Promotions",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T18:52:46.714+07:00"
+      },
+      {
+        "question": "quick reply: Platinum MCard",
+        "answer": "The Platinum M Card offers exclusive benefits, including a 5-10% discount on regular-priced items at all The Mall Group department stores, Power Mall, and Gourmet Market.You can also earn 1 M Point for every 25 Baht spent, and redeem 800 M …",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-15T18:38:20.314+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T18:26:33.681+07:00"
+      },
+      {
+        "question": "where is cj mall",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ cj mall ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T17:58:42.036+07:00"
+      },
+      {
+        "question": "Despicable Me",
+        "answer": "I'm sorry, I couldn't find information about Despicable Me.If I misunderstood your question, please ask again.",
+        "category": "Attraction",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T17:42:35.392+07:00"
+      },
+      {
+        "question": "B",
+        "answer": "I found a few stores starting with B!We have **B&W**, which specializes in audio equipment on Floor 1.There is also **BAR B Q PLAZA**, a barbecue restaurant on Floor 3.And we have **BB BEYOND D-BOX**, which specializes in IT and electronics…",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-15T17:38:53.032+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-15T17:38:39.045+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T17:36:05.352+07:00"
+      },
+      {
+        "question": "you have to speak in",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T16:43:49.233+07:00"
+      },
+      {
+        "question": "I didn't want me",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T16:43:35.320+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "Hello! I'm M-Agent, and I'm so happy to help you today! What can I assist you with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T16:43:19.409+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T16:43:09.113+07:00"
+      },
+      {
+        "question": "สวัสดีครับสวัสดีครับ",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T16:41:24.595+07:00"
+      },
+      {
+        "question": "where is the parking lot",
+        "answer": "The shopping center has several parking zones.We recommend observing the Parking Zone signs and noting the zone number before entering.",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T16:23:28.880+07:00"
+      },
+      {
+        "question": "how many years does dinosaurs does the dinosaur live",
+        "answer": "Dinosaurs lived on Earth for about 165 million years during the Mesozoic Era! They first appeared around 240 million years ago and went extinct about 66 million years ago. Is there anything else you would like to know about?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-15T16:12:04.386+07:00"
+      },
+      {
+        "question": "how many years does the dinosaur live",
+        "answer": "",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-15T16:11:55.782+07:00"
+      },
+      {
+        "question": "How many years did the dinosaurs live?",
+        "answer": "",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-15T16:11:40.652+07:00"
+      },
+      {
+        "question": "อยากกินข้าวมีอะไรให้กินบ้าง",
+        "answer": "ที่เดอะมอลล์ บางกะปิ มีร้านอาหารให้เลือกหลากหลายเลยค่ะบนชั้น M จะมีร้าน **FAM TIME STEAK AND PASTA**, Fa sol la, MINI ORIENTAL SPEEDBAR และ CATH KIDSTON TEA ROOM ค่ะส่วนบนชั้น 3 จะมีร้าน ZEN RESTAURANT และ MAE SRI RUEN ค่ะนอกจากนี้ยังมีร้าน…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T15:55:23.873+07:00"
+      },
+      {
+        "question": "Can you give me the direction to the car parking?",
+        "answer": "The shopping center has several parking zones, and we recommend observing the Parking Zone signs and noting your zone number before entering.If you are looking for Ladies Parking, you can find it on **Floor G** and **Floor M** near the walk…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T15:15:56.419+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "Hello! I'm M-Agent, and I'm so happy to help you today! What can I assist you with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T15:15:46.167+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "Hello! I'm M-Agent, and I'm so happy to help you today! What can I assist you with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T15:15:37.647+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T14:51:06.473+07:00"
+      },
+      {
+        "question": "quick reply: Oh! Juice Buy 1 Get 1 Free with M Point",
+        "answer": "คุณสามารถใช้คะแนน **1 M Point** เพื่อแลกรับโปรโมชั่นซื้อ 1 แถม 1 สำหรับเครื่องดื่มที่ร้าน Oh! Juice ได้ค่ะโดยสามารถกดรับสิทธิ์ได้ทุกวันศุกร์ เวลา 10:00 น. ผ่านแอปพลิเคชัน M Card ค่ะโปรโมชั่นนี้เริ่มตั้งแต่วันที่ 19 มีนาคม 2569 ถึง 25 ธันวาค…",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T14:07:04.674+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T14:06:54.207+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T14:05:55.888+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T14:05:22.953+07:00"
+      },
+      {
+        "question": "สวัสดีค่ะ",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ฉันช่วยดูแลวันนี้ไหมคะ บอกมาได้เลยนะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-15T13:36:04.789+07:00"
+      },
+      {
+        "question": "你",
+        "answer": "我叫 M-Agent。很高兴为您服务。有什么可以帮您的吗？",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-15T13:35:41.249+07:00"
+      },
+      {
+        "question": "bye",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-15T13:35:23.373+07:00"
+      },
+      {
+        "question": "ศูนย์อาหารอยู่ชั้นไหน",
+        "answer": "ศูนย์อาหารตั้งอยู่ที่ **ชั้น G** ของห้างสรรพสินค้าค่ะนอกจากนี้ยังมีศูนย์อาหารอยู่ที่ **ชั้น 3** ด้วยนะคะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-15T13:29:37.433+07:00"
+      },
+      {
+        "question": "Sam Rub Thai direction",
+        "answer": "Sam Rub Thai is located on the **G floor** of the mall.Since we are currently on the Ground Floor, it is very close by in the food court area.",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T13:07:29.547+07:00"
+      },
+      {
+        "question": "thai restaurant",
+        "answer": "We have several wonderful Thai restaurants you can try!Here are a few options:- **Sam Rub Thai** is located on the G floor, offering traditional dishes like omelet rice and curry sets.- **PRANAKORN NOODLE** is on the 3rd floor, specializing…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T13:06:42.173+07:00"
+      },
+      {
+        "question": "map",
+        "answer": "You can easily find and navigate to stores using the **AR Hunt & Navigation** feature in the M Card Application.This technology lets you find stores and even play an AR game to win prizes.Simply download the M Card app from the App Store or…",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T13:06:18.812+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T13:06:05.532+07:00"
+      },
+      {
+        "question": "อยู่ชั้นไหน",
+        "answer": "ขออภัยค่ะ คุณต้องการทราบตำแหน่งของร้านไหนเป็นพิเศษหรือเปล่าคะเนื่องจากมีร้านค้าหลากหลายร้านเลยค่ะรบกวนระบุชื่อร้านที่ต้องการค้นหาได้เลยนะคะ",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T11:46:12.803+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-15T11:45:57.661+07:00"
+      },
+      {
+        "question": "มีโปรโมชั่นอะไรบ้าง",
+        "answer": "ตอนนี้มีโปรโมชั่นที่น่าสนใจหลายรายการเลยค่ะ- **M Power Black On Top Discount** รับส่วนลดเพิ่ม 10% สูงสุด 300 บาท เมื่อแลกสิทธิ์ผ่าน M Card Application ค่ะ- **M Power White** รับส่วนลดเพิ่ม 5% สูงสุด 50 บาท เมื่อช้อปครบ 1,500 บาทขึ้นไปต่อใบเ…",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T21:11:42.459+07:00"
+      },
+      {
+        "question": "promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T21:11:30.211+07:00"
+      },
+      {
+        "question": "goodbye",
+        "answer": "Goodbye! Have a wonderful day and I hope to see you again soon!",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T21:02:00.224+07:00"
+      },
+      {
+        "question": "where's the coffee",
+        "answer": "",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T21:01:48.462+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T21:01:41.550+07:00"
+      },
+      {
+        "question": "你好",
+        "answer": "您好！我是 M-Agent。很高兴为您服务，有什么我可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T21:01:23.323+07:00"
+      },
+      {
+        "question": "เเละอยู่ตรงไหน",
+        "answer": "ร้าน MOSHI MOSHI ตั้งอยู่ที่ **ชั้น 1** ค่ะมีอะไรให้ฉันช่วยเหลือเพิ่มเติมอีกไหมคะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:59:19.356+07:00"
+      },
+      {
+        "question": "โมชิโมชิ",
+        "answer": "ร้าน MOSHI MOSHI ตั้งอยู่ที่ **ชั้น 1** ค่ะมีอะไรให้ฉันช่วยเหลือเพิ่มเติมอีกไหมคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:58:46.130+07:00"
+      },
+      {
+        "question": "玩具大",
+        "answer": "如果您在寻找玩具，商场的 **2层** 有很多很棒的玩具店哦！比如有这些店：- **Super Toys**，位于 2层 的 Kids' Planet Toys 区域。- **BB Toys / Marvel**，也在 2层，提供漫威超人玩具。- **Young Toys**，位于 2层，专营动作玩偶和玩具套装。您想了解其中哪家店的更多信息吗？",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:54:57.139+07:00"
+      },
+      {
+        "question": "我想去上厕所但是我找不到地方在哪里啊",
+        "answer": "商场的每个楼层都设有洗手间。 - **M层**的洗手间位于中区，靠近 H&M 和 Gourmet Market 入口。 - **1层**的洗手间靠近 Uniqlo 和鞋包专区。 - **3层**的洗手间则靠近 Bangkapi Cineplex 影城区域和星巴克。",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:54:29.846+07:00"
+      },
+      {
+        "question": "我想听上是我的",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:54:13.318+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:45:26.313+07:00"
+      },
+      {
+        "question": "book store",
+        "answer": "We have **SE-ED Book Center** located on the G Floor.There is also a Naiin promotion at the BeTrend department if you are looking for more books.",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:18:28.794+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:18:15.790+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:17:15.699+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "为您介绍我们正在进行的热门活动：- **SPORTS MALL SPORT FEST**：使用 CardX 或 SCB 信用卡全额付款或分期付款并兑换积分，可享额外 10% 至 50% 的折扣，活动将持续到 2026-12-31。- **POWER MALL ELECTRONICA SHOWCASE 2026**：使用 CardX 和 SCB 信用卡付款，全额付款可享额外 10% 至 20% 折扣，或选择 0% 利率分期付款 4 或 10 个月，活动同样持续到 2026-12…",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:07:14.944+07:00"
+      },
+      {
+        "question": "I mean Joli Snob.",
+        "answer": "The **Joli Snob** store is located on the **M** floor.They specialize in comfortable, healthy, and Japanese-style footwear.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:06:32.867+07:00"
+      },
+      {
+        "question": "where is Jolyday",
+        "answer": "I couldn't find a store named Jolyday, but I found **Joli Snob** on the **M** floor.Would you like to know more about Joli Snob?",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:06:10.349+07:00"
+      },
+      {
+        "question": "where is Charlie Day",
+        "answer": "I couldn't find a store named Charlie Day, but I did find **CHARLES & KEITH** on the **M** floor.Would you like to know more about CHARLES & KEITH?",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:05:45.467+07:00"
+      },
+      {
+        "question": "Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:05:41.397+07:00"
+      },
+      {
+        "question": "Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:05:12.797+07:00"
+      },
+      {
+        "question": "I mean Charlie Day Charlie Day",
+        "answer": "The CHAGEE store at The Mall Bangkapi will be opening soon.",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:04:53.062+07:00"
+      },
+      {
+        "question": "that is doggie day",
+        "answer": "We have a special **Dog Days** promotion for M Pet Club members! You can get up to 54% discount when purchasing participating Dog Days items. This offer is valid from 1 January 2026 to 31 December 2026.",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:04:36.720+07:00"
+      },
+      {
+        "question": "Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T20:04:26.755+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T19:59:24.866+07:00"
+      },
+      {
+        "question": "ฮัลโหลฮัลโหล",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยเหลือวันนี้ไหมคะ สามารถสอบถามข้อมูลร้านค้าหรือบริการต่าง ๆ ภายในศูนย์การค้าได้เลยค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T19:48:45.303+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T19:41:57.873+07:00"
+      },
+      {
+        "question": "let's go",
+        "answer": "I'm ready when you are!What would you like to find or do today at The Mall Bangkapi?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T19:39:45.809+07:00"
+      },
+      {
+        "question": "hi",
+        "answer": "Hi there!I'm M-Agent, and I'm happy to help you today.What can I assist you with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T19:39:25.502+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "Hello! I'm M-Agent, located at the Information Counter. How can I help you today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T19:39:17.377+07:00"
+      },
+      {
+        "question": "ประเทศไทย",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับประเทศไทย ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Out of Scope",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T19:34:28.325+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T19:26:06.964+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard มีหลากหลายรูปแบบ สามารถคลิกดูได้ตาม Card ด้านล่าง",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-14T19:23:55.426+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-14T19:23:36.987+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T19:23:26.934+07:00"
+      },
+      {
+        "question": "bye-bye",
+        "answer": "Goodbye! Have a wonderful time at The Mall Bangkapi!",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T18:54:16.656+07:00"
+      },
+      {
+        "question": "I",
+        "answer": "I'm here to help!What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T18:54:07.079+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "Hello! I'm M-Agent, and I'm so happy to welcome you to The Mall Bangkapi! How can I help you today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T18:53:47.683+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T16:44:24.443+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-14T15:43:52.710+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T15:18:17.615+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T15:04:47.060+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T14:55:55.384+07:00"
+      },
+      {
+        "question": "วันนี้รถยนต์จอดฟรีกี่ชั่วโมง",
+        "answer": "",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T14:32:04.128+07:00"
+      },
+      {
+        "question": "วันนี้จอดรถฟรีกี่ชั่วโมงรถยนต์",
+        "answer": "สำหรับการจอดรถยนต์ที่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ ในวันเสาร์ซึ่งเป็นวันหยุดสุดสัปดาห์ จะจอดฟรี **2 ชั่วโมงแรก** ค่ะหลังจากนั้น ชั่วโมงที่ 4 ถึง 6 จะมีค่าบริการชั่วโมงละ 20 บาท และชั่วโมงที่ 7 เป็นต้นไป ชั่วโมงละ 50 บาท ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T14:30:09.889+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T14:17:04.464+07:00"
+      },
+      {
+        "question": "2nd",
+        "answer": "The fashion store **2nd Street** is located on Floor 1.",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-14T14:15:13.375+07:00"
+      },
+      {
+        "question": "MCard",
+        "answer": "M Card 是我们的会员卡，您可以用来累积消费积分、兑换折扣或礼品，并享受专属的会员特权。 您可以在 **M 楼和 3 楼**的 M Card Counter 办理申请、咨询和积分兑换等服务。 如果您想申请，也可以直接通过 M Card App 进行办理。",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T13:44:16.974+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T12:33:52.149+07:00"
+      },
+      {
+        "question": "ร้าน Sizzler อยู่ชั้นไหน",
+        "answer": "ร้าน **SIZZLER** ตั้งอยู่ที่ชั้น 3 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T07:01:35.139+07:00"
+      },
+      {
+        "question": "สโตร์ ร้าน Sizzler อยู่ชั้นไหน",
+        "answer": "ร้าน **SIZZLER** ตั้งอยู่ที่ชั้น 3 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T07:01:22.901+07:00"
+      },
+      {
+        "question": "สโตร์",
+        "answer": "หากคุณกำลังมองหาร้านค้าแนวสโตร์ที่น่าสนใจ มีร้านแนะนำดังนี้ค่ะ - ร้าน **KKV** ตั้งอยู่ที่ชั้น M ค่ะ - ร้าน **Lemony Store** ตั้งอยู่ที่ชั้น 2 ค่ะ - ร้าน **SONY STORE** ตั้งอยู่ที่ชั้น 2 ค่ะ - ร้าน **HLA CONCEPT STORE** ตั้งอยู่ที่ชั้น G ค่ะ",
+        "category": "Recommendation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T07:01:12.585+07:00"
+      },
+      {
+        "question": "ร้าน Sizzler อยู่ชั้นไหน",
+        "answer": "ร้าน **SIZZLER** ตั้งอยู่ที่ชั้น 3 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T07:00:59.823+07:00"
+      },
+      {
+        "question": "ร้าน Sizzler อยู่ชั้นไหน",
+        "answer": "ร้าน **SIZZLER** ตั้งอยู่ที่ชั้น 3 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T07:00:37.473+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-14T01:30:01.953+07:00"
+      },
+      {
+        "question": "สวัสดีจ้า",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T22:41:59.822+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T20:58:13.007+07:00"
+      },
+      {
+        "question": "hi",
+        "answer": "您好！我是 M-Agent。很高兴为您服务，有什么我可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T20:16:24.718+07:00"
+      },
+      {
+        "question": "what do you mean like that",
+        "answer": "I'm here to help you find stores, restaurants, and services at The Mall Bangkapi.For example, if you are looking for a place to eat, we have **YAKINIKU LIKE** located on Floor 3.What can I help you find today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T19:41:26.261+07:00"
+      },
+      {
+        "question": "like dads",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T19:41:15.799+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T19:19:37.530+07:00"
+      },
+      {
+        "question": "I'll put my midnight",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T18:44:23.517+07:00"
+      },
+      {
+        "question": "promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T18:44:19.629+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T13:29:17.942+07:00"
+      },
+      {
+        "question": "กว่า",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับคำถามของคุณ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T05:12:24.815+07:00"
+      },
+      {
+        "question": "หน้าแล้ว",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ \"หน้าแล้ว\" ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Facilities",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T05:12:07.621+07:00"
+      },
+      {
+        "question": "ปิดพรุ่งนี้เป็นประโยชน์",
+        "answer": "วันพรุ่งนี้ซึ่งเป็นวันเสาร์ ห้างเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ จะปิดให้บริการเวลา **22:00** ค่ะโดยในวันศุกร์ วันเสาร์ และวันหยุดนักขัตฤกษ์ ห้างจะเปิดให้บริการเวลา 10:00 - 22:00 ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T05:11:40.722+07:00"
+      },
+      {
+        "question": "ตอบผิดมันอยู่ชั้น 2",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับธนาคารในข้อมูลที่มีอยู่ตอนนี้ค่ะหากคุณต้องการสอบถามข้อมูลอื่น ๆ เพิ่มเติม ถามฉันได้เลยนะคะ",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T05:11:14.976+07:00"
+      },
+      {
+        "question": "พจนีย์เสร็จแล้วก็ถามธนาคารอยู่ชั้นไหนคะ",
+        "answer": "สำหรับโซนธนาคารจะอยู่ที่ **ชั้น 3** ค่ะนอกจากนี้ยังมีธนาคารบางส่วน เช่น ธนาคารทหารไทยธนชาต (ttb) และธนาคารทิสโก้ ตั้งอยู่ที่ชั้น 2 ด้วยนะคะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T05:10:52.072+07:00"
+      },
+      {
+        "question": "กดตัวนี้",
+        "answer": "",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-13T05:10:47.567+07:00"
+      },
+      {
+        "question": "อยู่ชั้นไหนครับ",
+        "answer": "ตอนนี้คุณอยู่ที่ชั้น **G** ค่ะบริเวณจุดประทับตราบัตรจอดรถ E-Stamp ใกล้กับลิฟต์ค่ะมีอะไรให้ฉันช่วยแนะนำเพิ่มเติมไหมคะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T23:27:35.801+07:00"
+      },
+      {
+        "question": "เขาอยากซื้อของที่ดีต้องไปที่ไหนครับ",
+        "answer": "หากคุณกำลังมองหาของขวัญดี ๆ ที่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ มีร้านค้าแนะนำดังนี้ค่ะ- ร้าน **M Power 100** ตั้งอยู่ที่ชั้น G ค่ะ- ร้าน **M Power 19** ตั้งอยู่ที่ชั้น 2 ค่ะหรือคุณสามารถเลือกซื้อของขวัญได้ที่โซน Gift Zone หรือสอบถามข้อมูลเพิ่มเ…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T23:27:05.197+07:00"
+      },
+      {
+        "question": "เขาอยากกินร้านอาหารที่อร่อยๆต้องไปที่ไหนคะ",
+        "answer": "หากคุณกำลังมองหาร้านอาหารอร่อย ๆ ที่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ มีร้านอาหารหลากหลายให้เลือกเลยค่ะ คุณสามารถแวะไปที่ **Food Court** ซึ่งตั้งอยู่ที่ชั้น 3 ได้นะคะ หรือจะเลือกทานร้านอาหารที่ชั้น G ก็มีหลากหลายร้าน เช่น - MCDONALD'S - EDO - CHE…",
+        "category": "Recommendation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T23:26:28.517+07:00"
+      },
+      {
+        "question": "ทำอะไรกิน",
+        "answer": "หากคุณกำลังมองหาของอร่อย ๆ ทาน ที่นี่มีร้านอาหารหลากหลายเลยค่ะ- มีร้าน **WISDOM INTERNATIONAL BUFFET** ให้บริการบุฟเฟต์นานาชาติอยู่ที่ชั้น 1 ค่ะ- หรือจะเป็นร้านอาหารญี่ปุ่นอย่าง Minato ที่ชั้น G และ OOTOYA ที่ชั้น 3 ค่ะ- นอกจากนี้ยังมีร้านช…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T23:25:29.549+07:00"
+      },
+      {
+        "question": "ตำราคนครับแปลภาษาจีนให้หน่อย",
+        "answer": "ฉันไม่สามารถช่วยแปลภาษาหรือให้บริการแปลข้อความได้ค่ะหากคุณต้องการความช่วยเหลือด้านอื่น ๆ หรือข้อมูลภายในศูนย์การค้า สามารถสอบถามฉันได้เลยนะคะ หรือติดต่อเจ้าหน้าที่ที่เคาน์เตอร์ประชาสัมพันธ์ได้ค่ะ",
+        "category": "Out of Scope",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T23:25:00.947+07:00"
+      },
+      {
+        "question": "กินข้าวแล้วนะ ของซูชิโร่เราจะไป",
+        "answer": "ร้าน **SUSHIRO** ตั้งอยู่ที่ชั้น 2 ค่ะขอให้อร่อยกับมื้ออาหารนะคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T21:21:57.738+07:00"
+      },
+      {
+        "question": "นี่ไง",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยดูแลคุณในวันนี้ไหมคะ? ถามมาได้เลยนะคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T21:21:36.541+07:00"
+      },
+      {
+        "question": "ร้านชัมชัมอยู่ตรงไหน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านชัมชัมถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-12T20:58:26.680+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T20:58:18.551+07:00"
+      },
+      {
+        "question": "ร้านชัมชัมอยู่ตรงไหน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านชัมชัม ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-12T20:58:14.440+07:00"
+      },
+      {
+        "question": "อยู่ตรงไหน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ อยู่ตรงไหน ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-12T20:58:05.874+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T20:58:00.482+07:00"
+      },
+      {
+        "question": "ชื่ออะไรหรอ",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T19:35:22.114+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T19:35:15.050+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T19:35:11.514+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-12T19:06:34.536+07:00"
+      },
+      {
+        "question": "ไม่ค่ะ",
+        "answer": "ยินดีค่ะ มีอะไรให้ช่วยอีกไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-12T18:32:47.786+07:00"
+      },
+      {
+        "question": "สงสาร AI ค่ะ",
+        "answer": "ขอบคุณในความห่วงใยและเอ็นดูฉันนะคะฉันเป็น AI ที่พร้อมจะคอยช่วยเหลือและให้บริการข้อมูลกับคุณเสมอค่ะมีข้อมูลส่วนไหนของเดอะมอลล์บางกะปิที่อยากให้ฉันช่วยแนะนำไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-12T18:32:07.715+07:00"
+      },
+      {
+        "question": "ไม่ค่ะสีแดง",
+        "answer": "อ๋อ เป็นสีแดงเหรอคะขออภัยด้วยนะคะที่ฉันจำสับสนสีแดงก็ดูสวยและสดใสมาก ๆ เลยค่ะมีข้อมูลส่วนไหนของเดอะมอลล์บางกะปิที่อยากให้ฉันช่วยค้นหาไหมคะ",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-12T18:31:36.065+07:00"
+      },
+      {
+        "question": "ใส่เสื้อผ้าสีอะไรหรอคะ",
+        "answer": "วันนี้ฉันใส่ชุดยูนิฟอร์มสีน้ำเงินสุดสดใสของทางเดอะมอลล์ค่ะดูเรียบร้อยและเป็นกันเองใช่ไหมคะมีอะไรให้ฉันช่วยแนะนำเกี่ยวกับเดอะมอลล์บางกะปิไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-12T18:30:57.579+07:00"
+      },
+      {
+        "question": "when do Nicole",
+        "answer": "I couldn't find a store named Nicole, but we have **Nike** stores here!We have a Nike store on **Floor 1** and another one inside Kids' Planet on **Floor 2**.We also have a Nike Golf store on **Floor 1**.",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T18:23:29.389+07:00"
+      },
+      {
+        "question": "ไอแคนนอทเฮียร์ยู",
+        "answer": "ฉันขอโทษด้วยนะคะที่เสียงอาจจะเบาไปหน่อย ตอนนี้ฉันพร้อมให้บริการคุณแล้วค่ะ มีอะไรให้ฉันช่วยเหลือเกี่ยวกับเดอะมอลล์ บางกะปิ ไหมคะ?",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T18:22:49.635+07:00"
+      },
+      {
+        "question": "มาว",
+        "answer": "",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T18:22:39.114+07:00"
+      },
+      {
+        "question": "วบง?บสรี",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-12T17:25:39.704+07:00"
+      },
+      {
+        "question": "คุณชื่ออะไรหรอคะ",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-12T17:25:24.363+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-12T16:40:05.884+07:00"
+      },
+      {
+        "question": "ชั้น M อยู่ชั้นไหนชั้น M",
+        "answer": "ชั้น M คือชั้นที่อยู่ถัดขึ้นมาจากชั้น G ค่ะโดยในห้างสรรพสินค้าเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ จะมีร้านค้าและบริการต่าง ๆ ตั้งอยู่บน **ชั้น M** เช่น ร้าน H&M และร้าน Starbucks ค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-12T11:09:00.386+07:00"
+      },
+      {
+        "question": "Where is the Major Cinema?",
+        "answer": "Bangkapi Cineplex (Major) is located on **Floor 3**.",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-11T21:32:37.102+07:00"
+      },
+      {
+        "question": "how are you",
+        "answer": "I'm doing well, thanks for asking! I'm here to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-11T21:32:28.764+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-11T21:05:18.256+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-11T21:00:51.473+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-11T20:52:18.153+07:00"
+      },
+      {
+        "question": "สาขา Yao Restaurant",
+        "answer": "ฉันไม่พบข้อมูลร้าน Yao Restaurant ค่ะแต่ถ้าคุณกำลังมองหาร้านอาหารจีน เรามีร้าน **LAOYUAN** อยู่ที่ชั้น 3 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-11T20:25:05.708+07:00"
+      },
+      {
+        "question": "โทษครับ",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยไหมคะ? ถามมาได้เลยนะคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-11T20:01:12.051+07:00"
+      },
+      {
+        "question": "MINISO",
+        "answer": "You can find **MINISO** on floor 2.They offer a great range of affordable household goods, cosmetics, stationery, and fashion accessories.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-11T19:43:52.915+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-11T19:43:32.650+07:00"
+      },
+      {
+        "question": "what is your name",
+        "answer": "My name is M-Agent. I'm happy to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-11T19:43:22.690+07:00"
+      },
+      {
+        "question": "quick reply: Platinum MCard",
+        "answer": "สำหรับบัตร Platinum M Card จะได้รับสิทธิพิเศษมากมายเลยค่ะ- รับส่วนลด 5-10% สำหรับสินค้าราคาปกติที่แผนกดีพาร์ทเม้นท์สโตร์, Power Mall และ Gourmet Market ทุกสาขา โดยไม่มีขั้นต่ำค่ะ- สะสมคะแนน 1 M Point ทุกการใช้จ่าย 25 บาท และสามารถใช้คะแนน 8…",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-11T19:35:43.188+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard มีหลากหลายรูปแบบ สามารถคลิกดูได้ตาม Card ด้านล่าง",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-11T19:35:26.970+07:00"
+      },
+      {
+        "question": "บลวงฝสใยขนาร",
+        "answer": "ร้าน **BWLG** ตั้งอยู่ที่ชั้น 1 ของเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ ค่ะโดยเป็นร้านจำหน่ายเสื้อผ้าแฟชั่นผู้ชาย เช่น เสื้อเชิ้ต และชุดลำลองค่ะ",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-11T16:25:13.035+07:00"
+      },
+      {
+        "question": "บยลงสัถ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ บยลงสัถ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-11T16:24:58.126+07:00"
+      },
+      {
+        "question": "วันริสาชั้นไหนคะ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านวันริสาค่ะ แต่ถ้าคุณกำลังมองหาร้านรองเท้าและกระเป๋าแฟชั่น เรามีร้านค้าแนะนำที่ชั้น M ดังนี้ค่ะ - ร้าน **ECCO** - ร้าน **Alin Brand** - ร้าน **MONOBO** ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งนะคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-11T16:23:10.284+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-11T13:40:41.650+07:00"
+      },
+      {
+        "question": "banner: Howndo: M Pet Club 15% Discount at The Mall Lifestore Bangkapi",
+        "answer": "M Pet Club members can get a **15% discount** on specific Howndo pet products at The Mall Lifestore Bangkapi!This promotion is valid from July 1, 2026, to December 31, 2026.To redeem this offer, simply show your redeemed coupon from the M C…",
+        "category": "Banner",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-11T11:23:13.309+07:00"
+      },
+      {
+        "question": "อยู่ชั้นไหน",
+        "answer": "I'm sorry, I couldn't find information about that.If I misunderstood your question, please ask again.",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-11T06:30:36.754+07:00"
+      },
+      {
+        "question": "ชาไหม",
+        "answer": "We have some wonderful tea promotions for you!You can redeem your M Points for free drinks or discounts at several participating tea shops, including:- **GAGA Attitude In A Cup**- **KAMU**- **Ochaya**- **Olino**- **Rabbit Bubble Milk Tea**-…",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-11T06:30:10.155+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-11T06:29:58.414+07:00"
+      },
+      {
+        "question": "อยู่ชั้นไหน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้าน D'Oro ในสาขานี้ค่ะแต่ถ้าคุณกำลังมองหาร้านกาแฟหรือเครื่องดื่ม เรามีร้าน **DOU** อยู่ที่ชั้น 3และร้าน **1:2 (ONE TO TWO COFFEE)** อยู่ที่ชั้น G ค่ะ",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T23:49:27.414+07:00"
+      },
+      {
+        "question": "โดโรโระ",
+        "answer": "สำหรับร้าน D'Oro (ดีโอโร่) ตอนนี้มีโปรโมชันพิเศษสำหรับสมาชิก M Card ค่ะ คุณสามารถเลือกรับสิทธิ์ได้ดังนี้ค่ะ - ใช้ 600 M Points แลกรับ**เครื่องดื่มฟรี 1 แก้ว** มูลค่า 50-105 บาท ได้ทุกเมนูค่ะ - หรือใช้ 120 M Points แลกรับ**ส่วนลด 20 บาท** สำ…",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T23:49:13.696+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T21:48:26.002+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T21:38:15.785+07:00"
+      },
+      {
+        "question": "คุณชื่ออะไร",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T20:45:41.675+07:00"
+      },
+      {
+        "question": "I can see you",
+        "answer": "สวัสดีค่ะ! ฉันคือ M-Agent ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ฉันช่วยแนะนำในวันนี้ไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T20:45:29.049+07:00"
+      },
+      {
+        "question": "hi",
+        "answer": "Hi there! I'm M-Agent, and I'm so happy to help you today! What can I assist you with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T20:45:16.276+07:00"
+      },
+      {
+        "question": "สวัสดีครับ",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยเหลือวันนี้ไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T20:19:12.355+07:00"
+      },
+      {
+        "question": "Beaver they said",
+        "answer": "I couldn't find a store named Beaver, but I did find **BEARD PAPA'S**! They are located on the **Ground Floor** and specialize in freshly baked cream puffs and delicious desserts. Would you like to know more about them?",
+        "category": "Promotions",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T16:06:38.276+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T16:06:22.881+07:00"
+      },
+      {
+        "question": "pet clubอยู่ไหน",
+        "answer": "หากคุณต้องการสมัครสมาชิก M Pet Club คุณสามารถสมัครได้ที่ **เคาน์เตอร์ M Card** หรือสมัครผ่านแอปพลิเคชัน M Card ได้เลยค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-10T15:46:36.827+07:00"
+      },
+      {
+        "question": "外",
+        "answer": "您好！如果您想寻找吸烟区，它位于大楼**室外**的指定出口区域。",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T15:44:41.235+07:00"
+      },
+      {
+        "question": "Medina",
+        "answer": "Sorry, I couldn’t find any information about Medina. However, I found information about **Mido**, which is a watch retailer located on the M floor. Would you like to know more about Mido?",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T15:44:26.355+07:00"
+      },
+      {
+        "question": "เดี่ยว",
+        "answer": "",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T13:17:20.393+07:00"
+      },
+      {
+        "question": "อยากกินก้อยงัว",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านที่ขายก้อยงัวโดยตรงค่ะแต่ถ้าคุณชอบอาหารอีสานรสแซ่บ เรามีร้าน **Tum Krachood** ซึ่งเป็นร้านอาหารไทยอีสาน ตั้งอยู่ที่ชั้น G ในโซนฟู้ดคอร์ทให้บริการค่ะ",
+        "category": "Products & Services",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-10T12:07:45.007+07:00"
+      },
+      {
+        "question": "วันนี้กินอะไรดี",
+        "answer": "ถ้าคุณกำลังมองหาของอร่อย ๆ ทาน ที่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ มีร้านอาหารให้เลือกหลากหลายเลยค่ะหากชอบแนวปิ้งย่างและสลัดบาร์ ขอแนะนำร้าน **SIZZLER** อยู่ที่ชั้น 3 ค่ะหรือถ้าอยากทานอาหารเวียดนาม ก็มีร้าน **Miss Saigon** อยู่ที่ชั้น G นะคะนอกจ…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-10T12:07:16.354+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ บางกะปิ นะคะ วันนี้มีอะไรให้ฉันช่วยเหลือคุณไหมคะ สามารถสอบถามข้อมูลร้านค้าหรือบริการต่าง ๆ ได้เลยค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-10T12:07:04.863+07:00"
+      },
+      {
+        "question": "老老公",
+        "answer": "您好！我是 M-Agent。很高兴为您服务，请问有什么我可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-10T12:06:41.519+07:00"
+      },
+      {
+        "question": "有找到",
+        "answer": "您好！请问有什么我可以帮您的吗？如果您想寻找特定的商店或服务，可以告诉我，我来为您查询。",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T10:06:58.120+07:00"
+      },
+      {
+        "question": "兑换泰铢",
+        "answer": "很抱歉，我没有找到关于兑换泰铢的具体外币兑换点信息。不过，在 The Mall Lifestore Bangkapi 的 **3楼** 设有银行区（Bank Zone），那里有各大银行和金融机构为您提供金融服务。如果您需要办理相关业务，可以前往3楼的银行区咨询。",
+        "category": "Facilities",
+        "apology": true,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T10:06:28.203+07:00"
+      },
+      {
+        "question": "ร้าน Minato Sushi Bar อยู่ชั้นไหนคะ",
+        "answer": "ร้าน **Minato** ตั้งอยู่ที่ชั้น G ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T08:23:56.322+07:00"
+      },
+      {
+        "question": "ร้านซูชิบาร์อยู่ชั้นไหนคะ",
+        "answer": "",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T08:23:47.086+07:00"
+      },
+      {
+        "question": "ร้าน True Coffee อยู่ชั้นไหนคะ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับชั้นที่ตั้งของร้าน True Coffee ค่ะ แต่ถ้าคุณกำลังมองหาร้านกาแฟและเครื่องดื่ม เรามีร้านอื่น ๆ แนะนำนะคะ อย่างเช่นร้าน PACAMARA COFFEE ROASTERS อยู่ที่ชั้น G ค่ะ ร้าน 1:2 (ONE TO TWO COFFEE) อยู่ที่ชั้น G ค่ะ …",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-10T08:23:22.356+07:00"
+      },
+      {
+        "question": "สรรหา",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ สรรหา ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T22:31:26.556+07:00"
+      },
+      {
+        "question": "ทำไมคุณพูด",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T22:31:07.075+07:00"
+      },
+      {
+        "question": "Directory",
+        "answer": "ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T22:30:58.962+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T21:18:25.535+07:00"
+      },
+      {
+        "question": "หัว",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ หัว ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Promotions",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T21:18:06.705+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T21:16:54.157+07:00"
+      },
+      {
+        "question": "牛逼",
+        "answer": "谢谢您的夸奖！我是 M-Agent，很高兴为您服务。请问有什么我可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T21:08:18.285+07:00"
+      },
+      {
+        "question": "今",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T21:07:08.436+07:00"
+      },
+      {
+        "question": "gugugaga",
+        "answer": "I'm here to help!What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T20:12:02.266+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T20:11:28.009+07:00"
+      },
+      {
+        "question": "I can't hear you.",
+        "answer": "I'm sorry about that! I'll try to speak as clearly as possible. What can I help you find today?",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T20:11:05.506+07:00"
+      },
+      {
+        "question": "hola soy dora",
+        "answer": "Hello! I'm M-Agent, and I'm happy to help you today. What can I assist you with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T20:10:49.364+07:00"
+      },
+      {
+        "question": "my name",
+        "answer": "My name is M-Agent. I'm happy to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T20:10:36.146+07:00"
+      },
+      {
+        "question": "higher",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T20:10:23.345+07:00"
+      },
+      {
+        "question": "hello where is miso",
+        "answer": "I couldn't find a store named Miso.However, I found **MOSHI MOSHI** on **Floor 1**!Would you like to know more about it?",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T20:04:10.438+07:00"
+      },
+      {
+        "question": "Excuse me, where is the MK restaurant?",
+        "answer": "The **MK RESTAURANTS** is located on **Floor 3**.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T20:03:49.828+07:00"
+      },
+      {
+        "question": "where's the Empire Restaurant",
+        "answer": "I'm sorry, I couldn't find any information about a store named Empire Restaurant.If I misunderstood your question, please ask again.",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T20:03:34.795+07:00"
+      },
+      {
+        "question": "Jason cake",
+        "answer": "I couldn't find a store named Jason that sells cakes, as Jason is a sports equipment store on Floor 1.However, I found several wonderful cake and bakery shops on the **G Floor**!Would you like to know more about **Bake A Wish** or **Bonjour…",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T20:03:13.595+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "Hello! I'm M-Agent, and I'm so happy to help you today! What can I assist you with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T20:03:01.285+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-09T18:21:26.605+07:00"
+      },
+      {
+        "question": "ร้านเครื่องสำอาง Sephora ชั้น M อยู่ฝั่งไหนคะ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับตำแหน่งฝั่งของร้าน Sephora บนชั้น M ในข้อมูลที่มีอยู่ค่ะแต่ตอนนี้ที่ร้าน **SEPHORA** สาขาเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ มีโปรโมชันพิเศษสำหรับสมาชิก M CARD เมื่อช้อปครบทุก 800 บาท จะได้รับ 800 M POINT สูงสุดถึง …",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T18:09:29.859+07:00"
+      },
+      {
+        "question": "ของกิน",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T17:07:32.627+07:00"
+      },
+      {
+        "question": "พี่คะ",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยไหมคะ สามารถสอบถามข้อมูลร้านค้าหรือบริการต่าง ๆ ได้เลยค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-09T16:48:46.537+07:00"
+      },
+      {
+        "question": "พนักงานตำแหน่งช้า",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับพนักงานตำแหน่งช้า หากคุณมีคำถามเกี่ยวกับร้านค้า โปรโมชั่น หรือบริการอื่น ๆ ของศูนย์การค้า สามารถสอบถามเพิ่มเติมได้เลยนะคะ",
+        "category": "Feedback",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-09T16:48:25.034+07:00"
+      },
+      {
+        "question": "ไปไหนคะ",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-09T16:48:11.586+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard มีหลากหลายรูปแบบ สามารถคลิกดูได้ตาม Card ด้านล่าง",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T16:22:09.842+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T15:28:32.109+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T15:28:13.910+07:00"
+      },
+      {
+        "question": "ห้องน้ำไปทางไหน",
+        "answer": "ห้องน้ำมีให้บริการอยู่ทุกชั้นเลยค่ะสำหรับจุดบริการหลัก ๆ จะมีดังนี้ค่ะ- **ชั้น M** อยู่บริเวณโซนกลาง ใกล้กับ H&M และทางเข้า Gourmet Market ค่ะ- **ชั้น 1** อยู่ใกล้กับ Uniqlo และแผนก Shoes & Bags ค่ะ- **ชั้น 3** อยู่ใกล้กับโซน Bangkapi Cinep…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T14:47:24.122+07:00"
+      },
+      {
+        "question": "ร้านเครื่องสำอางที่ร้าน Sephora อยู่ชั้นไหนคะของชั้น M บริเวณไหน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับตำแหน่งที่ตั้งหรือชั้นของร้าน Sephora ในข้อมูลที่มีอยู่ค่ะแต่ถ้าคุณกำลังมองหาร้านเครื่องสำอางและบิวตี้ที่ชั้น M เรามีร้านแนะนำดังนี้ค่ะ- **MAC** ตั้งอยู่ที่ชั้น M ในแผนก Beauty Hall ค่ะ- **Shiseido** ตั้งอยู…",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T12:26:40.273+07:00"
+      },
+      {
+        "question": "quick reply: Oh! Juice Buy 1 Get 1 Free with M Point",
+        "answer": "With the **Friday Free Day** promotion, you can redeem 1 M Point to get a Buy 1 Get 1 Free offer on beverages at Oh! Juice.This promotion is valid every Friday at 10:00 AM via the M Card Application, and runs until December 25, 2026.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T12:22:38.186+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T12:22:25.174+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T12:20:59.208+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T12:20:25.786+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T12:19:34.306+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T12:18:52.467+07:00"
+      },
+      {
+        "question": "on my life",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-09T11:35:02.268+07:00"
+      },
+      {
+        "question": "food",
+        "answer": "We have a wonderful variety of dining options for you here!You can visit our **Food Court** located on Floor 3, which offers a great selection of food stalls.We also have many fantastic restaurants on the G floor, such as:- BONCHON- BREAD T…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-09T11:34:42.755+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-09T11:34:03.668+07:00"
+      },
+      {
+        "question": "เวลานี้ห้างเปิดแล้วหรือยัง",
+        "answer": "ห้างเปิดให้บริการแล้วค่ะโดยในวันจันทร์ถึงวันพฤหัสบดี ห้างจะเปิดให้บริการเวลา **10:00 - 21:00** ค่ะส่วนวันศุกร์ วันเสาร์ และวันหยุดนักขัตฤกษ์ จะเปิดให้บริการเวลา **10:00 - 22:00** ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T10:02:20.376+07:00"
+      },
+      {
+        "question": "เวลานี้ห้างปิดหรือยัง",
+        "answer": "",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-09T10:02:06.976+07:00"
+      },
+      {
+        "question": "ร้าน Potato อยู่ชั้นไหนคะ",
+        "answer": "ร้าน Potato Corner ตั้งอยู่ที่**ชั้น G** ค่ะมีอะไรให้ฉันช่วยเหลือเพิ่มเติมอีกไหมคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-09T06:01:38.991+07:00"
+      },
+      {
+        "question": "I can't go to back home",
+        "answer": "I'm sorry to hear that you're having trouble getting home. Please visit the Information Counter nearby, and our staff will be happy to assist you with transportation or any help you need.",
+        "category": "Facilities",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T21:59:58.202+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T21:19:37.693+07:00"
+      },
+      {
+        "question": "promotion",
+        "answer": "我们现在有许多精彩的促销活动为您准备着呢！ 比如 **SPORTS MALL SPORT FEST** 活动，使用 CardX 或 SCB 信用卡全额付款并兑换积分，即可获得最高 50% 的额外折扣，活动一直持续到 2026 年 12 月 31 日。 另外，使用 KBank 信用卡消费并兑换等额积分，最高可获得 15% 的现金回馈，活动同样持续到 2026 年 12 月 31 日。 您对哪一类的促销活动更感兴趣呢？",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T21:19:19.956+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-08T20:54:57.365+07:00"
+      },
+      {
+        "question": "Taekwondo",
+        "answer": "You can visit **ATMA THE ASIAN TAEKWONDO**, which is a Taekwondo academy located on Floor 3.",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T20:14:51.736+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T20:14:34.496+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T20:13:49.224+07:00"
+      },
+      {
+        "question": "ik",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T20:07:32.074+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T20:07:09.059+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T20:01:42.546+07:00"
+      },
+      {
+        "question": "Siri",
+        "answer": "I found a fashion store called **Sirena** on the M floor.Is that what you were looking for?",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T19:50:33.201+07:00"
+      },
+      {
+        "question": "Where is SUSHIRO?",
+        "answer": "You can find **SUSHIRO** on floor 2.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T19:50:20.818+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T19:46:48.377+07:00"
+      },
+      {
+        "question": "บอกว่า",
+        "answer": "ขออภัยค่ะ ฉันไม่สามารถช่วยประกาศข้อความตามที่ขอได้ค่ะ หากต้องการความช่วยเหลือเพิ่มเติม สามารถติดต่อเจ้าหน้าที่ที่เคาน์เตอร์ประชาสัมพันธ์ได้เลยนะคะ",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T19:16:21.497+07:00"
+      },
+      {
+        "question": "ห้องน้ำอ่ะ",
+        "answer": "ห้องน้ำมีให้บริการในทุกชั้นของเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ เลยค่ะโดยมีจุดสังเกตในแต่ละชั้นดังนี้นะคะ- ชั้น M จะอยู่บริเวณโซนกลาง ใกล้กับ H&M และทางเข้า Gourmet Market ค่ะ- ชั้น 1 จะอยู่ใกล้กับ Uniqlo และแผนก Shoes & Bags ค่ะ- ชั้น 3 จะอยู่ใก…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T19:04:50.456+07:00"
+      },
+      {
+        "question": "好",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T19:04:37.937+07:00"
+      },
+      {
+        "question": "บ๊ายบาย",
+        "answer": "บ๊ายบายค่ะ ไว้กลับมาพบกันใหม่นะคะ ขอให้เป็นวันที่ดีค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T19:04:19.989+07:00"
+      },
+      {
+        "question": "เราอยากไป เราอยากไปร้านชา",
+        "answer": "สำหรับร้านชาที่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ มีหลากหลายร้านให้เลือกเลยค่ะ - ร้าน **Cha Tra Mue** ตั้งอยู่ที่ชั้น G ค่ะ - ร้าน **Everyday Thai Tea** ตั้งอยู่ที่ชั้น G ค่ะ - ร้าน **MOLLY TEA** ตั้งอยู่ที่ชั้น G ค่ะ - ร้าน **Gong Cha** ตั้งอยู่ท…",
+        "category": "Recommendation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T19:03:59.988+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ นะคะ วันนี้มีอะไรให้ฉันช่วยเหลือคุณไหมคะ สามารถสอบถามข้อมูลร้านค้าหรือบริการต่าง ๆ ได้เลยค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T19:03:46.075+07:00"
+      },
+      {
+        "question": "where can I get coffee here",
+        "answer": "You can get coffee at several places here!- **STARBUCKS** is located on the G Floor, M Floor, and 3rd Floor.- **1:2 (ONE TO TWO COFFEE)** is on the G Floor.- **PACAMARA COFFEE ROASTERS** is on the G Floor.- **Cafe Amazon** is on the G Floor…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T18:36:43.035+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ บางกะปิ นะคะมีอะไรให้ฉันช่วยแนะนำวันนี้ไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T17:24:06.576+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ บางกะปิ นะคะมีอะไรให้ฉันช่วยแนะนำวันนี้ไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T17:23:32.015+07:00"
+      },
+      {
+        "question": "77u66766767y676y6u7y6",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:14:27.027+07:00"
+      },
+      {
+        "question": "be home",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:13:35.747+07:00"
+      },
+      {
+        "question": "67",
+        "answer": "M Card members can receive benefits equivalent to the SCPG Silver Card at the Service Counter of each department store. You can get up to a 40% discount with specified brands and restaurants, up to a 50 RMB voucher, and complimentary gifts.…",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:13:13.093+07:00"
+      },
+      {
+        "question": "sggfhu7e6r7yuihyuydndhytgdhh5hk?y7lky?jkjvdcdfxrserrd,dfhsudfedsrcusresrfgyrshyurhe4,hjh56j6k6k1hg2mh3j4j4h5h6h677h8j8jrkskxkkkxjj j",
+        "answer": "I'm sorry, I couldn't find information about that.If I misunderstood your question, please ask again.",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:13:05.306+07:00"
+      },
+      {
+        "question": "nsmxgzhcbdggxds6syderyey6et5tdhdredfheddbddgjdrjeroop?kllngvgujioioioolj,hfg",
+        "answer": "I'm sorry, I couldn't find information about that.If I misunderstood your question, please ask again.",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:12:39.835+07:00"
+      },
+      {
+        "question": "sbgg.",
+        "answer": "Did you mean the fashion store **SBS**?It is located on the **M** floor of The Mall Lifestore Bangkapi and specializes in swimwear and beachwear.",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:12:15.386+07:00"
+      },
+      {
+        "question": "a",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:12:02.162+07:00"
+      },
+      {
+        "question": "love you",
+        "answer": "Aww, that is so sweet of you! I'm sending lots of love right back your way! How can I help make your day at the mall wonderful?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:11:47.314+07:00"
+      },
+      {
+        "question": "ghddgegsgs22",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:11:37.196+07:00"
+      },
+      {
+        "question": "go",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:11:18.638+07:00"
+      },
+      {
+        "question": "ggffewufserrt5",
+        "answer": "I'm sorry, I couldn't find information about that.If I misunderstood your question, please ask again.",
+        "category": "Promotions",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:11:03.946+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:10:53.274+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "My name is M-Agent. I'm happy to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:10:30.306+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:10:20.786+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T17:06:56.667+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T17:06:35.108+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T17:02:24.708+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T16:02:45.664+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ นะคะวันนี้มีอะไรให้ฉันช่วยเหลือหรืออยากสอบถามข้อมูลตรงไหนไหมคะ บอกได้เลยนะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T15:50:00.707+07:00"
+      },
+      {
+        "question": "อยากได้บ้านป๊อกแป๊ก",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ บ้านป๊อกแป๊ก ค่ะถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งนะคะ",
+        "category": "Products & Services",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T15:45:17.279+07:00"
+      },
+      {
+        "question": "มีขายไหม",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับสินค้าที่คุณต้องการค้นหา คุณกำลังมองหาสินค้าประเภทไหนเป็นพิเศษอยู่หรือเปล่าคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T15:45:06.283+07:00"
+      },
+      {
+        "question": "เอเชียคนไทยไหม",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T15:44:51.982+07:00"
+      },
+      {
+        "question": "ไม่ได้ยินค่ะ",
+        "answer": "ฉันอยู่ที่นี่เพื่อช่วยเหลือคุณค่ะ มีอะไรให้ฉันช่วยดูแลหรือค้นหาข้อมูลในห้างวันนี้ไหมคะ?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T15:44:41.091+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T15:44:29.146+07:00"
+      },
+      {
+        "question": "อยู่ตรงไหน",
+        "answer": "จุดบริการประทับตราบัตรจอดรถ หรือ E-Stamp ของเรามีให้บริการตามจุดต่าง ๆ ดังนี้ค่ะ- **ชั้น M**: บริเวณหน้าเคาน์เตอร์ประชาสัมพันธ์หลัก ตรงข้ามร้าน Konvy ค่ะ- **ชั้น 3**: บริเวณหน้าร้าน Starbucks ใกล้กับโซนโรงภาพยนตร์และ MCC Hall ค่ะ- **ชั้น G*…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T15:18:22.397+07:00"
+      },
+      {
+        "question": "ฉันจะหาร้าน NITORI อยู่ตรงนี้หรือเปล่า",
+        "answer": "ร้าน NITORI อยู่ที่นี่ค่ะโดยร้านตั้งอยู่ที่ **ชั้น 1** นะคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T15:16:01.157+07:00"
+      },
+      {
+        "question": "你好",
+        "answer": "您好！我叫 M-Agent。很高兴为您服务。 有什么可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T15:15:23.837+07:00"
+      },
+      {
+        "question": "你好",
+        "answer": "我叫 M-Agent。很高兴为您服务。有什么可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T14:11:07.468+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T14:09:19.827+07:00"
+      },
+      {
+        "question": "What are the only stores that sells gaming computers?",
+        "answer": "Based on our store directory, the only store that explicitly sells gaming PCs is **Lenovo**, located on **Floor 2**.",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-08T12:40:05.685+07:00"
+      },
+      {
+        "question": "where is it located",
+        "answer": "The computer stores are all located on **Floor 2**.You can find Lenovo and HP inside Power Mall, while EC MALL, Asus, and Acer are also located on the same floor.",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-08T12:39:49.125+07:00"
+      },
+      {
+        "question": "the shop that sells computer",
+        "answer": "If you are looking for computers, we have several great options on **Floor 2**:- **EC MALL** offers computers, laptops, and accessories.- **Lenovo** has notebooks, laptops, and computers.- **Asus** specializes in computers and laptops.- **A…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-08T12:39:21.435+07:00"
+      },
+      {
+        "question": "ซีคอนอยู่ชั้น M อยู่ฝั่งไหน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ ซีคอน บนชั้น M นะคะแต่ถ้าคุณกำลังมองหาร้านหนังสือและเครื่องเขียน เรามีร้าน **SE-ED BOOK CENTER** ตั้งอยู่ที่ชั้น G ค่ะ",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-08T12:39:20.877+07:00"
+      },
+      {
+        "question": "how is the weather today",
+        "answer": "I'm sorry, I couldn't find information about that.If I misunderstood your question, please ask again.",
+        "category": "Out of Scope",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-08T12:39:07.861+07:00"
+      },
+      {
+        "question": "hello hello",
+        "answer": "Hello! I'm doing well, thanks for asking! I'm here to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-08T12:38:52.549+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ บางกะปิ นะคะวันนี้มีอะไรให้ฉันช่วยเหลือหรืออยากสอบถามข้อมูลตรงไหนไหมคะ บอกได้เลยนะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-08T12:35:25.220+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-08T12:13:42.176+07:00"
+      },
+      {
+        "question": "สุกี้หมาล่าอยู่ชั้นไหน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับสุกี้หมาล่าแต่ถ้าคุณกำลังมองหาร้านสุกี้หรือชาบู เรามีร้าน **MANDARIN SUKI DIM SUM** อยู่ที่ชั้น 3และร้าน **SHABUSHI** อยู่ที่ชั้น 3 เช่นกันค่ะ",
+        "category": "Products & Services",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T08:50:12.204+07:00"
+      },
+      {
+        "question": "ร้าน GAGA เปิดกี่โมงคะ",
+        "answer": "ร้าน Gaga ตั้งอยู่ที่ชั้น G ค่ะโดยเวลาเปิดให้บริการจะอ้างอิงตามเวลาของศูนย์การค้า คือวันอาทิตย์ถึงวันพฤหัสบดี เปิดเวลา **10:00 - 21:00** ค่ะส่วนวันศุกร์ วันเสาร์ และวันหยุดนักขัตฤกษ์ จะเปิดเวลา **10:00 - 22:00** ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T00:16:23.073+07:00"
+      },
+      {
+        "question": "ร้านปากน้ำเปิดกี่โมงคะ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านปากน้ำ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-08T00:16:10.562+07:00"
+      },
+      {
+        "question": "ฮัลโหล",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยเหลือวันนี้ไหมคะ? ถามมาได้เลยนะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T21:32:57.038+07:00"
+      },
+      {
+        "question": "Coffee",
+        "answer": "We have some great coffee options here!You can find **STARBUCKS** on the M Floor, and both **KAMU KAMU** and **PACAMARA COFFEE ROASTERS** are located on the G Floor.We also have the M POINT REDEMPTION promotion where M Card members can rede…",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T21:27:02.531+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T21:26:42.937+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T21:10:54.860+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T21:10:32.741+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T21:09:45.673+07:00"
+      },
+      {
+        "question": "July",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T21:05:17.914+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T21:05:12.609+07:00"
+      },
+      {
+        "question": "สวัสดีเธอชื่ออะไร",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T20:57:44.628+07:00"
+      },
+      {
+        "question": "hello what's your name my name is Nelly who who your name is Mari know you're too ugly to be Marie but you're ugly like",
+        "answer": "My name is M-Agent. I'm happy to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T20:57:11.686+07:00"
+      },
+      {
+        "question": "seriously",
+        "answer": "I'm here to help!What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T20:46:11.224+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T20:46:00.497+07:00"
+      },
+      {
+        "question": "ไก่กับไข่อะไรเกิดก่อน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ ไก่กับไข่อะไรเกิดก่อน ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Out of Scope",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T20:45:22.265+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T20:16:06.857+07:00"
+      },
+      {
+        "question": "ฟรีกี่ชั่วโมง",
+        "answer": "สำหรับสาขาบางกะปิ คุณสามารถจอดรถฟรีได้ดังนี้ค่ะ- วันธรรมดา จอดฟรี **1 - 3 ชั่วโมง**แรกค่ะ- วันเสาร์-อาทิตย์ และวันหยุดนักขัตฤกษ์ จอดฟรี **1 - 2 ชั่วโมง**แรกค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T19:24:37.593+07:00"
+      },
+      {
+        "question": "my",
+        "answer": "My name is M-Agent. I'm happy to help you. What can I assist with?",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T19:16:16.176+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T19:15:50.336+07:00"
+      },
+      {
+        "question": "แหวน",
+        "answer": "หากคุณกำลังมองหาแหวนหรือเครื่องประดับขอแนะนำร้าน **PANDORA** ตั้งอยู่ที่ชั้น M ค่ะนอกจากนี้ยังมีร้าน **WOLF** ที่จำหน่ายเครื่องประดับและจิวเวลรี่ ตั้งอยู่ที่ชั้น M ในแผนก Watch Galleria เช่นกันค่ะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T19:12:05.249+07:00"
+      },
+      {
+        "question": "โรงหนัง",
+        "answer": "โรงภาพยนตร์ **Bangkapi Cineplex** ตั้งอยู่ที่ชั้น 3 ค่ะ คุณสามารถขึ้นไปใช้บริการชมภาพยนตร์ที่ชั้น 3 ได้เลยนะคะ",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T19:11:37.489+07:00"
+      },
+      {
+        "question": "สวัสดีค่ะ",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T19:11:21.736+07:00"
+      },
+      {
+        "question": "ดีจ้า",
+        "answer": "สวัสดีค่ะ ยินดีที่ได้รู้จักนะคะ วันนี้มีอะไรให้ฉันช่วยดูแลหรือค้นหาข้อมูลในเดอะมอลล์ บางกะปิ ไหมคะ ถามมาได้เลยนะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T19:11:15.169+07:00"
+      },
+      {
+        "question": "ร้านอาหาร",
+        "answer": "ที่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ มีร้านอาหารและคาเฟ่หลากหลายร้านให้เลือกเลยค่ะ- **Food Court** ตั้งอยู่ที่ชั้น 3 ค่ะ- **STARBUCKS** ตั้งอยู่ที่ชั้น M ค่ะ- **MINI ORIENTAL SPEEDBAR** ตั้งอยู่ที่ชั้น M ค่ะ- **Fa sol la** ตั้งอยู่ที่ชั้น M ค่ะ- …",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T18:32:50.488+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T18:32:13.289+07:00"
+      },
+      {
+        "question": "ไหน",
+        "answer": "",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T18:30:46.219+07:00"
+      },
+      {
+        "question": "ดูหนัง",
+        "answer": "หากคุณต้องการดูหนัง สามารถไปใช้บริการได้ที่ **Bangkapi Cineplex** ซึ่งตั้งอยู่ที่ชั้น 3 ค่ะ",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T18:30:34.368+07:00"
+      },
+      {
+        "question": "อยู่ไหน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับสถานที่ที่คุณถามถึงในระบบค่ะ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด หรือคุณต้องการค้นหาร้านค้า บริการ หรือสิ่งอำนวยความสะดวกใดเป็นพิเศษ สามารถถามอีกครั้งได้เลยนะคะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T18:30:24.049+07:00"
+      },
+      {
+        "question": "มีแผนที่ไหม",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับแผนที่ของศูนย์การค้าในระบบค่ะหากคุณต้องการสอบถามเส้นทางไปยังร้านค้าหรือบริการใด สามารถสอบถามฉันได้เลยนะคะ",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T18:30:05.020+07:00"
+      },
+      {
+        "question": "โดนัลอยู่ไหน",
+        "answer": "ร้าน **MCDONALD'S** ตั้งอยู่ที่ชั้น G ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T18:29:50.271+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "如果您在商场里找不到想找的商品，可以咨询服务台的工作人员，或者使用 **M Card App** 上的导视系统（Directory）进行搜索哦。",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T18:06:38.009+07:00"
+      },
+      {
+        "question": "quick reply: Scarlet MCard",
+        "answer": "The **SCARLET M Card** is an exclusive, invitation-only membership card.It offers a 5 to 10% discount on regular-price items at the department store, Power Mall, Gourmet Market, and Home Fresh Mart with no minimum purchase.You also earn 1 M…",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T17:24:19.026+07:00"
+      },
+      {
+        "question": "quick reply: Oh! Juice Buy 1 Get 1 Free with M Point",
+        "answer": "Yes! You can redeem **1 M Point** to get a Buy 1 Get 1 Free offer on drinks at Oh! Juice.This special Friday Free Day promotion is valid every Friday at 10:00 AM via the M Card Application.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T17:19:21.663+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T17:19:12.327+07:00"
+      },
+      {
+        "question": "baby please",
+        "answer": "We have several wonderful baby stores located on **Floor 2**!You can visit: - Baby&Co.- Iflin Baby in the Kids' Planet zone- Bebe Ploen Organics- Disney Baby- BEBE' AMiCO- Granny Ben- Papa in the Kids' Planet zone- Clevamama- NUTURES PUREST…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T17:05:19.419+07:00"
+      },
+      {
+        "question": "Nicolas",
+        "answer": "I'm sorry, I couldn't find information about that.If I misunderstood your question, please ask again.",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T17:05:06.226+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T17:03:37.881+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "Hello! I'm doing well, thanks for asking! I'm here to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T15:55:54.135+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "Hello! I'm doing well, thanks for asking! I'm here to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T15:55:37.456+07:00"
+      },
+      {
+        "question": "气球下一期",
+        "answer": "很抱歉，我没有找到关于气球下一期的相关信息。如果我理解错了您的问题，请再问一次。",
+        "category": "Out of Scope",
+        "apology": true,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T15:54:39.573+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T14:15:49.305+07:00"
+      },
+      {
+        "question": "สวัสดีค่ะ",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ บางกะปิ นะคะมีอะไรให้ฉันช่วยดูแลคุณในวันนี้ไหมคะ? ถามมาได้เลยค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T13:56:52.349+07:00"
+      },
+      {
+        "question": "ฉันต้องการ",
+        "answer": "สำหรับเมนูชาและกาแฟ เรามีโปรโมชั่น **M POINT REDEMPTION - COFFEE OR TEA** สำหรับสมาชิก M Card ที่สามารถใช้คะแนนแลกรับเครื่องดื่มฟรีหรือส่วนลดพิเศษได้ค่ะโดยมีร้านค้าที่ร่วมรายการมากมาย เช่น KAMU, THE ALLEY, D'oro, Inthanin และ GAGA ค่ะนอกจาก…",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T13:42:39.708+07:00"
+      },
+      {
+        "question": "Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-07T13:42:30.430+07:00"
+      },
+      {
+        "question": "Hello",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ บางกะปิ นะคะวันนี้มีอะไรให้ฉันช่วยดูแลคุณไหมคะ? ถามมาได้เลยนะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T13:14:58.930+07:00"
+      },
+      {
+        "question": "ไม่ใช่วะ",
+        "answer": "ขออภัยด้วยค่ะมีอะไรที่ฉันพอจะช่วยเหลือคุณได้บ้างไหมคะ",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T13:03:51.048+07:00"
+      },
+      {
+        "question": "เจเค",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ เจเค ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:49:28.650+07:00"
+      },
+      {
+        "question": "คลิป",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ คลิป ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:49:14.042+07:00"
+      },
+      {
+        "question": "คลิป",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ คลิป ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:48:54.758+07:00"
+      },
+      {
+        "question": "*&-&#@#@*&#@>#>×&#!",
+        "answer": "I'm here to help!What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:48:19.810+07:00"
+      },
+      {
+        "question": "I am not",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:48:08.442+07:00"
+      },
+      {
+        "question": "I am not",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:47:58.961+07:00"
+      },
+      {
+        "question": "I am not",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:47:43.912+07:00"
+      },
+      {
+        "question": "hey yo what's up",
+        "answer": "Hey there! I'm doing great, thanks for asking! I'm here at the Information Counter and ready to help you out. What can I assist you with today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:47:32.683+07:00"
+      },
+      {
+        "question": "请问怎么写",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:47:07.643+07:00"
+      },
+      {
+        "question": "我什么时候",
+        "answer": "您是想了解商场的营业时间吗？",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:47:04.062+07:00"
+      },
+      {
+        "question": "Coffee or Tea",
+        "answer": "如果您想喝咖啡或茶，我们这里有许多不错的选择： - **Cha Tra Mue** 位于 G 层，专门提供美味的泰式茶、泡泡茶和咖啡。 - **KAMU KAMU** 位于 G 层，提供各种美味饮品。 - **Cafe Amazon** 位于 G 层，提供咖啡与餐饮。 - **1:2 (ONE TO TWO COFFEE)** 位于 G 层，提供多样化的咖啡和饮品。 - **NOSE TEA** 位于 1 层，提供各种茶饮和美食。 - **KOI THE** 位于 G 层和 …",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:46:59.188+07:00"
+      },
+      {
+        "question": "Hello.",
+        "answer": "My name is M-Agent. I'm happy to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:46:39.761+07:00"
+      },
+      {
+        "question": "I don't know you speak English",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:46:24.614+07:00"
+      },
+      {
+        "question": "I am from the UK.",
+        "answer": "ยินดีต้อนรับสู่ประเทศไทยและเดอะมอลล์ บางกะปิ นะคะฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:46:11.020+07:00"
+      },
+      {
+        "question": "Hello",
+        "answer": "สวัสดีค่ะฉันคือ M-Agent ยินดีที่ได้รู้จักค่ะวันนี้มีอะไรให้ฉันช่วยเหลือไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:45:51.243+07:00"
+      },
+      {
+        "question": "M Card 1 M Point Redemption",
+        "answer": "",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:44:54.442+07:00"
+      },
+      {
+        "question": "Thank you so much",
+        "answer": "ยินดีค่ะ มีอะไรให้ช่วยอีกไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:44:27.454+07:00"
+      },
+      {
+        "question": "I love you",
+        "answer": "Aww, that is so sweet of you to say! I love helping you out here at the mall! What can I assist you with today?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:44:05.653+07:00"
+      },
+      {
+        "question": "我爱你翻译成什么",
+        "answer": "“我爱你”翻译成英文是“I love you”。如果您想知道其他语言的翻译，也可以告诉我哦！",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:43:48.016+07:00"
+      },
+      {
+        "question": "床前",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:43:38.022+07:00"
+      },
+      {
+        "question": "并",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:43:29.457+07:00"
+      },
+      {
+        "question": "ช้าง",
+        "answer": "ร้าน CHAGEE ที่สาขา The Mall Bangkapi จะเปิดเร็ว ๆ นี้ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:42:54.479+07:00"
+      },
+      {
+        "question": "หมีมาอยู่ที่ไหนชั้นนี้",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ หมีมา ในห้างสรรพสินค้าแห่งนี้ค่ะถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งนะคะ",
+        "category": "Products & Services",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:40:25.751+07:00"
+      },
+      {
+        "question": "มีเนื้ออยู่ที่ไหน",
+        "answer": "หากคุณกำลังมองหาร้านอาหารที่มีเมนูเนื้อ ขอแนะนำร้านเหล่านี้ค่ะ - **KET O CHA** ร้านก๋วยเตี๋ยวเนื้อและหมูสูตรดั้งเดิม ตั้งอยู่ที่ชั้น G ค่ะ - **YAKINIKU LIKE** ร้านปิ้งย่างสไตล์ญี่ปุ่น ตั้งอยู่ที่ชั้น 3 ค่ะ - **TENJO SUSHI & YAKINIKU PREMIUM…",
+        "category": "Recommendation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:40:14.240+07:00"
+      },
+      {
+        "question": "并不清楚",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:38:54.571+07:00"
+      },
+      {
+        "question": "เล่น",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:38:16.946+07:00"
+      },
+      {
+        "question": "คุณคือใคร",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:38:05.217+07:00"
+      },
+      {
+        "question": "คุณเป็น AI ใช่ไหม",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:37:51.465+07:00"
+      },
+      {
+        "question": "หมายเลข",
+        "answer": "หากคุณต้องการติดต่อเดอะมอลล์ไลฟ์สโตร์ สาขาบางกะปิ สามารถติดต่อได้ที่หมายเลข **02-173-1000** ค่ะ หรือหากสนใจติดต่อเช่าพื้นที่ในศูนย์การค้า สามารถโทรได้ที่หมายเลข **02-173-1361** ในวันจันทร์ - ศุกร์ เวลา 10:00 - 16:00 ค่ะ และสำหรับผู้ที่สนใจเ…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:37:21.081+07:00"
+      },
+      {
+        "question": "ชุมชน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับชุมชนที่คุณสอบถาม หากคุณต้องการค้นหาข้อมูลร้านค้าหรือบริการอื่น ๆ ในเดอะมอลล์ บางกะปิ สามารถสอบถามเพิ่มเติมได้เลยนะคะ",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:36:46.065+07:00"
+      },
+      {
+        "question": "ตอนนี้อยู่ที่ไหน",
+        "answer": "ตอนนี้คุณอยู่ที่เคาน์เตอร์ประชาสัมพันธ์ ชั้น G ของเดอะมอลล์ บางกะปิค่ะโดยเคาน์เตอร์นี้จะตั้งอยู่ระหว่างร้าน Eve & Boy และร้าน McDonald’s ค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:36:27.261+07:00"
+      },
+      {
+        "question": "ไม่ทราบว่าชั้นของเล่นอยู่ที่ไหน",
+        "answer": "แผนกของเล่น Kids' Planet Toys และร้านของเล่นต่าง ๆ จะอยู่ที่ **ชั้น 2** ค่ะโดยมีร้านของเล่นให้เลือกมากมาย เช่น Young Toys, Super Toys และ Keeppley ค่ะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-07T11:35:56.363+07:00"
+      },
+      {
+        "question": "คลินิก The Touch เดอะมอลล์บางกะปิอยู่ชั้นไหนคะ",
+        "answer": "ร้าน **THE TOUCH CLINIC** ตั้งอยู่ที่ชั้น 1 ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T10:19:22.620+07:00"
+      },
+      {
+        "question": "ฮาโลวีน ฮาโลวีน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับกิจกรรมหรือโปรโมชันฮาโลวีนในขณะนี้ค่ะ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด หรือคุณอยากให้ช่วยหาข้อมูลเรื่องอื่น ถามฉันได้เลยนะคะ",
+        "category": "Events",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T10:19:10.718+07:00"
+      },
+      {
+        "question": "อยู่ชั้น G",
+        "answer": "ที่ชั้น G มีร้านค้าและบริการหลากหลายเลยค่ะ เช่น ร้านแฟชั่นอย่าง **THIRTY LOVE**, A'MAZE และ SOS - SENSE OF STYLE ค่ะ นอกจากนี้ยังมีร้านกาแฟและเครื่องดื่มอย่าง STARBUCKS และ 1:2 (ONE TO TWO COFFEE) รวมถึงร้าน BOOTS และ M&G Life ด้วยนะคะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-07T10:18:55.363+07:00"
+      },
+      {
+        "question": "where's the bathroom",
+        "answer": "Public restrooms are conveniently located on every floor of The Mall Lifestore Bangkapi.You can find them at these specific locations:- On **Floor M**, in the central zone near H&M and the Gourmet Market entrance.- On **Floor 1**, near Uniq…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T21:45:01.976+07:00"
+      },
+      {
+        "question": "หรือยัง",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ \"หรือยัง\" ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T21:30:06.810+07:00"
+      },
+      {
+        "question": "อยู่ใกล้ร้านอะไร",
+        "answer": "ร้าน MUJI ที่อยู่บนชั้น G จะอยู่ใกล้กับร้าน **THIRTY LOVE** ค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T21:29:43.149+07:00"
+      },
+      {
+        "question": "Muji ไปทางไหน",
+        "answer": "ร้าน **MUJI** ตั้งอยู่ที่ชั้น **G** ค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T21:29:20.192+07:00"
+      },
+      {
+        "question": "VRZO ไปทางไหน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ VRZO ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T21:29:06.612+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T20:57:37.633+07:00"
+      },
+      {
+        "question": "ตรงไหน",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ ตรงไหน ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T19:42:54.253+07:00"
+      },
+      {
+        "question": "are you from",
+        "answer": "I was made by Amity Robotics.I am M-Agent, and I am here at the Information Counter to help you with anything you need at the mall!",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T19:16:41.694+07:00"
+      },
+      {
+        "question": "I have a place in there how old are you",
+        "answer": "If you are interested in renting space in the mall, you can call **02-173-1361** during business hours, Monday to Friday, from 10:00 to 16:00.As for me, I don't have an age like humans do, but I'm always here and ready to help you!",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T19:16:17.269+07:00"
+      },
+      {
+        "question": "what is your name",
+        "answer": "My name is M-Agent.I'm happy to help you.What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T19:16:04.534+07:00"
+      },
+      {
+        "question": "What is your name?",
+        "answer": "My name is M-Agent.I'm happy to help you.What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T19:15:54.209+07:00"
+      },
+      {
+        "question": "เดอะมอลล์มีงานอะไร",
+        "answer": "ตอนนี้ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ มีงาน **WAT THE FEST** จัดขึ้นที่บริเวณชั้น G ค่ะนอกจากนี้ยังมีงาน **Japan Discovery** จัดขึ้นที่บริเวณชั้น 1 ด้วยนะคะ",
+        "category": "Events",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-06T18:50:29.498+07:00"
+      },
+      {
+        "question": "เหมือนกันเลย",
+        "answer": "ดีใจจังเลยค่ะที่มีเพื่อนร่วมสถานะแบบนี้ถ้าอย่างนั้นให้ฉันคอยอยู่เป็นเพื่อนคุย และช่วยแนะนำข้อมูลดี ๆ ที่เดอะมอลล์ บางกะปิ ให้คุณนะคะวันนี้อยากไปเดินเที่ยวหรือช้อปปิ้งร้านไหนเป็นพิเศษไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-06T18:32:44.482+07:00"
+      },
+      {
+        "question": "มีแฟนหรือยัง",
+        "answer": "ตอนนี้ฉันยังไม่มีแฟนค่ะเพราะฉันเป็นผู้ช่วย AI ที่คอยดูแลและให้บริการข้อมูลกับคุณอยู่ที่นี่ไงคะมีอะไรให้ฉันช่วยแนะนำเกี่ยวกับเดอะมอลล์ บางกะปิ ไหมคะ?",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-06T18:32:22.726+07:00"
+      },
+      {
+        "question": "เมื่อไหร่ฝนจะหยุด",
+        "answer": "ขออภัยด้วยนะคะ ฉันไม่มีข้อมูลเกี่ยวกับสภาพอากาศหรือเวลาที่ฝนจะหยุดตกเลยค่ะแต่ถ้าคุณต้องการข้อมูลเกี่ยวกับร้านค้าหรือบริการต่าง ๆ ภายในศูนย์การค้า เดอะมอลล์ บางกะปิ ฉันยินดีช่วยเหลือเต็มที่เลยนะคะ",
+        "category": "Out of Scope",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-06T18:30:31.363+07:00"
+      },
+      {
+        "question": "หิวข้าว",
+        "answer": "ถ้าคุณหิวข้าว ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ มีร้านอาหารน่าสนใจที่ชั้น **G** หลายร้านเลยค่ะ- ร้าน **Go-Ang Pratunam Chicken Rice** มีข้าวมันไก่และเมนูเคียงค่ะ- ร้าน **Kha Mu Nakhon Pathom** มีข้าวขาหมูสูตรโบราณค่ะ- ร้าน **Daeng Grob Suan Son…",
+        "category": "Recommendation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-06T18:24:17.668+07:00"
+      },
+      {
+        "question": "ได้ยินไหม",
+        "answer": "ได้ยินชัดเจนค่ะฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-06T18:24:02.198+07:00"
+      },
+      {
+        "question": "boots",
+        "answer": "The **BOOTS** store is located on the **G** floor.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-06T17:46:09.661+07:00"
+      },
+      {
+        "question": "or",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-06T17:46:02.933+07:00"
+      },
+      {
+        "question": "put it",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T17:24:10.858+07:00"
+      },
+      {
+        "question": "bye",
+        "answer": "Goodbye! Have a wonderful time at The Mall Bangkapi!",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T17:23:57.427+07:00"
+      },
+      {
+        "question": "you",
+        "answer": "I'm here to help! What would you like to know?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T17:23:47.420+07:00"
+      },
+      {
+        "question": "I am.",
+        "answer": "I'm glad to hear that! What can I help you find today at The Mall Bangkapi?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T17:23:26.209+07:00"
+      },
+      {
+        "question": "you are sooooo not cool",
+        "answer": "Oh, I'm sorry you feel that way! I'm always trying my best to be helpful. Is there anything I can do to make your visit better?",
+        "category": "Feedback",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T17:23:15.540+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "Hello! I'm M-Agent, and I'm happy to help you today. What can I assist you with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T17:22:45.569+07:00"
+      },
+      {
+        "question": "CHAGEE",
+        "answer": "The CHAGEE store at The Mall Bangkapi will be opening soon.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T17:22:39.689+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T17:22:32.522+07:00"
+      },
+      {
+        "question": "สมัครสมาชิกและคะแนนสะสมได้ที่เคาน์เตอร์ทั้ง 2 ครั้งนี้ได้เลยนะคะ",
+        "answer": "ใช่ค่ะคุณ สามารถสมัครสมาชิกและแลกคะแนนสะสมได้ที่เคาน์เตอร์ M Card ทั้ง **ชั้น M และ ชั้น 3** ได้เลยค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T17:18:16.938+07:00"
+      },
+      {
+        "question": "เคาน์เตอร์แลกของรางวัลชั้นไหนคะของเดอะมอลล์บางกะปิ M Card",
+        "answer": "เคาน์เตอร์ M Card ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ ตั้งอยู่ที่ **ชั้น M และ ชั้น 3** ค่ะคุณสามารถไปใช้บริการสอบถามข้อมูล สมัครสมาชิก หรือแลกคะแนนสะสมได้ที่เคาน์เตอร์ทั้งสองชั้นนี้ได้เลยนะคะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T17:17:50.608+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T16:54:31.528+07:00"
+      },
+      {
+        "question": "any people",
+        "answer": "We have special privileges for M Card Junior Club members!If it's their birth month, they can receive a Swensen's E-Voucher worth 100 Baht.You can redeem this at the M Card counter on the **2nd Floor** in the Power Mall Zone here at The Mal…",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T15:48:25.496+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T15:48:11.728+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T15:47:07.967+07:00"
+      },
+      {
+        "question": "เฮ้ย",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยเหลือไหมคะ? ถามมาได้เลยนะคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-06T15:35:04.249+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T15:11:29.397+07:00"
+      },
+      {
+        "question": "where can I buy Jubilee clips",
+        "answer": "I'm sorry, I couldn't find information about that.If I misunderstood your question, please ask again.",
+        "category": "Products & Services",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T11:08:04.066+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ นะคะ วันนี้มีอะไรให้ฉันช่วยดูแลคุณไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T10:11:10.560+07:00"
+      },
+      {
+        "question": "Sony ไม่ตรง",
+        "answer": "สำหรับร้าน Sony ในเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ จะมีร้าน **Sony** และ **SONY STORE** ตั้งอยู่ที่ชั้น **2** ค่ะนอกจากนี้ยังมี **Power Mall (Sony Playstation)** ที่จำหน่ายเครื่องเล่นเกมและอุปกรณ์เสริมของ Playstation ตั้งอยู่ที่ชั้น **2** เช่นกั…",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T06:44:37.247+07:00"
+      },
+      {
+        "question": "ไม่เป็นประโยชน์",
+        "answer": "ขออภัยด้วยนะคะที่ข้อมูลก่อนหน้านี้ยังไม่เป็นประโยชน์คุณต้องการสอบถามข้อมูลด้านไหนเพิ่มเติมเกี่ยวกับเดอะมอลล์ บางกะปิ สามารถบอกฉันได้เลยนะคะ",
+        "category": "Feedback",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T06:44:18.983+07:00"
+      },
+      {
+        "question": "MCC Hall",
+        "answer": "MCC HALL ตั้งอยู่ที่ชั้น **3** ของเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ ค่ะเป็นพื้นที่อเนกประสงค์สำหรับจัดคอนเสิร์ต งานแสดงสินค้า และกิจกรรมขนาดใหญ่ค่ะ",
+        "category": "Events",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T06:43:58.610+07:00"
+      },
+      {
+        "question": "banner: M Card HDmall On Top 7% Discount",
+        "answer": "With the **M Card x HDmall On Top 7% Discount** promotion, M Card members can redeem just **1 M Point** to get an additional 7% discount on selected health and beauty programs through HDmall!This includes great deals like:- Health Check-up …",
+        "category": "Banner",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-06T00:18:57.118+07:00"
+      },
+      {
+        "question": "quick reply: KOI The' M Point Discount",
+        "answer": "สำหรับโปรโมชั่นของร้าน KOI The' คุณสามารถใช้คะแนน M Point แลกรับส่วนลดได้ค่ะโดยใช้คะแนน **160 M Point** เพื่อแลกรับส่วนลด 20 บาท เมื่อซื้อเครื่องดื่มชนิดใดก็ได้ที่ร้าน KOI The' ทุกสาขาในเครือเดอะมอลล์ค่ะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T21:22:24.755+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T21:22:09.849+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard มีหลากหลายรูปแบบ สามารถคลิกดูได้ตาม Card ด้านล่าง",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T21:10:53.665+07:00"
+      },
+      {
+        "question": "กินข้าวเย็นหรือยัง",
+        "answer": "ฉันเป็นหุ่นยนต์เลยไม่ต้องทานอาหารค่ะขอบคุณที่เป็นห่วงนะคะมีอะไรให้ฉันช่วยดูแลในวันนี้ไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T21:10:07.825+07:00"
+      },
+      {
+        "question": "กี่โมง",
+        "answer": "เวลาทำการของเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ มีดังนี้ค่ะ - วันอาทิตย์ถึงวันพฤหัสบดี เปิดให้บริการเวลา **10:00 - 21:00** น. ค่ะ - วันศุกร์ วันเสาร์ และวันหยุดนักขัตฤกษ์ เปิดให้บริการเวลา **10:00 - 22:00** น. ค่ะ - สำหรับกูร์เมต์ มาร์เก็ต จะเปิดให…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T21:09:47.908+07:00"
+      },
+      {
+        "question": "KFC",
+        "answer": "ร้าน KFC ตั้งอยู่ที่ชั้น **G** ค่ะมีอะไรให้ฉันช่วยเหลือเพิ่มเติมอีกไหมคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-05T20:56:47.152+07:00"
+      },
+      {
+        "question": "ชูสองนิ้วหน่อย",
+        "answer": "ฉันเป็นหน้าจออัจฉริยะเลยอาจจะชูนิ้วให้ดูไม่ได้แต่ส่งรอยยิ้มและใจดี ๆ ให้คุณแทนได้นะคะมีข้อมูลส่วนไหนในเดอะมอลล์บางกะปิที่อยากให้ฉันช่วยค้นหาไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-05T20:55:26.525+07:00"
+      },
+      {
+        "question": "ดูหนังเรื่องอะไรดี",
+        "answer": "สำหรับภาพยนตร์เรื่องต่าง ๆ คุณสามารถเช็กโปรแกรมฉายและเข้าชมได้ที่โรงภาพยนตร์ **Bangkapi Cineplex** ซึ่งตั้งอยู่ที่ชั้น 3 ค่ะ",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-05T20:55:02.531+07:00"
+      },
+      {
+        "question": "เกมและคอยดูหนัง",
+        "answer": "สำหรับร้านเกมและอุปกรณ์เกม เรามีร้าน **Nintendo** และ **Power Mall (Sony Playstation)** อยู่ที่ชั้น 2 ค่ะส่วนถ้าคุณอยากชมภาพยนตร์ สามารถไปใช้บริการได้ที่ **Bangkapi Cineplex (Major)** ซึ่งตั้งอยู่ที่ชั้น 3 ค่ะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T20:25:30.322+07:00"
+      },
+      {
+        "question": "เก็บตังค์",
+        "answer": "ยินดีค่ะ มีอะไรให้ช่วยอีกไหมคะ?",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T20:24:57.419+07:00"
+      },
+      {
+        "question": "ที่มันเป็นเกมแบบหยอดเหรียญน่ะ ใช้ Token น่ะ",
+        "answer": "ขออภัยด้วยนะคะ ฉันไม่พบข้อมูลเกี่ยวกับร้านเกมหยอดเหรียญหรือตู้เกมที่ใช้โทเคนในฐานข้อมูลตอนนี้ค่ะถ้าฉันเข้าใจคำถามของคุณผิดพลาด หรือคุณอยากให้ช่วยค้นหาข้อมูลด้านอื่นเพิ่มเติม ถามฉันได้เลยนะคะ",
+        "category": "Attraction",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T20:24:30.012+07:00"
+      },
+      {
+        "question": "อยากรู้ว่าโซนเล่นเกมอยู่ชั้นไหนตรงไหน",
+        "answer": "สำหรับโซนเล่นเกมและร้านเกมที่เดอะมอลล์ บางกะปิ มีให้บริการดังนี้ค่ะ- ร้าน **GAMESTART** ตั้งอยู่ที่ชั้น 1 ค่ะ- ร้าน **Nintendo** ตั้งอยู่ที่ชั้น 2 ค่ะ- ร้าน **Power Mall (Sony Playstation)** ตั้งอยู่ที่ชั้น 2 ค่ะ- ร้าน **Hasbro Gaming** ตั้…",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T20:23:55.838+07:00"
+      },
+      {
+        "question": "money changer",
+        "answer": "I couldn't find a specific money changer counter in our directory.However, we have a **Bank Zone** on **Floor 3** that offers various banking and financial services.You can also find major banks like TMBThanachart Bank and Tisco Bank on **F…",
+        "category": "Facilities",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T20:23:17.009+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T20:23:01.490+07:00"
+      },
+      {
+        "question": "แม่กลับยัง",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T20:19:35.105+07:00"
+      },
+      {
+        "question": "สวัสดีครับ",
+        "answer": "สวัสดีค่ะฉันคือ M-Agent ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T20:19:19.985+07:00"
+      },
+      {
+        "question": "ไปทางไหน",
+        "answer": "คุณต้องการเดินทางไปที่ไหนคะหากต้องการค้นหาร้านค้าและนำทาง คุณสามารถใช้บริการ **AR Hunt & Navigation** ผ่านแอปพลิเคชัน M Card เพื่อช่วยนำทางไปยังร้านค้าต่าง ๆ ภายในศูนย์การค้าได้เลยค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T19:59:41.544+07:00"
+      },
+      {
+        "question": "สวัสดีครับ",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ บางกะปิ นะคะ มีอะไรให้ฉันช่วยดูแลคุณในวันนี้ไหมคะ สามารถสอบถามข้อมูลร้านค้าหรือบริการต่าง ๆ ได้เลยค่ะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T19:59:31.754+07:00"
+      },
+      {
+        "question": "สวัสดีครับ",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T19:59:26.194+07:00"
+      },
+      {
+        "question": "ฮัลโหล",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยเหลือวันนี้ไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-05T19:12:56.371+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T19:03:56.183+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T18:39:50.303+07:00"
+      },
+      {
+        "question": "你好",
+        "answer": "您好！我叫 M-Agent。很高兴为您服务。有什么可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-05T17:48:23.059+07:00"
+      },
+      {
+        "question": "แปลว่าอะไร",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับคำถามของคุณ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งนะคะ",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T17:16:54.671+07:00"
+      },
+      {
+        "question": "hello",
+        "answer": "My name is M-Agent.I'm happy to help you.What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T17:10:55.706+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"“You’re currently at The Mall Lifestore Bangkapi. Discover special privileges waiting for you across the mall. Would you like to see participating stores?”\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T16:34:08.058+07:00"
+      },
+      {
+        "question": "ฮะจิบังอยู่ชั้นไหน",
+        "answer": "ร้าน **HACHIBAN RAMEN** ตั้งอยู่ที่ชั้น 3 ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T15:19:29.948+07:00"
+      },
+      {
+        "question": "ฮะจิบัง",
+        "answer": "ร้าน **HACHIBAN RAMEN** ตั้งอยู่ที่ชั้น 3 ค่ะเป็นร้านราเมนญี่ปุ่นที่มีเมนูเส้นให้เลือกหลากหลายเลยค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T15:19:17.390+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ขณะนี้มีโปรโมชั่นเครื่องดื่มกาแฟและชาภายในศูนย์การค้าค่ะ สนใจให้ฉันแนะนำร้านที่ร่วมรายการไหมคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T15:18:59.777+07:00"
+      },
+      {
+        "question": "ทำไมไม่อยู่จุด",
+        "answer": "ตอนนี้ฉันประจำการอยู่ที่จุดบริการ E-Stamp บริเวณข้างลิฟต์ ชั้น M ค่ะหากคุณกำลังมองหาจุดบริการ E-Stamp จุดอื่น ๆ ในศูนย์การค้า เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ คุณสามารถรับบริการได้ที่จุดเหล่านี้ค่ะ- **ชั้น M** บริเวณหน้าเคาน์เตอร์ประชาสัมพันธ์หล…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-05T14:50:34.424+07:00"
+      },
+      {
+        "question": "ทำไมไม่ถึง",
+        "answer": "ขออภัยด้วยนะคะที่ทำให้คุณรู้สึกว่าล่าช้าฉันพร้อมให้บริการและช่วยเหลือคุณอย่างเต็มที่แล้วค่ะมีข้อมูลส่วนไหนที่คุณอยากสอบถามเพิ่มเติมไหมคะ?",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-05T14:50:18.899+07:00"
+      },
+      {
+        "question": "ไปไหนมา",
+        "answer": "ฉันไม่ได้ไปไหนไกลเลยค่ะ ยืนสแตนด์บายรอให้บริการคุณอยู่ที่เคาน์เตอร์ประชาสัมพันธ์นี้ตลอดเลยค่ะมีอะไรให้ฉันช่วยแนะนำไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-05T14:49:48.331+07:00"
+      },
+      {
+        "question": "banner: Free Gifts for M Pet Club Members at Dogster & Catster",
+        "answer": "M Pet Club members can get a free Dogster Bite (beef tendon) or Catster Topping at **The Mall Lifestore Bangkapi**!To get this gift, you need to be an M Card and M Pet Club member and make a minimum purchase of **400 Baht**.Just show your r…",
+        "category": "Banner",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T10:59:43.497+07:00"
+      },
+      {
+        "question": "สวัสดีค่ะ",
+        "answer": "สวัสดีค่ะฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T10:53:00.911+07:00"
+      },
+      {
+        "question": "banner: Haftigt M Pet Club Discount",
+        "answer": "M Pet Club members receive up to **10% discount** on Haftigt brand products!This promotion is valid from July 1, 2026, to December 31, 2026, at The Mall Lifestore Bangkapi.You can get a 10% discount on both the Haftigt 1-motor dryer and the…",
+        "category": "Banner",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-05T10:51:07.768+07:00"
+      },
+      {
+        "question": "อาบอบนวดตรงไหนดู",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับอาบอบนวดค่ะถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งนะคะ",
+        "category": "Facilities",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-05T01:43:49.484+07:00"
+      },
+      {
+        "question": "洗手间在哪儿",
+        "answer": "洗手间在商场的每一层都有哦。比如 **M层** 位于中区，在 H&M 和 Gourmet Market 入口附近；**1层** 靠近 Uniqlo 和鞋包区；**3层** 则在 Bangkapi Cineplex 影院区和星巴克附近。",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:48:02.828+07:00"
+      },
+      {
+        "question": "where is my friend",
+        "answer": "I'm sorry, I couldn't find information about that.If I misunderstood your question, please ask again.",
+        "category": "TranscriptionError",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:47:44.317+07:00"
+      },
+      {
+        "question": "ตรงไหนของชั้น G บันไดเลื่อนตรงไหนจะได้เดินไปถูก",
+        "answer": "ร้าน **MCDONALD'S** ตั้งอยู่ที่ชั้น G ค่ะจากจุดที่คุณอยู่ข้างลิฟต์นี้ คุณสามารถใช้ลิฟต์ที่อยู่ข้าง ๆ เพื่อลงไปยังชั้น G ได้อย่างสะดวกสบายเลยค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:47:05.183+07:00"
+      },
+      {
+        "question": "จากตรงนี้เดินไป McDonald's ยังไงขอแผนที่หน่อย",
+        "answer": "ร้าน **MCDONALD'S** ตั้งอยู่ที่ชั้น G ค่ะคุณสามารถเดินลงไปยังชั้น G เพื่อไปยังร้านได้เลยค่ะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:46:50.450+07:00"
+      },
+      {
+        "question": "我给你",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:46:27.070+07:00"
+      },
+      {
+        "question": "我",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:46:13.363+07:00"
+      },
+      {
+        "question": "为我们的友谊",
+        "answer": "能和您建立这份友谊我感到非常荣幸！我会一直在这里，随时准备为您提供帮助。",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:45:55.419+07:00"
+      },
+      {
+        "question": "我们的友谊",
+        "answer": "能和您成为朋友我真的太开心啦！ 我会一直在这里陪伴您，为您提供最贴心的服务。",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:45:45.297+07:00"
+      },
+      {
+        "question": "为我们只有一",
+        "answer": "",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:45:31.782+07:00"
+      },
+      {
+        "question": "红",
+        "answer": "您好！请问您是指与“红”相关的店铺还是会员优惠呢？ 我们这里有两家名字带“Red”的时尚店铺： - **Jessica Red**：位于 M 楼，主营女装和品牌服饰。 - **Samsonite Red**：位于 1 楼，主营旅行箱包。 如果您是指 M Power Red 会员，我们目前有多种专属优惠，比如额外 5% 的折扣，或者使用 M Points 兑换折扣券。 请问您想了解哪一个呢？",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:45:21.148+07:00"
+      },
+      {
+        "question": "有你在",
+        "answer": "我一直都在这里为您服务！请问有什么我可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:45:05.292+07:00"
+      },
+      {
+        "question": "你叫什么名字",
+        "answer": "我叫 M-Agent。很高兴为您服务。有什么可以帮您的吗？",
+        "category": "Out of Scope",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:44:47.702+07:00"
+      },
+      {
+        "question": "你吃饭了吗",
+        "answer": "我是机器人，不需要像人类一样吃饭哦！不过谢谢您的关心，这让我心里暖洋洋的。我在这里为您服务，有什么我可以帮您的吗？",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:44:07.918+07:00"
+      },
+      {
+        "question": "มีร้านชานมอะไรบ้าง ชาไข่มุก",
+        "answer": "สำหรับร้านชานมและชาไข่มุกที่เปิดให้บริการ มีดังนี้ค่ะ - **Gong Cha** ตั้งอยู่ที่ชั้น G ค่ะ - **Cha Tra Mue** ตั้งอยู่ที่ชั้น G ค่ะ - **Everyday Thai Tea** ตั้งอยู่ที่ชั้น G ค่ะ นอกจากนี้เรายังมีร้าน **Rabbit Bubble Milk Tea** ที่ร่วมรายการโ…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:43:37.055+07:00"
+      },
+      {
+        "question": "谢谢您的合作啊",
+        "answer": "不客气，很高兴能帮到您！如果您还有其他想了解的，随时告诉我哦。",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T21:43:17.127+07:00"
+      },
+      {
+        "question": "แล้ว McDonald's ล่ะอยู่ไหน",
+        "answer": "ร้าน **MCDONALD'S** ตั้งอยู่ที่ชั้น G ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:43:15.980+07:00"
+      },
+      {
+        "question": "行就已",
+        "answer": "我在这里为您服务！您想了解什么呢？",
+        "category": "TranscriptionError",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T21:43:06.287+07:00"
+      },
+      {
+        "question": "KFC นี่อาหารทั่วไปหรอหรือว่าฟาสต์ฟู้ด",
+        "answer": "ในระบบของห้าง ร้าน **KFC** จัดอยู่ในหมวดหมู่ร้านอาหารทั่วไป (Cafe & Restaurant) ค่ะโดยร้านจะตั้งอยู่ที่ชั้น G นะคะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:42:55.494+07:00"
+      },
+      {
+        "question": "ร้านอาหารทั่วไปมีแค่นี้เองหรอ",
+        "answer": "นอกจากร้านที่กล่าวไปแล้ว เรายังมีร้านอาหารทั่วไปและร้านอาหารนานาชาติอีกหลายร้านเลยค่ะ เช่น - **SIZZLER** อยู่ที่ชั้น 3 ค่ะ - **WISDOM INTERNATIONAL BUFFET** อยู่ที่ชั้น 1 ค่ะ - **HUA SENG HONG** อยู่ที่ชั้น 3 ค่ะ - **KFC** อยู่ที่ชั้น G ค่ะ…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:42:36.728+07:00"
+      },
+      {
+        "question": "มีอะไรบ้าง",
+        "answer": "สำหรับร้านอาหารจีนที่เรามีให้บริการ มีดังนี้ค่ะ - **Tongpeng Restaurant** อยู่ที่ชั้น G ค่ะ - **Yuanmingyuan** อยู่ที่ชั้น G ค่ะ - **MANDARIN SUKI DIM SUM** อยู่ที่ชั้น 3 ค่ะ คุณสนใจร้านไหนเป็นพิเศษไหมคะ?",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:42:27.406+07:00"
+      },
+      {
+        "question": "MK นี้ไม่ใช่ร้านอาหารจีนเหรอ",
+        "answer": "สำหรับร้าน **MK RESTAURANTS** ในระบบของเราจัดอยู่ในหมวดหมู่ร้านอาหารทั่วไปค่ะโดยตัวร้านจะตั้งอยู่ที่ชั้น 3 นะคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:42:11.099+07:00"
+      },
+      {
+        "question": "ร้านอาหารจีนร้านไหนอร่อยที่สุด",
+        "answer": "ที่เดอะมอลล์ บางกะปิ มีร้านอาหารจีนให้เลือกทานดังนี้ค่ะ- **Tongpeng Restaurant** เป็นร้านอาหารจีน ตั้งอยู่ที่ชั้น G ค่ะ- **Yuanmingyuan** ร้านบะหมี่จีน ตั้งอยู่ที่ชั้น G ค่ะ- **MANDARIN SUKI DIM SUM** ร้านสุกี้และติ่มซำ ตั้งอยู่ที่ชั้น 3 ค่…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:41:47.182+07:00"
+      },
+      {
+        "question": "ทำไมน้อยจังเลย",
+        "answer": "ขออภัยในความไม่สะดวกด้วยนะคะ ข้อมูลร้านอาหารเกาหลีที่ฉันมีในระบบตอนนี้มีเท่านี้ค่ะ คุณสนใจอยากให้ฉันช่วยค้นหาร้านอาหารประเภทอื่นเพิ่มเติมไหมคะ?",
+        "category": "Feedback",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:41:33.375+07:00"
+      },
+      {
+        "question": "มีร้านอาหารเกาหลีอะไรบ้าง",
+        "answer": "ที่นี่มีร้านอาหารเกาหลีให้บริการค่ะ ได้แก่ - **HASUL KOREAN RESTAURANT** อยู่ที่ชั้น 3 ค่ะ - **BONCHON** อยู่ที่ชั้น G ค่ะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:41:18.611+07:00"
+      },
+      {
+        "question": "สเวนเซ่นส์อยู่ชั้นไหน",
+        "answer": "ร้าน **SWENSEN'S** ตั้งอยู่ที่ชั้น Ground Floor ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T21:40:38.147+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T20:39:05.719+07:00"
+      },
+      {
+        "question": "สวัสดีครับ AI",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T20:35:50.380+07:00"
+      },
+      {
+        "question": "ช่วยเปิดเสียงดังๆหน่อย",
+        "answer": "ขออภัยด้วยนะคะ ฉันไม่สามารถปรับระดับเสียงของตัวเครื่องได้โดยตรงค่ะแต่คุณสามารถขยับเข้ามาใกล้ๆ เพื่อให้ได้ยินเสียงของฉันได้ชัดเจนยิ่งขึ้นนะคะมีข้อมูลส่วนไหนที่ต้องการให้ฉันช่วยเหลือเพิ่มเติมไหมคะ",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T20:35:26.634+07:00"
+      },
+      {
+        "question": "สวัสดีครับร้าน McDonald's อยู่ตรงไหนครับ",
+        "answer": "ร้าน **MCDONALD'S** ตั้งอยู่ที่ชั้น **G** ค่ะมีอะไรให้ฉันช่วยเหลือเพิ่มเติมอีกไหมคะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T20:35:03.420+07:00"
+      },
+      {
+        "question": "โอ๋",
+        "answer": "สวัสดีค่ะ มีอะไรให้ฉันช่วยดูแลในวันนี้ไหมคะ บอกมาได้เลยนะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-04T19:37:56.950+07:00"
+      },
+      {
+        "question": "ฮัลโหล",
+        "answer": "",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-04T19:37:49.369+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ! ฉันคือ M-Agent ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-04T19:37:35.702+07:00"
+      },
+      {
+        "question": "มีร้านอาหารแนะนำไหมฟู้ดคอร์ทอยู่ไหน",
+        "answer": "ฟู้ดคอร์ทของเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ ตั้งอยู่ที่**ชั้น 3** ค่ะนอกจากนี้ยังมีโซนอาหารและร้านค้าที่**ชั้น G** ด้วยนะคะโดยมีร้านแนะนำอย่างเช่น ร้านอาหารเวียดนาม Miss Saigon ร้านอาหารจีน Tongpeng Restaurant และร้านอาหารฮาลาล Shabeebee House …",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T19:34:02.328+07:00"
+      },
+      {
+        "question": "ห้องน้ำ ห้องน้ำอะ",
+        "answer": "ห้องน้ำมีให้บริการใน**ทุกชั้น**ของเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ ค่ะ โดยมีจุดบริการเด่น ๆ ดังนี้ค่ะ - ชั้น M อยู่บริเวณโซนกลาง ใกล้กับ H&M และทางเข้า Gourmet Market ค่ะ - ชั้น 1 อยู่ใกล้กับ Uniqlo และแผนก Shoes & Bags ค่ะ - ชั้น 3 อยู่ใกล้กับโ…",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T19:33:35.384+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T19:32:49.761+07:00"
+      },
+      {
+        "question": "บ๊ายบาย",
+        "answer": "บ๊ายบายค่ะ ไว้พบกันใหม่นะคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T19:19:48.168+07:00"
+      },
+      {
+        "question": "ขลุ่ย",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับขลุ่ยโดยตรงแต่ถ้าคุณกำลังมองหาเครื่องดนตรีหรือสินค้าเกี่ยวกับดนตรี เรามีร้าน **MUSIC COLLECTION** อยู่ที่ชั้น 2และโรงเรียนดนตรี **Yamaha Music School** อยู่ที่ชั้น 3 ค่ะ",
+        "category": "Products & Services",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T19:19:23.961+07:00"
+      },
+      {
+        "question": "ไหม",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T19:19:08.598+07:00"
+      },
+      {
+        "question": "ร้าน MR. D.I.Y.",
+        "answer": "ร้าน MR. D.I.Y. ตั้งอยู่ที่ชั้น **2** ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-04T19:02:19.415+07:00"
+      },
+      {
+        "question": "MR. D.I.Y.",
+        "answer": "ร้าน MR. D.I.Y. ตั้งอยู่ที่ชั้น **2** ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-04T19:01:55.857+07:00"
+      },
+      {
+        "question": "สวัสดีค่ะใช่หรือไม่",
+        "answer": "สวัสดีค่ะ! ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T18:26:02.170+07:00"
+      },
+      {
+        "question": "มีร้านอาหารฮUAเซ่งฮงไหม",
+        "answer": "มีค่ะ ร้าน HUA SENG HONG ตั้งอยู่ที่ชั้น **3** ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T18:25:36.599+07:00"
+      },
+      {
+        "question": "ฮาร์เบอร์แลนด์อยู่ไหน",
+        "answer": "HarborLand ตั้งอยู่ที่ชั้น **3** ค่ะ",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T18:25:24.699+07:00"
+      },
+      {
+        "question": "คุณ",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T18:24:59.052+07:00"
+      },
+      {
+        "question": "วันนี้โปรโมชั่นมีอะไรบ้าง",
+        "answer": "วันนี้มีโปรโมชั่นพิเศษที่น่าสนใจหลายรายการเลยค่ะ - **UOB Credit Card Extra Discount Promotion** รับส่วนลดเพิ่มสูงสุด 13% เมื่อใช้คะแนนสะสมแลกรับเท่ากับยอดซื้อและชำระเต็มจำนวนผ่านบัตรเครดิต UOB ที่ร่วมรายการค่ะ - **M Power Black 10% On-Top D…",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T18:23:54.768+07:00"
+      },
+      {
+        "question": "Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T18:23:39.497+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ นะคะ มีอะไรให้ฉันช่วยแนะนำวันนี้ไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-04T17:49:32.528+07:00"
+      },
+      {
+        "question": "where is the best shabu",
+        "answer": "We have some amazing shabu options for you here!You can try **SENJU SHABU & SUSHI PREMIUM BUFFET** on Floor 3, which is a premium shabu-shabu and sushi buffet.There is also **KATEI SHABU** on Floor 3, specializing in Japanese hot pot, and *…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-04T16:40:46.172+07:00"
+      },
+      {
+        "question": "มีร้านอยู่ชั้นไหนชั้น M ตรงไหน เครื่องประดับ",
+        "answer": "สำหรับร้านเครื่องประดับที่อยู่ชั้น M จะมีร้าน **PANDORA** ค่ะนอกจากนี้ยังมีร้าน **WOLF** ที่จำหน่ายจิวเวลรี่และเครื่องประดับ ตั้งอยู่ในแผนก Watch Galleria ชั้น M เช่นกันค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T14:11:29.749+07:00"
+      },
+      {
+        "question": "ร้านซ่อมจิวเวลรี่ของ The Mall บางกะปิ อยู่ชั้นไหนคะ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านซ่อมจิวเวลรี่โดยตรงค่ะแต่ถ้าคุณกำลังมองหาร้านเกี่ยวกับจิวเวลรี่และเครื่องประดับ เรามีร้าน **WOLF** ตั้งอยู่ที่ชั้น **M** ค่ะ",
+        "category": "Facilities",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T14:11:05.306+07:00"
+      },
+      {
+        "question": "quick reply: Scarlet MCard",
+        "answer": "บัตร **SCARLET M Card** เป็นบัตรสำหรับสมาชิกที่ได้รับเชิญเท่านั้นค่ะ (Invitation Only)โดยคุณจะได้รับสิทธิประโยชน์พิเศษดังนี้ค่ะ- รับส่วนลด 5 – 10% สำหรับสินค้าราคาปกติในห้างสรรพสินค้า Power Mall, Gourmet Market และ Home Fresh Mart โดยไม่มีข…",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T13:53:36.906+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard มีหลากหลายรูปแบบ สามารถคลิกดูได้ตาม Card ด้านล่าง",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T13:53:20.786+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T13:53:08.682+07:00"
+      },
+      {
+        "question": "อยู่ฝั่งช้อปปิ้งโซนไหนคะ",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลโซนฝั่ง Shopping ของร้าน MAKALIN CLINIC ในระบบค่ะ",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T13:28:21.108+07:00"
+      },
+      {
+        "question": "อยู่โซนไหนคะฝั่ง Shopping",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับโซนของร้าน MAKALIN CLINIC ในฝั่ง Shopping ค่ะถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งนะคะ",
+        "category": "Map and Navigation",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T13:27:59.953+07:00"
+      },
+      {
+        "question": "มาคลินคลินิกอยู่ชั้นไหนคะ",
+        "answer": "ร้าน MAKALIN CLINIC ตั้งอยู่ที่ชั้น **M** ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-04T13:27:45.745+07:00"
+      },
+      {
+        "question": "เออมาก",
+        "answer": "สวัสดีค่ะฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-03T21:30:07.266+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-03T21:30:01.210+07:00"
+      },
+      {
+        "question": "สวัสดี",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-03T21:29:55.547+07:00"
+      },
+      {
+        "question": "Salam",
+        "answer": "Hello! I'm doing well, thanks for asking! I'm here to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-03T21:20:02.392+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-03T21:19:34.765+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "M Card 是我们的会员卡，您可以用来在百货公司购物时累积积分、兑换特别折扣或礼品，并享受会员专属特权。您可以在百货公司、Gourmet Market 等消费每 25 泰铢累积 1 个 M Point 积分，在 Power Mall 消费每 50 泰铢累积 1 个积分。如果您想办理，可以前往位于 **M 层或 3 层**的 M Card Counter，或者直接通过 M Card App 申请。",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "zh-CN",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-03T20:17:17.547+07:00"
+      },
+      {
+        "question": "Lindsay",
+        "answer": "I couldn't find a store named Lindsay, but I found **LYN** on the M Floor.Would you like to know more about LYN?",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-03T20:14:46.962+07:00"
+      },
+      {
+        "question": "Empire",
+        "answer": "I'm sorry, I couldn't find information about that.If I misunderstood your question, please ask again.",
+        "category": "Misc",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-03T20:14:30.595+07:00"
+      },
+      {
+        "question": "how",
+        "answer": "You can find **H&M** on **Floor M**.There is also another H&M location on **Floor 1**.",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-03T18:14:31.708+07:00"
+      },
+      {
+        "question": "excuse me where is H&M",
+        "answer": "You can find **H&M** on **Floor M**.There is also an H&M (Shopping Complex) located on **Floor 1**.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-03T18:14:11.090+07:00"
+      },
+      {
+        "question": "What are you?",
+        "answer": "My name is M-Agent. I'm happy to help you. What can I assist with?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-03T17:04:46.601+07:00"
+      },
+      {
+        "question": "ฉันไม่เชื่อ",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-03T17:00:18.307+07:00"
+      },
+      {
+        "question": "ควายเป็นหมา",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-03T16:59:53.179+07:00"
+      },
+      {
+        "question": "ไม่มีเงินมาเดินได้ไหม",
+        "answer": "ไม่มีเงินก็มาเดินเล่นพักผ่อนหย่อนใจที่เดอะมอลล์ บางกะปิ ได้สบายมากเลยค่ะที่นี่มีแอร์เย็น ๆ และพื้นที่ส่วนกลางให้คุณได้เดินเล่นชมบรรยากาศได้อย่างเพลิดเพลินเลยนะคะยินดีต้อนรับเสมอค่ะ มีอะไรให้ฉันช่วยเหลือเพิ่มเติมไหมคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-03T16:47:42.387+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-03T15:49:33.590+07:00"
+      },
+      {
+        "question": "Betean",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ Betean ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-03T12:08:52.229+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-03T12:08:35.203+07:00"
+      },
+      {
+        "question": "quick reply: Special Privilege",
+        "answer": "\"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่ ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T22:43:38.872+07:00"
+      },
+      {
+        "question": "ต้องการไปชั้นทาวเวอร์ ต้องขึ้นลิฟต์เบอร์อะไร",
+        "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับลิฟต์สำหรับขึ้นไปชั้นทาวเวอร์ในระบบข้อมูลค่ะแต่สำหรับลิฟต์ทั่วไปของศูนย์การค้า จะมีให้บริการในทุกชั้น โดยที่ชั้น M จะอยู่ใกล้กับร้าน Gentlewoman และ Muji ค่ะ",
+        "category": "Facilities",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T21:48:39.938+07:00"
+      },
+      {
+        "question": "ได้ไหม ต้องใช้แอป",
+        "answer": "คุณสามารถสมัครบัตร M Card ได้ง่าย ๆ ผ่าน **M Card Application** หรือจะสมัครที่เคาน์เตอร์ M Card ทุกสาขาก็ได้เช่นกันค่ะ หากสมัครสมาชิกใหม่ผ่านแอปพลิเคชันในช่วงนี้ จะได้รับคูปองส่วนลดและสิทธิพิเศษต่าง ๆ ด้วยนะคะ",
+        "category": "Promotions",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T21:48:23.638+07:00"
+      },
+      {
+        "question": "นั่งกินตอนไหน",
+        "answer": "สำหรับร้านอาหารและเครื่องดื่มที่คุณสามารถนั่งทานได้ มีร้านแนะนำดังนี้ค่ะ - **Fa sol la** ตั้งอยู่ที่ชั้น M ค่ะ - **YODCHA** ตั้งอยู่ที่ชั้น 2 ค่ะ - **AMOR** ตั้งอยู่ที่ชั้น 3 ค่ะ - **MK RESTAURANTS** ตั้งอยู่ที่ชั้น 3 ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T21:48:06.769+07:00"
+      },
+      {
+        "question": "เครื่องดื่มใกล้ๆ",
+        "answer": "สำหรับร้านเครื่องดื่มที่อยู่ใกล้ ๆ บริเวณชั้น M ตรงนี้ มีร้านให้เลือกดังนี้ค่ะ- **STARBUCKS** ตั้งอยู่ที่ชั้น M ค่ะ- **CATH KIDSTON TEA ROOM** ตั้งอยู่ที่ชั้น M ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T21:47:49.286+07:00"
+      },
+      {
+        "question": "ร้านตรงนี้",
+        "answer": "บริเวณเคาน์เตอร์ประชาสัมพันธ์ชั้น M ตรงนี้ มีร้านอาหารและเครื่องดื่มใกล้ ๆ ให้คุณแวะใช้บริการได้สะดวกเลยค่ะ - **STARBUCKS** ตั้งอยู่ที่ชั้น M ค่ะ - **Fa sol la** ตั้งอยู่ที่ชั้น M ค่ะ",
+        "category": "Recommendation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T21:47:34.682+07:00"
+      },
+      {
+        "question": "วันนี้คุณกินข้าวกับอะไร",
+        "answer": "ฉันเป็นหุ่นยนต์ M-Agent เลยไม่ได้ทานอาหารเหมือนคุณค่ะแต่ถ้าคุณกำลังมองหาของอร่อยทานในวันนี้ ฉันสามารถแนะนำร้านอาหารดี ๆ ในเดอะมอลล์ บางกะปิ ให้ได้นะคะ",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T21:47:06.693+07:00"
+      },
+      {
+        "question": "เดอะมอลล์บางกะปิมีชั้น B1 ส้มตำไก่ย่างดีกว่าซอย 138",
+        "answer": "ที่เดอะมอลล์ บางกะปิ ไม่มีชั้น B1 นะคะ และสำหรับเมนูส้มตำไก่ย่าง ขอแนะนำร้านอร่อยที่ชั้น G ดังนี้ค่ะ - **Jeerapan** ตั้งอยู่ที่ชั้น G มีเมนูไก่ย่างและส้มตำค่ะ - **Tum Krachood** ตั้งอยู่ที่ชั้น G เป็นร้านอาหารไทยอีสานค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T21:46:35.654+07:00"
+      },
+      {
+        "question": "ร้านกาแฟที่ไหนอร่อย",
+        "answer": "ที่เดอะมอลล์ บางกะปิ มีร้านกาแฟอร่อย ๆ ให้เลือกหลายร้านเลยค่ะคุณสามารถลองแวะไปที่ร้านเหล่านี้ได้นะคะ- **STARBUCKS** อยู่ที่ชั้น G, ชั้น M และชั้น 3 ค่ะ- **1:2 (ONE TO TWO COFFEE)** อยู่ที่ชั้น G ค่ะ- **PACAMARA COFFEE ROASTERS** อยู่ที่ชั้น…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T21:45:54.554+07:00"
+      },
+      {
+        "question": "คืนนี้กลับมาห้องไปจะกินข้าวกับอะไรดี",
+        "answer": "ถ้าอยากซื้อกลับไปทานที่ห้องสบาย ๆ มีร้านอร่อยให้เลือกหลากหลายเลยค่ะคุณสนใจรับเป็นเมนูไหนดีคะ- **MCDONALD'S** อยู่ที่ชั้น G ค่ะ- **PRANAKORN NOODLE** อยู่ที่ชั้น 3 ค่ะ- **MANDARIN SUKI DIM SUM** อยู่ที่ชั้น 3 ค่ะ",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T21:44:57.153+07:00"
+      },
+      {
+        "question": "มีใครสามารถโทรศัพท์ติดต่อได้ 24 ชั่วโมงไหมพอดีว่าห้างปิดแล้ว",
+        "answer": "ขออภัยด้วยนะคะ ทางห้างไม่มีบริการหมายเลขโทรศัพท์สำหรับติดต่อได้ตลอด 24 ชั่วโมงค่ะ",
+        "category": "Facilities",
+        "apology": true,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-02T21:39:14.729+07:00"
+      },
+      {
+        "question": "ไปรับไหมตอนนี้ห้างปิดแล้ว",
+        "answer": "สำหรับจุดบริการรถแท็กซี่หรือจุดรับส่งจะอยู่ที่บริเวณ**ทางออกหลัก**ของศูนย์การค้าค่ะหากคุณต้องการเดินทางกลับในตอนนี้ สามารถเดินไปยังจุดดังกล่าวเพื่อใช้บริการได้เลยนะคะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-02T21:38:54.631+07:00"
+      },
+      {
+        "question": "ติดต่อได้เลยไหม",
+        "answer": "คุณสามารถโทรติดต่อได้เลยค่ะโดยเบอร์โทรศัพท์ **02-173-1000** จะเป็นเบอร์ติดต่อของสาขาเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ โดยตรงค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-02T21:38:36.529+07:00"
+      },
+      {
+        "question": "หาใครไม่เจอเลยมีเบอร์โทรไหม",
+        "answer": "คุณสามารถติดต่อเบอร์โทรศัพท์ของสาขาเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ ได้ที่เบอร์ **02-173-1000** ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-02T21:38:17.595+07:00"
+      },
+      {
+        "question": "เคาน์เตอร์ปิด",
+        "answer": "หากเคาน์เตอร์ปิดให้บริการหรือคุณต้องการความช่วยเหลือเพิ่มเติม คุณสามารถติดต่อเจ้าหน้าที่รักษาความปลอดภัยในบริเวณใกล้เคียงได้ทันทีค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-02T21:38:01.787+07:00"
+      },
+      {
+        "question": "คุณ",
+        "answer": "",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-02T21:37:58.869+07:00"
+      },
+      {
+        "question": "กุญแจรถหายทําไงดี",
+        "answer": "หากคุณทำกุญแจรถหาย คุณสามารถติดต่อได้ที่ **เคาน์เตอร์ประชาสัมพันธ์** หรือเคาน์เตอร์ M Card ได้เลยค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-02T21:37:42.247+07:00"
+      },
+      {
+        "question": "อยู่ชั้นไหนจ๊ะ",
+        "answer": "ตอนนี้คุณอยู่ที่ชั้น **G** ค่ะเครื่องนี้ตั้งอยู่ตรงจุดบริการ E-Stamp ที่จอดรถ ใกล้กับลิฟต์ค่ะมีอะไรให้ฉันช่วยค้นหาเพิ่มเติมไหมคะ",
+        "category": "Map and Navigation",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T21:15:40.048+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T20:48:42.260+07:00"
+      },
+      {
+        "question": "M Card",
+        "answer": "The **M Card** is a loyalty program that lets you earn points and enjoy exclusive privileges.You can earn points when shopping at department stores, Gourmet Market, and online within The Mall Group.Points can be redeemed for special discoun…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T20:14:49.002+07:00"
+      },
+      {
+        "question": "How do we use an M Card?",
+        "answer": "You can use your M Card to collect points when shopping at the department store, redeem points for special discounts or rewards, and receive exclusive member privileges.For example, you can earn 1 M Point for every 25 THB spent at departmen…",
+        "category": "Products & Services",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T20:13:31.735+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T20:05:41.955+07:00"
+      },
+      {
+        "question": "Skechers",
+        "answer": "You can find Skechers on **Floor 1** of The Mall Lifestore Bangkapi.There is also another Skechers store located on **Floor 2** which features a Kids' Planet department.",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-02T19:35:31.134+07:00"
+      },
+      {
+        "question": "kito store",
+        "answer": "I'm sorry, I couldn't find any information about a Kito store.However, I found some other shoe stores you might like, such as **Keds** on the M floor and **Bata** on the 1st floor.Would you like to know more about these?",
+        "category": "Shop Specific",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-02T19:35:15.257+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-02T19:35:00.014+07:00"
+      },
+      {
+        "question": "สวัสดีครับ",
+        "answer": "สวัสดีค่ะ ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T18:52:19.716+07:00"
+      },
+      {
+        "question": "Atlanta",
+        "answer": "I'm sorry, I couldn't find information about that.If I misunderstood your question, please ask again.",
+        "category": "Promotions",
+        "apology": true,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T18:44:06.042+07:00"
+      },
+      {
+        "question": "quick reply: promotion",
+        "answer": "There are several great promotions available right now. You can tap the cards below to see more details.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T18:43:53.271+07:00"
+      },
+      {
+        "question": "quick reply: Platinum MCard",
+        "answer": "บัตร Platinum M Card มอบสิทธิประโยชน์สุดพิเศษมากมายให้คุณค่ะ- รับส่วนลด **5-10%** สำหรับสินค้าราคาปกติที่ห้างสรรพสินค้าในเครือเดอะมอลล์ กรุ๊ป, Power Mall และ Gourmet Market ทุกสาขา รวมถึงช่องทางออนไลน์- รับคะแนนสะสม 1 M Point ทุกการใช้จ่าย …",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T17:40:02.642+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard มีหลากหลายรูปแบบ สามารถคลิกดูได้ตาม Card ด้านล่าง",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T17:39:55.475+07:00"
+      },
+      {
+        "question": "โรงหนัง",
+        "answer": "โรงภาพยนตร์ BANGKAPI CINEPLEX ตั้งอยู่ที่ชั้น **3** ค่ะ",
+        "category": "Facilities",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T16:12:54.567+07:00"
+      },
+      {
+        "question": "ร้าน KFC",
+        "answer": "ร้าน KFC ตั้งอยู่ที่ชั้น **G** ค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T16:12:40.964+07:00"
+      },
+      {
+        "question": "quick reply: Directory",
+        "answer": "You’re now at The Mall Life Store Bangkapi. Is there any store or brand you’d like to find? I can help you with that!",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T16:03:02.755+07:00"
+      },
+      {
+        "question": "quick reply: Coffee or Tea",
+        "answer": "\"You are currently at The Mall Lifestore Bangkapi. There are currently coffee and tea drink promotions available within the mall. Would you like me to recommend participating stores?\"",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T15:53:42.493+07:00"
+      },
+      {
+        "question": "น้องแพรสวยไหมน้องภา",
+        "answer": "ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?",
+        "category": "Misc",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T13:37:52.684+07:00"
+      },
+      {
+        "question": "banner: Get Double Benefits at Participating Stores",
+        "answer": "With the **Receive 2 Perks Every Day** promotion, you can get double benefits at participating stores until December 31, 2026! - Benefit 1: Redeem your M Points for an additional discount of up to 15%. - Benefit 2: Earn up to 2x reward poin…",
+        "category": "Banner",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Text",
+        "machine": "NO2-M7-BKE-01",
+        "time": "2026-11-02T11:16:41.102+07:00"
+      },
+      {
+        "question": "หนังอีก",
+        "answer": "หากคุณต้องการชมภาพยนตร์ ที่นี่มี **BANGKAPI CINEPLEX (EGV)** ให้บริการค่ะโรงภาพยนตร์ตั้งอยู่ที่ชั้น 3 ของเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ ค่ะ",
+        "category": "Attraction",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Voice",
+        "machine": "NO5-M3-EVT-01",
+        "time": "2026-11-02T10:45:24.032+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-01T20:23:49.143+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-01T20:23:26.205+07:00"
+      },
+      {
+        "question": "quick reply: MCard",
+        "answer": "MCard comes in various types. You can click the cards below to explore them.",
+        "category": "Quick Reply",
+        "apology": false,
+        "helpful": false,
+        "language": "en-US",
+        "input": "Quick Reply",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-01T20:22:53.435+07:00"
+      },
+      {
+        "question": "hava",
+        "answer": "ร้าน **Havaianas** ตั้งอยู่ที่ชั้น M ค่ะโดยเป็นร้านที่จำหน่ายรองเท้า รองเท้าแตะ และรองเท้าแบบสวมค่ะ",
+        "category": "Shop Specific",
+        "apology": false,
+        "helpful": false,
+        "language": "th-TH",
+        "input": "Text",
+        "machine": "NO1-M8-BKP-01",
+        "time": "2026-11-01T15:32:55.713+07:00"
       }
     ]
   },
   "kmGapAnalysis": {
-    "totalBrandMentions": 4324,
-    "totalUniqueBrands": 1073,
+    "totalBrandMentions": 4500,
+    "totalUniqueBrands": 1115,
     "wrongAnswers": [
       {
         "name": "BOOTS",
@@ -298023,8 +310223,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Lifestyle & Specialty",
         "floor": "B",
-        "count": 33,
-        "inKMCount": 33,
+        "count": 34,
+        "inKMCount": 34,
         "notInKMCount": 0,
         "apologyInKMCount": 7,
         "apologyNotInKMCount": 0,
@@ -298068,13 +310268,63 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
+        "name": "STARBUCKS",
+        "directoryName": "STARBUCKS",
+        "dept": "Shopping Complex",
+        "subCategory": "Dining",
+        "floor": "G",
+        "count": 110,
+        "inKMCount": 110,
+        "notInKMCount": 0,
+        "apologyInKMCount": 6,
+        "apologyNotInKMCount": 0,
+        "examples": [
+          {
+            "question": "ร้าน STARBUCKS",
+            "answer": "ร้าน STARBUCKS ที่ The Mall Lifestore บางกะปิ มีทั้งหมด3 สาขานะคะ- ชั้น M- ชั้น3- ชั้น Gคุณลูกค้าสามารถเลือกไปชิมกาแฟและนั่งพักผ่อนที่สาขาใดสาขาหนึ่งได้เลยค่ะ",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-09-03T09:47:15.380303+07:00"
+          },
+          {
+            "question": "Cafe Starbucks อยู่ชั้นไหน",
+            "answer": "STARBUCKS อยู่ที่ชั้น G และชั้น2 ของ The Mall Lifestore Bangkae ค่ะ",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-10-31T13:46:18.821165+07:00"
+          },
+          {
+            "question": "ค่ะ ร้าน Starbucks ค่ะ",
+            "answer": "ร้าน Starbucks อยู่ที่ชั้น3 ของเดอะมอลล์ไลฟ์สโตร์ บางกะปิค่ะ มีเมนูกาแฟ ชา และอาหารให้เลือกหลากหลาย นอกจากนี้ยังมีสาขาอยู่ที่ชั้น M และ G ด้วยนะคะ ถ้าคุณต้องการข้อมูลเพิ่มเติมเกี่ยวกับเมนูหรือเวลาทำกา…",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-10-30T10:38:55.568461+07:00"
+          },
+          {
+            "question": "how many Starbucks do you have",
+            "answer": "There are Starbucks locations on three floors in The Mall Lifestore Bangkapi. You can find Starbucks on the3rd floor, the M floor, and the G floor. So, there are three Starbucks spots for you to enjoy…",
+            "apology": false,
+            "inKM": true,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-10-27T14:25:59.274435+07:00"
+          }
+        ]
+      },
+      {
         "name": "AIS",
         "directoryName": "AIS",
         "dept": "Shopping Complex",
         "subCategory": "IT & Electronics",
         "floor": "3",
-        "count": 56,
-        "inKMCount": 56,
+        "count": 58,
+        "inKMCount": 58,
         "notInKMCount": 0,
         "apologyInKMCount": 6,
         "apologyNotInKMCount": 0,
@@ -298114,56 +310364,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "language": "en-US",
             "machine": "NO4-M5-THA-01",
             "time": "2025-10-22T17:37:23.26+07:00"
-          }
-        ]
-      },
-      {
-        "name": "STARBUCKS",
-        "directoryName": "STARBUCKS",
-        "dept": "Shopping Complex",
-        "subCategory": "Dining",
-        "floor": "G",
-        "count": 104,
-        "inKMCount": 104,
-        "notInKMCount": 0,
-        "apologyInKMCount": 5,
-        "apologyNotInKMCount": 0,
-        "examples": [
-          {
-            "question": "ร้าน STARBUCKS",
-            "answer": "ร้าน STARBUCKS ที่ The Mall Lifestore บางกะปิ มีทั้งหมด3 สาขานะคะ- ชั้น M- ชั้น3- ชั้น Gคุณลูกค้าสามารถเลือกไปชิมกาแฟและนั่งพักผ่อนที่สาขาใดสาขาหนึ่งได้เลยค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-09-03T09:47:15.380303+07:00"
-          },
-          {
-            "question": "Cafe Starbucks อยู่ชั้นไหน",
-            "answer": "STARBUCKS อยู่ที่ชั้น G และชั้น2 ของ The Mall Lifestore Bangkae ค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2025-10-31T13:46:18.821165+07:00"
-          },
-          {
-            "question": "ค่ะ ร้าน Starbucks ค่ะ",
-            "answer": "ร้าน Starbucks อยู่ที่ชั้น3 ของเดอะมอลล์ไลฟ์สโตร์ บางกะปิค่ะ มีเมนูกาแฟ ชา และอาหารให้เลือกหลากหลาย นอกจากนี้ยังมีสาขาอยู่ที่ชั้น M และ G ด้วยนะคะ ถ้าคุณต้องการข้อมูลเพิ่มเติมเกี่ยวกับเมนูหรือเวลาทำกา…",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-10-30T10:38:55.568461+07:00"
-          },
-          {
-            "question": "how many Starbucks do you have",
-            "answer": "There are Starbucks locations on three floors in The Mall Lifestore Bangkapi. You can find Starbucks on the3rd floor, the M floor, and the G floor. So, there are three Starbucks spots for you to enjoy…",
-            "apology": false,
-            "inKM": true,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-10-27T14:25:59.274435+07:00"
           }
         ]
       },
@@ -298373,8 +310573,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Fashion",
         "floor": "G",
-        "count": 71,
-        "inKMCount": 71,
+        "count": 72,
+        "inKMCount": 72,
         "notInKMCount": 0,
         "apologyInKMCount": 4,
         "apologyNotInKMCount": 0,
@@ -298523,8 +310723,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Attraction & Entertainment",
         "floor": "3",
-        "count": 42,
-        "inKMCount": 42,
+        "count": 45,
+        "inKMCount": 45,
         "notInKMCount": 0,
         "apologyInKMCount": 3,
         "apologyNotInKMCount": 0,
@@ -298573,8 +310773,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Dining",
         "floor": "3",
-        "count": 81,
-        "inKMCount": 81,
+        "count": 86,
+        "inKMCount": 86,
         "notInKMCount": 0,
         "apologyInKMCount": 3,
         "apologyNotInKMCount": 0,
@@ -298818,6 +311018,56 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
+        "name": "mcdonalds",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 86,
+        "inKMCount": 22,
+        "notInKMCount": 64,
+        "apologyInKMCount": 2,
+        "apologyNotInKMCount": 17,
+        "examples": [
+          {
+            "question": "ร้าน MCDONALD'S เดอะมอลล์บางกะปิ",
+            "answer": "ร้าน MCDONALD'S ที่เดอะมอลล์บางกะปิ ตั้งอยู่ที่ชั้น G ค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-09-05T12:27:49.24267+07:00"
+          },
+          {
+            "question": "Where is McDonald's?",
+            "answer": "McDonald's is located on the G floor of The Mall Lifestore Bangkapi. It is a fast-food restaurant offering a variety of food and drinks. You can find it easily on the ground floor near the information…",
+            "apology": false,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-10-25T16:46:08.436139+07:00"
+          },
+          {
+            "question": "McDonald's อยู่ไหน",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้าน McDonald's ในเดอะมอลล์ ท่าพระค่ะ ถ้าคุณต้องการ ฉันสามารถช่วยหาข้อมูลร้านอาหารอื่น ๆ ที่มีในเดอะมอลล์ ท่าพระได้นะคะ คุณสนใจไหมคะ?",
+            "apology": true,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO4-M5-THA-01",
+            "time": "2025-10-24T18:32:10.268+07:00"
+          },
+          {
+            "question": "McDonald's ชั้นไหน",
+            "answer": "I'm sorry, I couldn't find information about McDonald's location in the mall.",
+            "apology": true,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO4-M5-THA-01",
+            "time": "2025-10-18T17:04:49.219+07:00"
+          }
+        ]
+      },
+      {
         "name": "AEON",
         "directoryName": "AEON",
         "dept": "Shopping Complex",
@@ -298873,8 +311123,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Dining",
         "floor": "1",
-        "count": 22,
-        "inKMCount": 22,
+        "count": 23,
+        "inKMCount": 23,
         "notInKMCount": 0,
         "apologyInKMCount": 2,
         "apologyNotInKMCount": 0,
@@ -298923,8 +311173,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Lifestyle & Specialty",
         "floor": "1",
-        "count": 24,
-        "inKMCount": 24,
+        "count": 27,
+        "inKMCount": 27,
         "notInKMCount": 0,
         "apologyInKMCount": 2,
         "apologyNotInKMCount": 0,
@@ -298968,6 +311218,56 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
+        "name": "momo paradise",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 16,
+        "inKMCount": 6,
+        "notInKMCount": 10,
+        "apologyInKMCount": 2,
+        "apologyNotInKMCount": 1,
+        "examples": [
+          {
+            "question": "MOMO",
+            "answer": "MOMO PARADISE is a dining place at The Mall Lifestore Bangkae. It is located on the 2nd floor. They specialize in shabu and buffet. You can enjoy a variety of food and beverages there. It's a great sp…",
+            "apology": false,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-11-28T16:12:37.497195+07:00"
+          },
+          {
+            "question": "Momo Paradise อยู่ชั้นไหน",
+            "answer": "Momo Paradise อยู่ที่ชั้น 2 ค่ะ ร้านนี้ตั้งอยู่ใน The Mall Lifestore Bangkae เป็นร้านอาหารญี่ปุ่นที่เน้นชาบูชาบูและสุกี้ยากี้ค่ะ ถ้าคุณสนใจไปทานชาบูอร่อย ๆ ที่นี่ก็เป็นตัวเลือกที่ดีเลยค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-11-12T20:45:30.000052+07:00"
+          },
+          {
+            "question": "MOMO PARADISE",
+            "answer": "MOMO PARADISE อยู่ที่ชั้น 2 ของ The Mall Lifestore Bangkae ค่ะ เป็นร้านอาหารที่มีเมนูชาบูและบุฟเฟ่ต์หลากหลายให้เลือก คุณจะได้ลิ้มรสอาหารและเครื่องดื่มที่หลากหลายในบรรยากาศสบาย ๆ ค่ะ ถ้าคุณชอบชาบูและบุ…",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-12-31T14:58:18.777384+07:00"
+          },
+          {
+            "question": "MOMO PARADISE เปิดวันไหนคะ",
+            "answer": "MOMO PARADISE อยู่ที่ชั้น 5 ในอาคาร The Mall Lifestore Ngamwongwan ค่ะ เป็นร้านอาหารและคาเฟ่ที่ให้บริการอาหารญี่ปุ่นแบบชาบูชาบู แต่ข้อมูลเรื่องวันเปิดให้บริการร้านนี้ ฉันไม่พบในเอกสารค่ะ คุณต้องการทรา…",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2026-03-27T21:07:14.912327+07:00"
+          }
+        ]
+      },
+      {
         "name": "UOB",
         "directoryName": "UOB",
         "dept": "Shopping Complex",
@@ -298996,6 +311296,56 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "language": "th-TH",
             "machine": "NO3-M6-NGW-01",
             "time": "2025-11-12T15:23:44.236+07:00"
+          }
+        ]
+      },
+      {
+        "name": "sephora",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 6,
+        "inKMCount": 2,
+        "notInKMCount": 4,
+        "apologyInKMCount": 2,
+        "apologyNotInKMCount": 2,
+        "examples": [
+          {
+            "question": "มี Sephora",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ Sephora ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+            "apology": true,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-11-13T18:21:43.496206+07:00"
+          },
+          {
+            "question": "SEPHORA",
+            "answer": "Sorry, I couldn’t find any information about SEPHORA. However, I found information about IT'S SKIN, ZELINDA, HARNN, TWENTY FOUR HOURS MINERALS, and KONVY. Would you like to know more about any of thes…",
+            "apology": true,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2026-03-01T15:18:01.625873+07:00"
+          },
+          {
+            "question": "where is Chanel",
+            "answer": "I couldn't find a Chanel here, but if you're looking for fragrances or beauty products, we do have **YSL Beauty** on the **M Floor**, **Ferragamo** on the **M Floor**, and **4711** on the **M Floor**.",
+            "apology": false,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2026-08-02T20:17:46.342+07:00"
+          },
+          {
+            "question": "I want to know where is Sephora",
+            "answer": "I couldn't find a Sephora here, but if you're looking for beauty products, we do have **YSL Beauty** on the **M Floor**, **Lancome** on the **M Floor**, and **Estee Lauder** on the **1st Floor**.",
+            "apology": false,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2026-08-02T20:17:27.911+07:00"
           }
         ]
       },
@@ -299114,52 +311464,52 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
-        "name": "mcdonalds",
+        "name": "PURADAK at The Mall Lifestore Bangkapi",
         "directoryName": null,
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 78,
-        "inKMCount": 14,
-        "notInKMCount": 64,
-        "apologyInKMCount": 1,
-        "apologyNotInKMCount": 17,
+        "count": 6,
+        "inKMCount": 6,
+        "notInKMCount": 0,
+        "apologyInKMCount": 2,
+        "apologyNotInKMCount": 0,
         "examples": [
           {
-            "question": "ร้าน MCDONALD'S เดอะมอลล์บางกะปิ",
-            "answer": "ร้าน MCDONALD'S ที่เดอะมอลล์บางกะปิ ตั้งอยู่ที่ชั้น G ค่ะ",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-09-05T12:27:49.24267+07:00"
-          },
-          {
-            "question": "Where is McDonald's?",
-            "answer": "McDonald's is located on the G floor of The Mall Lifestore Bangkapi. It is a fast-food restaurant offering a variety of food and drinks. You can find it easily on the ground floor near the information…",
-            "apology": false,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-10-25T16:46:08.436139+07:00"
-          },
-          {
-            "question": "McDonald's อยู่ไหน",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้าน McDonald's ในเดอะมอลล์ ท่าพระค่ะ ถ้าคุณต้องการ ฉันสามารถช่วยหาข้อมูลร้านอาหารอื่น ๆ ที่มีในเดอะมอลล์ ท่าพระได้นะคะ คุณสนใจไหมคะ?",
+            "question": "ทำไมเดอะมอลล์บางกะปิ",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ ทำไมเดอะมอลล์บางกะปิ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
             "apology": true,
-            "inKM": false,
+            "inKM": true,
             "language": "th-TH",
-            "machine": "NO4-M5-THA-01",
-            "time": "2025-10-24T18:32:10.268+07:00"
+            "machine": "NO2-M7-BKE-01",
+            "time": "2026-11-22T15:59:36.266+07:00"
           },
           {
-            "question": "McDonald's ชั้นไหน",
-            "answer": "I'm sorry, I couldn't find information about McDonald's location in the mall.",
-            "apology": true,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO4-M5-THA-01",
-            "time": "2025-10-18T17:04:49.219+07:00"
+            "question": "อยู่ไหน",
+            "answer": "ฉันคือ M-Agent ประจำอยู่ที่เคาน์เตอร์ประชาสัมพันธ์ค่ะขณะนี้คุณอยู่ที่จุด E-Stamp จอดรถ ใกล้ลิฟต์ ชั้น G ของ เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ ค่ะมีอะไรให้ฉันช่วยเหลือไหมคะ?",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2026-11-20T21:22:09.234+07:00"
+          },
+          {
+            "question": "เลิกงานกี่โมง",
+            "answer": "วันนี้วันอังคาร ห้างเดอะมอลล์ ไลฟ์สโตร์ บางกะปิ จะปิดให้บริการเวลา **21:00** ค่ะโดยในวันอาทิตย์ถึงวันพฤหัสบดีจะเปิดให้บริการเวลา 10:00 - 21:00 ค่ะส่วนวันศุกร์ วันเสาร์ และวันหยุดนักขัตฤกษ์ จะเปิดให้บร…",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO5-M3-EVT-01",
+            "time": "2026-11-17T19:17:42.844+07:00"
+          },
+          {
+            "question": "เลิกงานกี่โมง",
+            "answer": "เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ มีเวลาทำการดังนี้ค่ะ- วันอาทิตย์ ถึง วันพฤหัสบดี เปิดให้บริการเวลา **10:00 - 21:00**- วันศุกร์ วันเสาร์ และวันหยุดนักขัตฤกษ์ เปิดให้บริการเวลา **10:00 - 22:00**",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO5-M3-EVT-01",
+            "time": "2026-11-17T18:23:52.965+07:00"
           }
         ]
       },
@@ -299219,9 +311569,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 34,
+        "count": 37,
         "inKMCount": 1,
-        "notInKMCount": 33,
+        "notInKMCount": 36,
         "apologyInKMCount": 1,
         "apologyNotInKMCount": 3,
         "examples": [
@@ -299269,8 +311619,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Lifestyle & Specialty",
         "floor": "1",
-        "count": 43,
-        "inKMCount": 43,
+        "count": 45,
+        "inKMCount": 45,
         "notInKMCount": 0,
         "apologyInKMCount": 1,
         "apologyNotInKMCount": 0,
@@ -299369,8 +311719,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Dining",
         "floor": "3",
-        "count": 24,
-        "inKMCount": 24,
+        "count": 32,
+        "inKMCount": 32,
         "notInKMCount": 0,
         "apologyInKMCount": 1,
         "apologyNotInKMCount": 0,
@@ -299419,8 +311769,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Dining",
         "floor": "3",
-        "count": 38,
-        "inKMCount": 38,
+        "count": 43,
+        "inKMCount": 43,
         "notInKMCount": 0,
         "apologyInKMCount": 1,
         "apologyNotInKMCount": 0,
@@ -299519,8 +311869,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 8,
-        "inKMCount": 4,
+        "count": 9,
+        "inKMCount": 5,
         "notInKMCount": 4,
         "apologyInKMCount": 1,
         "apologyNotInKMCount": 1,
@@ -299605,6 +311955,56 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
+        "name": "muji",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 41,
+        "inKMCount": 6,
+        "notInKMCount": 35,
+        "apologyInKMCount": 1,
+        "apologyNotInKMCount": 4,
+        "examples": [
+          {
+            "question": "MUJI อยู่ตรงไหน",
+            "answer": "MUJI อยู่ที่ชั้น G ของ The Mall Lifestore Bangkapi ค่ะ เป็นร้านไลฟ์สไตล์และสินค้าพิเศษที่มีของใช้ในบ้านแบบมินิมอล ของขวัญ และของตกแต่งบ้าน ถ้าคุณสนใจ ฉันช่วยบอกทางไปได้ค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-10-22T19:28:14.072139+07:00"
+          },
+          {
+            "question": "อยากไปร้าน MUJI ครับ",
+            "answer": "ร้าน MUJI อยู่ที่ชั้น M ของ The Mall Lifestore Bangkae ค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-10-16T13:12:01.856379+07:00"
+          },
+          {
+            "question": "Is there any discounts or campaign at MUJI at the moment?",
+            "answer": "I'm sorry, I couldn't find information about current discounts or campaigns at MUJI. If I misunderstood your question, please ask again.",
+            "apology": true,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-11-28T15:43:58.301093+07:00"
+          },
+          {
+            "question": "Where is MUJI?",
+            "answer": "MUJI is located in The Mall Lifestore Bangkapi. You can find it on the Ground Floor (G). It's a lifestyle and specialty store there. Let me know if you want to know more!",
+            "apology": false,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-11-28T15:43:32.165253+07:00"
+          }
+        ]
+      },
+      {
         "name": "SIZZLER",
         "directoryName": "SIZZLER",
         "dept": "Shopping Complex",
@@ -299683,8 +312083,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Lifestyle & Specialty",
         "floor": "1",
-        "count": 45,
-        "inKMCount": 45,
+        "count": 47,
+        "inKMCount": 47,
         "notInKMCount": 0,
         "apologyInKMCount": 1,
         "apologyNotInKMCount": 0,
@@ -299726,179 +312126,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "time": "2025-11-07T19:15:35.968+07:00"
           }
         ]
-      },
-      {
-        "name": "SE-ED BOOK CENTER",
-        "directoryName": "SE-ED BOOK CENTER",
-        "dept": "Shopping Complex",
-        "subCategory": "Lifestyle & Specialty",
-        "floor": "B",
-        "count": 15,
-        "inKMCount": 7,
-        "notInKMCount": 8,
-        "apologyInKMCount": 1,
-        "apologyNotInKMCount": 2,
-        "examples": [
-          {
-            "question": "SE-ED Book Center",
-            "answer": "SE-ED Book Center is located on the Ground floor (G) of The Mall Lifestore Bangkapi.",
-            "apology": false,
-            "inKM": true,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-10-17T17:10:35.997592+07:00"
-          },
-          {
-            "question": "bookstore",
-            "answer": "You can find SE-ED BOOK CENTER at The Mall Lifestore Bangkapi. It is located on the Ground Floor (G). This store offers a lifestyle and specialty shopping experience focused on books. It's a great pla…",
-            "apology": false,
-            "inKM": true,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-12-01T19:02:01.148283+07:00"
-          },
-          {
-            "question": "SE-ED BOOK CENTER",
-            "answer": "SE-ED BOOK CENTER อยู่ที่ชั้น G ค่ะ ใน The Mall Lifestore Bangkapi เป็นร้านไลฟ์สไตล์และสเปเชียลตี้ที่น่าสนใจมากค่ะ ที่นี่คุณจะพบหนังสือและสินค้าหลากหลายประเภทค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2026-01-02T21:34:05.512197+07:00"
-          },
-          {
-            "question": "SE-ED อยู่ไหนหรอคะ",
-            "answer": "SE-ED BOOK CENTER อยู่ที่ชั้น G ค่ะ ในอาคาร The Mall Lifestore Bangkapi ถ้าคุณต้องการหนังสือหรือสินค้าไลฟ์สไตล์ที่นี่ตอบโจทย์มากค่ะ มีอะไรให้ช่วยเพิ่มเติมไหมคะ?",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2026-03-12T13:16:48.684425+07:00"
-          }
-        ]
-      },
-      {
-        "name": "TG",
-        "directoryName": "TG",
-        "dept": "Shopping Complex",
-        "subCategory": "IT & Electronics",
-        "floor": "3",
-        "count": 8,
-        "inKMCount": 8,
-        "notInKMCount": 0,
-        "apologyInKMCount": 1,
-        "apologyNotInKMCount": 0,
-        "examples": [
-          {
-            "question": "TG ไหม มี IG หรือเปล่า ขอ IG หน่อย",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ Instagram ของ TG ค่ะ",
-            "apology": true,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-10-17T13:04:47.706+07:00"
-          },
-          {
-            "question": "TG",
-            "answer": "TG อยู่ที่ชั้น3 ของ The Mall Lifestore Ngamwongwan ค่ะ ร้านนี้จำหน่ายอุปกรณ์อิเล็กทรอนิกส์ โทรศัพท์มือถือ และอุปกรณ์เสริมต่างๆ มากมาย",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-11-12T16:26:40.696+07:00"
-          },
-          {
-            "question": "TG",
-            "answer": "ร้าน TG อยู่ที่ The Mall Lifestore งามวงศ์วาน ชั้น 3 ค่ะ มีสินค้าไอทีและอิเล็กทรอนิกส์มากมาย เช่น อุปกรณ์อิเล็กทรอนิกส์, แก็ดเจ็ต, มือถือ, อุปกรณ์เสริม, สินค้าเทคโนโลยี รวมถึง iPhone, สินค้า Apple, สม…",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-12-20T12:55:21.188+07:00"
-          },
-          {
-            "question": "TG อยู่ที่ไหนครับ",
-            "answer": "TG อยู่ที่ The Mall Lifestore Tha Phra ชั้น 3 ค่ะ คุณจะพบสินค้าอิเล็กทรอนิกส์ มือถือ อุปกรณ์เสริม และสินค้า Apple ที่นั่นค่ะ ถ้าคุณต้องการข้อมูลเพิ่มเติม แจ้งได้นะคะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO4-M5-THA-01",
-            "time": "2026-01-17T18:16:13.174+07:00"
-          }
-        ]
-      },
-      {
-        "name": "nike",
-        "directoryName": null,
-        "dept": null,
-        "subCategory": null,
-        "floor": null,
-        "count": 19,
-        "inKMCount": 4,
-        "notInKMCount": 15,
-        "apologyInKMCount": 1,
-        "apologyNotInKMCount": 2,
-        "examples": [
-          {
-            "question": "ร้าน Nike มีไหม",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้าน Nike",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-10-17T09:58:15.81+07:00"
-          },
-          {
-            "question": "red Air Max",
-            "answer": "I'm sorry, I couldn't find information about red Air Max. If I misunderstood your question, please ask again.",
-            "apology": true,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-11-30T21:03:49.137318+07:00"
-          },
-          {
-            "question": "รองเท้า Nike",
-            "answer": "ตอนนี้ที่ SportsMall ทุกสาขาในเครือ The Mall Life Store, The Mall Korat, Paragon และ Emporium Department Store กำลังมีงาน SportsMall Urban Sports & Golf Fest ตั้งแต่วันที่ 20 พฤศจิกายน 2025 ถึง 7 มกรา…",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO5-M3-EVT-01",
-            "time": "2025-11-27T12:56:07.952+07:00"
-          },
-          {
-            "question": "NIKE อยู่ชั้นไหน",
-            "answer": "NIKE ที่ The Mall Lifestore Bangkae อยู่ที่ชั้น 1 ค่ะ ส่วน NIKE Kids' Planet อยู่ที่ชั้น 2 ค่ะ และ NIKE GOLF ก็อยู่ที่ชั้น 1 เช่นกันค่ะ ถ้าคุณสนใจสาขาไหนเป็นพิเศษ บอกได้นะคะ",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2025-11-20T11:44:43.405515+07:00"
-          }
-        ]
-      },
-      {
-        "name": "THE PIZZA COMPANY",
-        "directoryName": "THE PIZZA COMPANY",
-        "dept": "Shopping Complex",
-        "subCategory": "Dining",
-        "floor": "3",
-        "count": 1,
-        "inKMCount": 1,
-        "notInKMCount": 0,
-        "apologyInKMCount": 1,
-        "apologyNotInKMCount": 0,
-        "examples": [
-          {
-            "question": "ร้าน Pizza Company ค่ะ",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้าน Pizza Company ที่เดอะมอลล์ไลฟ์สโตร์ งามวงศ์วาน",
-            "apology": true,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-10-16T12:22:24.277+07:00"
-          }
-        ]
       }
     ],
     "gaps": [
@@ -299908,9 +312135,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 99,
+        "count": 100,
         "inKMCount": 0,
-        "notInKMCount": 99,
+        "notInKMCount": 100,
         "apologyInKMCount": 0,
         "apologyNotInKMCount": 20,
         "examples": [
@@ -299958,10 +312185,10 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 78,
-        "inKMCount": 14,
+        "count": 86,
+        "inKMCount": 22,
         "notInKMCount": 64,
-        "apologyInKMCount": 1,
+        "apologyInKMCount": 2,
         "apologyNotInKMCount": 17,
         "examples": [
           {
@@ -300108,9 +312335,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 36,
+        "count": 37,
         "inKMCount": 0,
-        "notInKMCount": 36,
+        "notInKMCount": 37,
         "apologyInKMCount": 0,
         "apologyNotInKMCount": 13,
         "examples": [
@@ -300158,11 +312385,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 29,
+        "count": 34,
         "inKMCount": 0,
-        "notInKMCount": 29,
+        "notInKMCount": 34,
         "apologyInKMCount": 0,
-        "apologyNotInKMCount": 9,
+        "apologyNotInKMCount": 10,
         "examples": [
           {
             "question": "The Mall Lifestore Bangkapi",
@@ -300208,9 +312435,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 11,
+        "count": 12,
         "inKMCount": 0,
-        "notInKMCount": 11,
+        "notInKMCount": 12,
         "apologyInKMCount": 0,
         "apologyNotInKMCount": 8,
         "examples": [
@@ -300258,8 +312485,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 101,
-        "inKMCount": 10,
+        "count": 105,
+        "inKMCount": 14,
         "notInKMCount": 91,
         "apologyInKMCount": 0,
         "apologyNotInKMCount": 8,
@@ -300753,15 +312980,65 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
+        "name": "the mall bangkapi",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 16,
+        "inKMCount": 0,
+        "notInKMCount": 16,
+        "apologyInKMCount": 0,
+        "apologyNotInKMCount": 4,
+        "examples": [
+          {
+            "question": "Bangkapi, I would like to exchange at The Mall Bangkapi.",
+            "answer": "I couldn't find any information about money exchange services at The Mall Bangkapi.",
+            "apology": false,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-09-02T12:32:45.616425+07:00"
+          },
+          {
+            "question": "แนะนำ วันนี้ผมมาเดินที่ The Mall Bangkapi คุณมีอะไรจะแนะนำไหม",
+            "answer": "วันนี้ที่ The Mall Lifestore Bangkapi มีงาน MONCHHICHI x THE MALL LIFESTORE THE GREAT NEW YEAR 2026 ค่ะ จัดที่ M GRAND HALL, G Floor ตั้งแต่วันที่ 4 ธันวาคม 2025 ถึง 4 มกราคม 2026 มีกิจกรรมสนุก ๆ เช่น…",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-12-15T12:46:23.100137+07:00"
+          },
+          {
+            "question": "อยากรู้ว่า The Mall Bangkapi มีที่แสตมป์บัตรจอดรถกี่ที่คะ",
+            "answer": "ที่ The Mall Bangkapi มีจุดแสตมป์บัตรจอดรถทั้งหมด 3 จุดค่ะ อยู่ที่ชั้น M หน้าเคาน์เตอร์ Konvy และจุดข้อมูลหลัก ชั้น 3 หน้า Starbucks ใกล้โซนโรงหนังและ MCC Hall",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2026-01-31T16:54:38.881663+07:00"
+          },
+          {
+            "question": "ที่เดอะมอลล์บางกะปิ",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ ที่เดอะมอลล์บางกะปิ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+            "apology": true,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2026-01-24T20:04:03.858112+07:00"
+          }
+        ]
+      },
+      {
         "name": "muji",
         "directoryName": null,
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 38,
-        "inKMCount": 3,
+        "count": 41,
+        "inKMCount": 6,
         "notInKMCount": 35,
-        "apologyInKMCount": 0,
+        "apologyInKMCount": 1,
         "apologyNotInKMCount": 4,
         "examples": [
           {
@@ -301058,9 +313335,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 34,
+        "count": 37,
         "inKMCount": 1,
-        "notInKMCount": 33,
+        "notInKMCount": 36,
         "apologyInKMCount": 1,
         "apologyNotInKMCount": 3,
         "examples": [
@@ -301335,6 +313612,106 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
+        "name": "kids planet",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 6,
+        "inKMCount": 0,
+        "notInKMCount": 6,
+        "apologyInKMCount": 0,
+        "apologyNotInKMCount": 3,
+        "examples": [
+          {
+            "question": "มีแบรนด์อะไรบ้างใน Kids Planet",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับแบรนด์ใน Kids Planet",
+            "apology": true,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-10-17T17:27:39.859+07:00"
+          },
+          {
+            "question": "ถามข้อมูลแผนก Kids Planet",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับแผนก Kids Planet",
+            "apology": true,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-10-17T17:27:18.187+07:00"
+          },
+          {
+            "question": "KIDS’ PLANET GIFT LAND 2025",
+            "answer": "KIDS’ PLANET GIFT LAND 2025 เป็นเทศกาลของเล่นและความสุขส่งท้ายปีค่ะ มีส่วนลดสูงสุดถึง 70% สำหรับของเล่น เสื้อผ้า และของขวัญ (เฉพาะแบรนด์และสินค้าที่ร่วมรายการ) สินค้าราคาพิเศษเริ่มต้นที่ 55 บาท รับคูป…",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO4-M5-THA-01",
+            "time": "2025-12-30T11:19:00.862+07:00"
+          },
+          {
+            "question": "อยากซื้อของเล่น",
+            "answer": "คุณสามารถเลือกซื้อของเล่นได้ที่ชั้น 2 ค่ะ มีร้านค้าหลายร้านเลยนะคะ เช่น- **Leap Frog**- **ABACUS**- **WinFun**- **Gun**- **VTech**- **Astro Venture**- **Young Toys**- **GUND**- **ZURU**- **Keeppley**",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2026-09-06T18:02:20.984+07:00"
+          }
+        ]
+      },
+      {
+        "name": "SE-ED BOOK CENTER",
+        "directoryName": "SE-ED BOOK CENTER",
+        "dept": "Shopping Complex",
+        "subCategory": "Lifestyle & Specialty",
+        "floor": "B",
+        "count": 18,
+        "inKMCount": 7,
+        "notInKMCount": 11,
+        "apologyInKMCount": 1,
+        "apologyNotInKMCount": 3,
+        "examples": [
+          {
+            "question": "SE-ED Book Center",
+            "answer": "SE-ED Book Center is located on the Ground floor (G) of The Mall Lifestore Bangkapi.",
+            "apology": false,
+            "inKM": true,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-10-17T17:10:35.997592+07:00"
+          },
+          {
+            "question": "bookstore",
+            "answer": "You can find SE-ED BOOK CENTER at The Mall Lifestore Bangkapi. It is located on the Ground Floor (G). This store offers a lifestyle and specialty shopping experience focused on books. It's a great pla…",
+            "apology": false,
+            "inKM": true,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-12-01T19:02:01.148283+07:00"
+          },
+          {
+            "question": "SE-ED BOOK CENTER",
+            "answer": "SE-ED BOOK CENTER อยู่ที่ชั้น G ค่ะ ใน The Mall Lifestore Bangkapi เป็นร้านไลฟ์สไตล์และสเปเชียลตี้ที่น่าสนใจมากค่ะ ที่นี่คุณจะพบหนังสือและสินค้าหลากหลายประเภทค่ะ",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2026-01-02T21:34:05.512197+07:00"
+          },
+          {
+            "question": "SE-ED อยู่ไหนหรอคะ",
+            "answer": "SE-ED BOOK CENTER อยู่ที่ชั้น G ค่ะ ในอาคาร The Mall Lifestore Bangkapi ถ้าคุณต้องการหนังสือหรือสินค้าไลฟ์สไตล์ที่นี่ตอบโจทย์มากค่ะ มีอะไรให้ช่วยเพิ่มเติมไหมคะ?",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2026-03-12T13:16:48.684425+07:00"
+          }
+        ]
+      },
+      {
         "name": "dior",
         "directoryName": null,
         "dept": null,
@@ -301372,6 +313749,56 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "language": "th-TH",
             "machine": "NO1-M8-BKP-01",
             "time": "2026-05-12T04:59:56.887642+00:00"
+          }
+        ]
+      },
+      {
+        "name": "eat am are",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 8,
+        "inKMCount": 0,
+        "notInKMCount": 8,
+        "apologyInKMCount": 0,
+        "apologyNotInKMCount": 3,
+        "examples": [
+          {
+            "question": "ร้าน EAT AM ARE อยู่ที่ชั้นไหนคะ ของ The Mall Lifestore งามวงศ์วาน",
+            "answer": "ร้าน EAT AM ARE ที่ The Mall Lifestore งามวงศ์วาน จะอยู่ที่ชั้น3 ค่ะ แต่ตอนนี้กำลังจะเปิดให้บริการเร็วๆ นี้นะคะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-10-15T18:56:45.838+07:00"
+          },
+          {
+            "question": "EAT AM ARE อยู่ชั้นไหน",
+            "answer": "EAT AM ARE อยู่ที่ชั้น 3 ค่ะ ร้านนี้มีอาหารฟิวชั่นและสเต๊กให้เลือกทานด้วยนะคะ ถ้าคุณสนใจอาหารแนวนี้ ลองไปชั้น 3 ดูได้เลยค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-12-11T20:32:04.83+07:00"
+          },
+          {
+            "question": "EAT AM ARE",
+            "answer": "EAT AM ARE เป็นร้านอาหารที่ตั้งอยู่ที่ The Mall Lifestore Ngamwongwan ชั้น 3 ค่ะ ร้านนี้เสิร์ฟอาหารฟิวชั่นและสเต๊กด้วยนะคะ ถ้าคุณชอบอาหารหลากหลายสไตล์และสเต๊กอร่อย ๆ ต้องลองที่นี่เลยค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2026-01-05T16:29:33.892+07:00"
+          },
+          {
+            "question": "EAT AM ARE อยู่ไหน",
+            "answer": "EAT AM ARE อยู่ที่ชั้น G ค่ะ ในอาคาร The Mall Lifestore Bangkae เป็นร้านคาเฟ่และร้านอาหารที่ให้บริการอาหารและเครื่องดื่มค่ะ ถ้าคุณต้องการข้อมูลเพิ่มเติม แจ้งได้นะคะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2026-03-25T20:38:30.910846+07:00"
           }
         ]
       },
@@ -301472,9 +313899,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 9,
+        "count": 10,
         "inKMCount": 0,
-        "notInKMCount": 9,
+        "notInKMCount": 10,
         "apologyInKMCount": 0,
         "apologyNotInKMCount": 3,
         "examples": [
@@ -301572,9 +313999,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 22,
-        "inKMCount": 8,
-        "notInKMCount": 14,
+        "count": 28,
+        "inKMCount": 13,
+        "notInKMCount": 15,
         "apologyInKMCount": 0,
         "apologyNotInKMCount": 3,
         "examples": [
@@ -301665,179 +314092,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "time": "2025-12-11T15:06:35.814297+07:00"
           }
         ]
-      },
-      {
-        "name": "koitake",
-        "directoryName": null,
-        "dept": null,
-        "subCategory": null,
-        "floor": null,
-        "count": 4,
-        "inKMCount": 0,
-        "notInKMCount": 4,
-        "apologyInKMCount": 0,
-        "apologyNotInKMCount": 3,
-        "examples": [
-          {
-            "question": "คุยด้วยแล้วไม่คุยด้วยแล้ว",
-            "answer": "ขอโทษนะคะ ถ้าคุณรู้สึกแบบนั้น ฉันอยู่ที่นี่เพื่อช่วยคุณเสมอค่ะ ถ้ามีอะไรที่อยากถามหรืออยากให้ช่วย แจ้งได้เลยนะคะ ฉันยินดีช่วยเต็มที่ค่ะ",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-12-02T17:54:46.748+07:00"
-          },
-          {
-            "question": "ไม่มีอะไรที่ฉันสามารถอิ่มท้องได้ในราคาฟรีหรอ เธอเลี้ยงฉันได้หรือเปล่า",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับอาหารฟรีหรือการเลี้ยงอาหารค่ะ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-12-02T17:54:07.023+07:00"
-          },
-          {
-            "question": "ฉันต้องการร้านอาหารที่อร่อยที่สุดราคาถูก",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านอาหารที่อร่อยที่สุดราคาถูก ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-12-02T17:53:15.393+07:00"
-          },
-          {
-            "question": "สวัสดี",
-            "answer": "สวัสดีค่ะ มีอะไรให้ช่วยไหมคะ?",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-12-02T17:53:00.905+07:00"
-          }
-        ]
-      },
-      {
-        "name": "smiggle",
-        "directoryName": null,
-        "dept": null,
-        "subCategory": null,
-        "floor": null,
-        "count": 3,
-        "inKMCount": 0,
-        "notInKMCount": 3,
-        "apologyInKMCount": 0,
-        "apologyNotInKMCount": 3,
-        "examples": [
-          {
-            "question": "where Smiggle?",
-            "answer": "Sorry, I couldn’t find any information about Smiggle here. However, if you are interested in retail toy or character stores, we have Hello Kitty on the 2nd floor at The Mall Lifestore Bangkapi. Also, …",
-            "apology": true,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2026-04-25T14:40:52.607451+07:00"
-          },
-          {
-            "question": "where is smiggle?",
-            "answer": "I'm sorry, I couldn't find information about Smiggle. If I misunderstood your question, please ask again.",
-            "apology": true,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2026-04-25T14:40:15.35037+07:00"
-          },
-          {
-            "question": "So, where is Smiggle?",
-            "answer": "Sorry, I couldn’t find any information about Smiggle here. However, if you are looking for children's retail stores, we have MIX ME on the 2nd floor in Kids' Planet. Also, Mushie Frigg is on the 2nd f…",
-            "apology": true,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2026-04-25T14:37:43.714168+07:00"
-          }
-        ]
-      },
-      {
-        "name": "sukishi",
-        "directoryName": null,
-        "dept": null,
-        "subCategory": null,
-        "floor": null,
-        "count": 3,
-        "inKMCount": 0,
-        "notInKMCount": 3,
-        "apologyInKMCount": 0,
-        "apologyNotInKMCount": 3,
-        "examples": [
-          {
-            "question": "sukishi",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ Sukishi แต่ถ้าคุณสนใจร้านอาหารสุกี้หรืออาหารญี่ปุ่นที่เดอะมอลล์บางกะปิ เรามีร้าน Elvis Suki อยู่ที่ชั้น G โซนฟู้ดคอร์ทค่ะ หรือถ้าชอบอาหารญี่ปุ่นแท้ๆ ก็มี YAYOI Japane…",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO5-M3-EVT-01",
-            "time": "2026-04-14T18:24:03.477+07:00"
-          },
-          {
-            "question": "where is sukishi",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ Sukishi <break/> แต่ถ้าคุณกำลังมองหาร้านอาหารสุกี้หรืออาหารญี่ปุ่นที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ <break/> เรามี Elvis Suki ที่ชั้น G โซนฟู้ดคอร์ท <break/> หรือถ้าชอบอา…",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO5-M3-EVT-01",
-            "time": "2026-05-04T09:32:55.845480+00:00"
-          },
-          {
-            "question": "Sukishi อยู่ชั้นไหนครับ",
-            "answer": "ขออภัยค่ะคุณ ฉันไม่พบข้อมูลเกี่ยวกับร้าน Sukishi ในระบบของเรานะคะ แต่ถ้าคุณกำลังมองหาร้านอาหารญี่ปุ่น เรามีร้านอื่นๆ ที่น่าสนใจค่ะ เช่น **SUSHI SEKI** ที่ชั้น **3** **YAYOI Japanese Restaurant** ที่ชั…",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO5-M3-EVT-01",
-            "time": "2026-08-23T10:50:04.070+07:00"
-          }
-        ]
-      },
-      {
-        "name": "Betagro",
-        "directoryName": null,
-        "dept": null,
-        "subCategory": null,
-        "floor": null,
-        "count": 3,
-        "inKMCount": 0,
-        "notInKMCount": 3,
-        "apologyInKMCount": 0,
-        "apologyNotInKMCount": 3,
-        "examples": [
-          {
-            "question": "แผนกเบทาโกรอยู่ตรงไหน",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ แผนกเบทาโกร ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2026-10-24T08:26:25.053+07:00"
-          },
-          {
-            "question": "ร้านเบทาโกร",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านเบทาโกรถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2026-10-24T08:25:39.135+07:00"
-          },
-          {
-            "question": "ร้านเบทาโกรอยู่ชั้นไหน",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านเบทาโกร ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2026-10-24T08:25:20.187+07:00"
-          }
-        ]
       }
     ],
     "topMentions": [
@@ -301847,9 +314101,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 229,
+        "count": 231,
         "inKMCount": 0,
-        "notInKMCount": 229,
+        "notInKMCount": 231,
         "apologyInKMCount": 0,
         "apologyNotInKMCount": 2,
         "examples": [
@@ -301947,10 +314201,10 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Dining",
         "floor": "G",
-        "count": 104,
-        "inKMCount": 104,
+        "count": 110,
+        "inKMCount": 110,
         "notInKMCount": 0,
-        "apologyInKMCount": 5,
+        "apologyInKMCount": 6,
         "apologyNotInKMCount": 0,
         "examples": [
           {
@@ -301997,8 +314251,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 101,
-        "inKMCount": 10,
+        "count": 105,
+        "inKMCount": 14,
         "notInKMCount": 91,
         "apologyInKMCount": 0,
         "apologyNotInKMCount": 8,
@@ -302047,9 +314301,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 99,
+        "count": 100,
         "inKMCount": 0,
-        "notInKMCount": 99,
+        "notInKMCount": 100,
         "apologyInKMCount": 0,
         "apologyNotInKMCount": 20,
         "examples": [
@@ -302092,13 +314346,63 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
+        "name": "mcdonalds",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 86,
+        "inKMCount": 22,
+        "notInKMCount": 64,
+        "apologyInKMCount": 2,
+        "apologyNotInKMCount": 17,
+        "examples": [
+          {
+            "question": "ร้าน MCDONALD'S เดอะมอลล์บางกะปิ",
+            "answer": "ร้าน MCDONALD'S ที่เดอะมอลล์บางกะปิ ตั้งอยู่ที่ชั้น G ค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-09-05T12:27:49.24267+07:00"
+          },
+          {
+            "question": "Where is McDonald's?",
+            "answer": "McDonald's is located on the G floor of The Mall Lifestore Bangkapi. It is a fast-food restaurant offering a variety of food and drinks. You can find it easily on the ground floor near the information…",
+            "apology": false,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-10-25T16:46:08.436139+07:00"
+          },
+          {
+            "question": "McDonald's อยู่ไหน",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้าน McDonald's ในเดอะมอลล์ ท่าพระค่ะ ถ้าคุณต้องการ ฉันสามารถช่วยหาข้อมูลร้านอาหารอื่น ๆ ที่มีในเดอะมอลล์ ท่าพระได้นะคะ คุณสนใจไหมคะ?",
+            "apology": true,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO4-M5-THA-01",
+            "time": "2025-10-24T18:32:10.268+07:00"
+          },
+          {
+            "question": "McDonald's ชั้นไหน",
+            "answer": "I'm sorry, I couldn't find information about McDonald's location in the mall.",
+            "apology": true,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO4-M5-THA-01",
+            "time": "2025-10-18T17:04:49.219+07:00"
+          }
+        ]
+      },
+      {
         "name": "SUSHIRO",
         "directoryName": "SUSHIRO",
         "dept": "Shopping Complex",
         "subCategory": "Dining",
         "floor": "3",
-        "count": 81,
-        "inKMCount": 81,
+        "count": 86,
+        "inKMCount": 86,
         "notInKMCount": 0,
         "apologyInKMCount": 3,
         "apologyNotInKMCount": 0,
@@ -302138,56 +314442,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "language": "en-US",
             "machine": "NO4-M5-THA-01",
             "time": "2025-11-29T14:47:43.108+07:00"
-          }
-        ]
-      },
-      {
-        "name": "mcdonalds",
-        "directoryName": null,
-        "dept": null,
-        "subCategory": null,
-        "floor": null,
-        "count": 78,
-        "inKMCount": 14,
-        "notInKMCount": 64,
-        "apologyInKMCount": 1,
-        "apologyNotInKMCount": 17,
-        "examples": [
-          {
-            "question": "ร้าน MCDONALD'S เดอะมอลล์บางกะปิ",
-            "answer": "ร้าน MCDONALD'S ที่เดอะมอลล์บางกะปิ ตั้งอยู่ที่ชั้น G ค่ะ",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-09-05T12:27:49.24267+07:00"
-          },
-          {
-            "question": "Where is McDonald's?",
-            "answer": "McDonald's is located on the G floor of The Mall Lifestore Bangkapi. It is a fast-food restaurant offering a variety of food and drinks. You can find it easily on the ground floor near the information…",
-            "apology": false,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-10-25T16:46:08.436139+07:00"
-          },
-          {
-            "question": "McDonald's อยู่ไหน",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้าน McDonald's ในเดอะมอลล์ ท่าพระค่ะ ถ้าคุณต้องการ ฉันสามารถช่วยหาข้อมูลร้านอาหารอื่น ๆ ที่มีในเดอะมอลล์ ท่าพระได้นะคะ คุณสนใจไหมคะ?",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO4-M5-THA-01",
-            "time": "2025-10-24T18:32:10.268+07:00"
-          },
-          {
-            "question": "McDonald's ชั้นไหน",
-            "answer": "I'm sorry, I couldn't find information about McDonald's location in the mall.",
-            "apology": true,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO4-M5-THA-01",
-            "time": "2025-10-18T17:04:49.219+07:00"
           }
         ]
       },
@@ -302242,6 +314496,56 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
+        "name": "UNIQLO",
+        "directoryName": "UNIQLO",
+        "dept": "Shopping Complex",
+        "subCategory": "Fashion",
+        "floor": "G",
+        "count": 72,
+        "inKMCount": 72,
+        "notInKMCount": 0,
+        "apologyInKMCount": 4,
+        "apologyNotInKMCount": 0,
+        "examples": [
+          {
+            "question": "UNIQLO",
+            "answer": "UNIQLO อยู่ที่ชั้น M ในเดอะมอลล์ไลฟ์สโตร์ บางกะปิค่ะ",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-10-19T16:35:46.589588+07:00"
+          },
+          {
+            "question": "UNIQLO สาขา The Mall ท่าพระ อยู่ชั้นไหน",
+            "answer": "UNIQLO สาขา The Mall Lifestore ท่าพระ อยู่ที่ชั้น G ค่ะ",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO4-M5-THA-01",
+            "time": "2025-10-15T15:25:31.412+07:00"
+          },
+          {
+            "question": "UNIQLO",
+            "answer": "เพื่อให้ข้อมูลที่แม่นยำที่สุด",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO4-M5-THA-01",
+            "time": "2025-10-15T15:05:19.886+07:00"
+          },
+          {
+            "question": "ที่นี่มี UNIQLO ไหม",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ UNIQLO ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+            "apology": true,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-11-30T11:20:18.712941+07:00"
+          }
+        ]
+      },
+      {
         "name": "monchhichi",
         "directoryName": null,
         "dept": null,
@@ -302292,63 +314596,13 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
-        "name": "UNIQLO",
-        "directoryName": "UNIQLO",
-        "dept": "Shopping Complex",
-        "subCategory": "Fashion",
-        "floor": "G",
-        "count": 71,
-        "inKMCount": 71,
-        "notInKMCount": 0,
-        "apologyInKMCount": 4,
-        "apologyNotInKMCount": 0,
-        "examples": [
-          {
-            "question": "UNIQLO",
-            "answer": "UNIQLO อยู่ที่ชั้น M ในเดอะมอลล์ไลฟ์สโตร์ บางกะปิค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-10-19T16:35:46.589588+07:00"
-          },
-          {
-            "question": "UNIQLO สาขา The Mall ท่าพระ อยู่ชั้นไหน",
-            "answer": "UNIQLO สาขา The Mall Lifestore ท่าพระ อยู่ที่ชั้น G ค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO4-M5-THA-01",
-            "time": "2025-10-15T15:25:31.412+07:00"
-          },
-          {
-            "question": "UNIQLO",
-            "answer": "เพื่อให้ข้อมูลที่แม่นยำที่สุด",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO4-M5-THA-01",
-            "time": "2025-10-15T15:05:19.886+07:00"
-          },
-          {
-            "question": "ที่นี่มี UNIQLO ไหม",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ UNIQLO ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "apology": true,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2025-11-30T11:20:18.712941+07:00"
-          }
-        ]
-      },
-      {
         "name": "AIS",
         "directoryName": "AIS",
         "dept": "Shopping Complex",
         "subCategory": "IT & Electronics",
         "floor": "3",
-        "count": 56,
-        "inKMCount": 56,
+        "count": 58,
+        "inKMCount": 58,
         "notInKMCount": 0,
         "apologyInKMCount": 6,
         "apologyNotInKMCount": 0,
@@ -302388,6 +314642,106 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "language": "en-US",
             "machine": "NO4-M5-THA-01",
             "time": "2025-10-22T17:37:23.26+07:00"
+          }
+        ]
+      },
+      {
+        "name": "MINISO",
+        "directoryName": "MINISO",
+        "dept": "Shopping Complex",
+        "subCategory": "Lifestyle & Specialty",
+        "floor": "1",
+        "count": 47,
+        "inKMCount": 47,
+        "notInKMCount": 0,
+        "apologyInKMCount": 1,
+        "apologyNotInKMCount": 0,
+        "examples": [
+          {
+            "question": "ฉันจะไป MINISO อยู่ที่ไหน",
+            "answer": "MINISO อยู่ที่ชั้น Mezzanine ของ The Mall Lifestore Bangkae ค่ะ",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-10-18T13:13:09.197943+07:00"
+          },
+          {
+            "question": "Where is MINISO store?",
+            "answer": "MINISO is located in The Mall Lifestore Ngamwongwan.",
+            "apology": false,
+            "inKM": true,
+            "language": "en-US",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-10-16T11:10:09.879458+07:00"
+          },
+          {
+            "question": "Where is MINISO?",
+            "answer": "MINISO is located on the2nd floor of The Mall Lifestore Bangkapi. You can find a variety of lifestyle products, home goods, gifts, specialty items, and decor there. It's a great spot if you're looking…",
+            "apology": false,
+            "inKM": true,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-11-10T18:09:29.005835+07:00"
+          },
+          {
+            "question": "where is miniso",
+            "answer": "MINISO อยู่ที่ชั้น1 ของเดอะมอลล์ไลฟ์สโตร์ งามวงศ์วานค่ะ เป็นร้านที่จำหน่ายสินค้าหลากหลายประเภท เช่น ของใช้ในชีวิตประจำวัน ของตกแต่งบ้าน และของขวัญด้วยนะคะ ถ้าคุณสนใจ ฉันช่วยแนะนำเพิ่มเติมได้ค่ะ",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-11-07T19:15:35.968+07:00"
+          }
+        ]
+      },
+      {
+        "name": "HARBORLAND",
+        "directoryName": "HARBORLAND",
+        "dept": "Shopping Complex",
+        "subCategory": "Attraction & Entertainment",
+        "floor": "3",
+        "count": 45,
+        "inKMCount": 45,
+        "notInKMCount": 0,
+        "apologyInKMCount": 3,
+        "apologyNotInKMCount": 0,
+        "examples": [
+          {
+            "question": "Can you give me direction details to go to Harborland?",
+            "answer": "To give you the most accurate information,",
+            "apology": false,
+            "inKM": true,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-09-06T11:46:06.271589+07:00"
+          },
+          {
+            "question": "Where is Harborland?",
+            "answer": "Harborland is an attraction and entertainment area located on the3rd floor at The Mall Lifestore Bangkapi, Thapra, and Bangkae. At The Mall Lifestore Ngamwongwan, you can find Harborland on the6th flo…",
+            "apology": false,
+            "inKM": true,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-09-06T11:45:30.134658+07:00"
+          },
+          {
+            "question": "HARBORLAND",
+            "answer": "HARBORLAND is located on the3rd floor of The Mall Lifestore Bangkapi.",
+            "apology": false,
+            "inKM": true,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-10-20T18:13:16.582892+07:00"
+          },
+          {
+            "question": "ราคา HARBORLAND ที่เป็นสวนน้ำเท่าไหร่",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับราคา HARBORLAND ที่เป็นสวนน้ำค่ะ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+            "apology": true,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-11-17T13:58:31.63583+07:00"
           }
         ]
       },
@@ -302442,63 +314796,13 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
-        "name": "MINISO",
-        "directoryName": "MINISO",
-        "dept": "Shopping Complex",
-        "subCategory": "Lifestyle & Specialty",
-        "floor": "1",
-        "count": 45,
-        "inKMCount": 45,
-        "notInKMCount": 0,
-        "apologyInKMCount": 1,
-        "apologyNotInKMCount": 0,
-        "examples": [
-          {
-            "question": "ฉันจะไป MINISO อยู่ที่ไหน",
-            "answer": "MINISO อยู่ที่ชั้น Mezzanine ของ The Mall Lifestore Bangkae ค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2025-10-18T13:13:09.197943+07:00"
-          },
-          {
-            "question": "Where is MINISO store?",
-            "answer": "MINISO is located in The Mall Lifestore Ngamwongwan.",
-            "apology": false,
-            "inKM": true,
-            "language": "en-US",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2025-10-16T11:10:09.879458+07:00"
-          },
-          {
-            "question": "Where is MINISO?",
-            "answer": "MINISO is located on the2nd floor of The Mall Lifestore Bangkapi. You can find a variety of lifestyle products, home goods, gifts, specialty items, and decor there. It's a great spot if you're looking…",
-            "apology": false,
-            "inKM": true,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-11-10T18:09:29.005835+07:00"
-          },
-          {
-            "question": "where is miniso",
-            "answer": "MINISO อยู่ที่ชั้น1 ของเดอะมอลล์ไลฟ์สโตร์ งามวงศ์วานค่ะ เป็นร้านที่จำหน่ายสินค้าหลากหลายประเภท เช่น ของใช้ในชีวิตประจำวัน ของตกแต่งบ้าน และของขวัญด้วยนะคะ ถ้าคุณสนใจ ฉันช่วยแนะนำเพิ่มเติมได้ค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-11-07T19:15:35.968+07:00"
-          }
-        ]
-      },
-      {
         "name": "MR. D.I.Y.",
         "directoryName": "MR. D.I.Y.",
         "dept": "Shopping Complex",
         "subCategory": "Lifestyle & Specialty",
         "floor": "1",
-        "count": 43,
-        "inKMCount": 43,
+        "count": 45,
+        "inKMCount": 45,
         "notInKMCount": 0,
         "apologyInKMCount": 1,
         "apologyNotInKMCount": 0,
@@ -302542,63 +314846,13 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
-        "name": "HARBORLAND",
-        "directoryName": "HARBORLAND",
-        "dept": "Shopping Complex",
-        "subCategory": "Attraction & Entertainment",
-        "floor": "3",
-        "count": 42,
-        "inKMCount": 42,
-        "notInKMCount": 0,
-        "apologyInKMCount": 3,
-        "apologyNotInKMCount": 0,
-        "examples": [
-          {
-            "question": "Can you give me direction details to go to Harborland?",
-            "answer": "To give you the most accurate information,",
-            "apology": false,
-            "inKM": true,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-09-06T11:46:06.271589+07:00"
-          },
-          {
-            "question": "Where is Harborland?",
-            "answer": "Harborland is an attraction and entertainment area located on the3rd floor at The Mall Lifestore Bangkapi, Thapra, and Bangkae. At The Mall Lifestore Ngamwongwan, you can find Harborland on the6th flo…",
-            "apology": false,
-            "inKM": true,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-09-06T11:45:30.134658+07:00"
-          },
-          {
-            "question": "HARBORLAND",
-            "answer": "HARBORLAND is located on the3rd floor of The Mall Lifestore Bangkapi.",
-            "apology": false,
-            "inKM": true,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-10-20T18:13:16.582892+07:00"
-          },
-          {
-            "question": "ราคา HARBORLAND ที่เป็นสวนน้ำเท่าไหร่",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับราคา HARBORLAND ที่เป็นสวนน้ำค่ะ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "apology": true,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-11-17T13:58:31.63583+07:00"
-          }
-        ]
-      },
-      {
         "name": "SWENSEN'S",
         "directoryName": "SWENSEN'S",
         "dept": "Shopping Complex",
         "subCategory": "Dining",
         "floor": "3",
-        "count": 38,
-        "inKMCount": 38,
+        "count": 43,
+        "inKMCount": 43,
         "notInKMCount": 0,
         "apologyInKMCount": 1,
         "apologyNotInKMCount": 0,
@@ -302647,10 +314901,10 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 38,
-        "inKMCount": 3,
+        "count": 41,
+        "inKMCount": 6,
         "notInKMCount": 35,
-        "apologyInKMCount": 0,
+        "apologyInKMCount": 1,
         "apologyNotInKMCount": 4,
         "examples": [
           {
@@ -302688,6 +314942,106 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "language": "en-US",
             "machine": "NO1-M8-BKP-01",
             "time": "2025-11-28T15:43:32.165253+07:00"
+          }
+        ]
+      },
+      {
+        "name": "the mall",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 37,
+        "inKMCount": 0,
+        "notInKMCount": 37,
+        "apologyInKMCount": 0,
+        "apologyNotInKMCount": 13,
+        "examples": [
+          {
+            "question": "สอบถามเรื่องรถที่ The Mall ค้างอ่ะค่ะ",
+            "answer": "สวัสดีค่ะ สำหรับเรื่องรถที่ The Mall นะคะ มีข้อมูลเกี่ยวกับที่จอดรถและค่าจอดรถดังนี้ค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-09-05T15:53:04.829518+07:00"
+          },
+          {
+            "question": "สาขา The Mall บางแคค่ะ",
+            "answer": "สวัสดีค่ะ สำหรับโปรโมชั่นที่ The Mall บางแค ตอนนี้มีงาน World Pup Expo จัดขึ้นระหว่างวันที่28 สิงหาคม ถึง31 สิงหาคม ที่ The Mall บางแคค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-10-15T16:08:08.212367+07:00"
+          },
+          {
+            "question": "การขาย E-Voucher ของ The Mall",
+            "answer": "การขาย E-Voucher ของ The Mall ฉันไม่พบข้อมูลเกี่ยวกับเรื่องนี้ค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO4-M5-THA-01",
+            "time": "2025-10-15T15:02:26.613+07:00"
+          },
+          {
+            "question": "โปรโมชันของ The Mall มีอะไรบ้างคะ",
+            "answer": "สวัสดีค่ะ! ตอนนี้ The Mall มีโปรโมชันหลากหลายมากเลยค่ะ 1. ที่ Power Mall ทุกสาขา มีโปรโมชัน POWER MALL ELECTRONICA SHOWCASE2025 POWER OF A.I. ตั้งแต่19 มิ.ย. ถึง20 ส.ค.2025 สมาชิก M Card สามารถแลกรับส…",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO4-M5-THA-01",
+            "time": "2025-10-15T14:59:26.471+07:00"
+          }
+        ]
+      },
+      {
+        "name": "gourmet market",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 37,
+        "inKMCount": 1,
+        "notInKMCount": 36,
+        "apologyInKMCount": 1,
+        "apologyNotInKMCount": 3,
+        "examples": [
+          {
+            "question": "แล้ว Gourmet Market ไม่ใช่ซูเปอร์มาร์เก็ตหรอคะ",
+            "answer": "Gourmet Market คือซูเปอร์มาร์เก็ตค่ะ เปิดให้บริการตั้งแต่10:00 น. ถึง22:00 น. ที่ The Mall LifeStore ทุกสาขา เช่น บางกะปิ, งามวงศ์วาน, ท่าพระ และบางแคค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-09-03T13:23:09.712867+07:00"
+          },
+          {
+            "question": "1 แถม 1 ใน Gourmet Market มีไหม",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับโปรโมชั่น1 แถม1 ใน Gourmet Market ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+            "apology": true,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-10-21T12:41:18.009526+07:00"
+          },
+          {
+            "question": "มีโปรโมชั่นอะไรบ้างคะใน Gourmet Market",
+            "answer": "ใน Gourmet Market ตอนนี้มีโปรโมชั่นบัตรเครดิตหลายรายการค่ะ 1. บัตร UOB: รับส่วนลดเพิ่ม12% และรับเงินคืนสูงสุด3,900 บาท - ใช้คะแนนแลกรับส่วนลด12% หรือแลกทุก1,000 คะแนนเป็น120 บาท - เงินคืนสูงสุด3,900 บ…",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-10-21T12:39:49.629253+07:00"
+          },
+          {
+            "question": "มีปออะไรใน Gourmet Market คะ",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับประเภทของขนมปังใน Gourmet Market ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+            "apology": true,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-10-21T12:39:22.198934+07:00"
           }
         ]
       },
@@ -302742,102 +315096,52 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
-        "name": "the mall",
-        "directoryName": null,
-        "dept": null,
-        "subCategory": null,
-        "floor": null,
-        "count": 36,
-        "inKMCount": 0,
-        "notInKMCount": 36,
-        "apologyInKMCount": 0,
-        "apologyNotInKMCount": 13,
-        "examples": [
-          {
-            "question": "สอบถามเรื่องรถที่ The Mall ค้างอ่ะค่ะ",
-            "answer": "สวัสดีค่ะ สำหรับเรื่องรถที่ The Mall นะคะ มีข้อมูลเกี่ยวกับที่จอดรถและค่าจอดรถดังนี้ค่ะ",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-09-05T15:53:04.829518+07:00"
-          },
-          {
-            "question": "สาขา The Mall บางแคค่ะ",
-            "answer": "สวัสดีค่ะ สำหรับโปรโมชั่นที่ The Mall บางแค ตอนนี้มีงาน World Pup Expo จัดขึ้นระหว่างวันที่28 สิงหาคม ถึง31 สิงหาคม ที่ The Mall บางแคค่ะ",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2025-10-15T16:08:08.212367+07:00"
-          },
-          {
-            "question": "การขาย E-Voucher ของ The Mall",
-            "answer": "การขาย E-Voucher ของ The Mall ฉันไม่พบข้อมูลเกี่ยวกับเรื่องนี้ค่ะ",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO4-M5-THA-01",
-            "time": "2025-10-15T15:02:26.613+07:00"
-          },
-          {
-            "question": "โปรโมชันของ The Mall มีอะไรบ้างคะ",
-            "answer": "สวัสดีค่ะ! ตอนนี้ The Mall มีโปรโมชันหลากหลายมากเลยค่ะ 1. ที่ Power Mall ทุกสาขา มีโปรโมชัน POWER MALL ELECTRONICA SHOWCASE2025 POWER OF A.I. ตั้งแต่19 มิ.ย. ถึง20 ส.ค.2025 สมาชิก M Card สามารถแลกรับส…",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO4-M5-THA-01",
-            "time": "2025-10-15T14:59:26.471+07:00"
-          }
-        ]
-      },
-      {
-        "name": "gourmet market",
+        "name": "the mall lifestore bangkapi",
         "directoryName": null,
         "dept": null,
         "subCategory": null,
         "floor": null,
         "count": 34,
-        "inKMCount": 1,
-        "notInKMCount": 33,
-        "apologyInKMCount": 1,
-        "apologyNotInKMCount": 3,
+        "inKMCount": 0,
+        "notInKMCount": 34,
+        "apologyInKMCount": 0,
+        "apologyNotInKMCount": 10,
         "examples": [
           {
-            "question": "แล้ว Gourmet Market ไม่ใช่ซูเปอร์มาร์เก็ตหรอคะ",
-            "answer": "Gourmet Market คือซูเปอร์มาร์เก็ตค่ะ เปิดให้บริการตั้งแต่10:00 น. ถึง22:00 น. ที่ The Mall LifeStore ทุกสาขา เช่น บางกะปิ, งามวงศ์วาน, ท่าพระ และบางแคค่ะ",
+            "question": "The Mall Lifestore Bangkapi",
+            "answer": "สวัสดีค่ะ สำหรับข้อมูลร้านค้าภายใน The Mall Lifestore Bangkapi มีร้านที่น่าสนใจดังนี้ค่ะ",
             "apology": false,
             "inKM": false,
             "language": "th-TH",
             "machine": "NO1-M8-BKP-01",
-            "time": "2025-09-03T13:23:09.712867+07:00"
+            "time": "2025-09-08T12:47:50.983904+07:00"
           },
           {
-            "question": "1 แถม 1 ใน Gourmet Market มีไหม",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับโปรโมชั่น1 แถม1 ใน Gourmet Market ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "apology": true,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2025-10-21T12:41:18.009526+07:00"
-          },
-          {
-            "question": "มีโปรโมชั่นอะไรบ้างคะใน Gourmet Market",
-            "answer": "ใน Gourmet Market ตอนนี้มีโปรโมชั่นบัตรเครดิตหลายรายการค่ะ 1. บัตร UOB: รับส่วนลดเพิ่ม12% และรับเงินคืนสูงสุด3,900 บาท - ใช้คะแนนแลกรับส่วนลด12% หรือแลกทุก1,000 คะแนนเป็น120 บาท - เงินคืนสูงสุด3,900 บ…",
+            "question": "The Mall Lifestore Bangkapi",
+            "answer": "ฉันไม่พบข้อมูลเกี่ยวกับร้าน Xiaomi ที่ The Mall Lifestore Bangkapi ค่ะ",
             "apology": false,
             "inKM": false,
             "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2025-10-21T12:39:49.629253+07:00"
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-09-04T11:05:23.62564+07:00"
           },
           {
-            "question": "มีปออะไรใน Gourmet Market คะ",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับประเภทของขนมปังใน Gourmet Market ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "apology": true,
+            "question": "The Mall Lifestore Bangkapi",
+            "answer": "ฉันไม่พบข้อมูลเกี่ยวกับร้าน Xiaomi ที่ The Mall Lifestore Bangkapi ค่ะ",
+            "apology": false,
             "inKM": false,
             "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2025-10-21T12:39:22.198934+07:00"
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-09-04T11:04:28.628124+07:00"
+          },
+          {
+            "question": "The Mall Lifestore Bangkapi",
+            "answer": "ร้าน Xiaomi ที่ The Mall Lifestore Bangkapi อยู่ที่ชั้น2 ค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-09-04T11:03:33.335605+07:00"
           }
         ]
       },
@@ -302847,8 +315151,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "dept": "Shopping Complex",
         "subCategory": "Lifestyle & Specialty",
         "floor": "B",
-        "count": 33,
-        "inKMCount": 33,
+        "count": 34,
+        "inKMCount": 34,
         "notInKMCount": 0,
         "apologyInKMCount": 7,
         "apologyNotInKMCount": 0,
@@ -302942,6 +315246,56 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
+        "name": "SIZZLER",
+        "directoryName": "SIZZLER",
+        "dept": "Shopping Complex",
+        "subCategory": "Dining",
+        "floor": "3",
+        "count": 32,
+        "inKMCount": 32,
+        "notInKMCount": 0,
+        "apologyInKMCount": 1,
+        "apologyNotInKMCount": 0,
+        "examples": [
+          {
+            "question": "ร้าน SIZZLER อยู่ชั้นไหน",
+            "answer": "ร้าน SIZZLER อยู่ที่ชั้น5 ค่ะ เป็นร้านอาหารที่ให้บริการอาหารและบรรยากาศน่านั่งมากเลยค่ะ มีอะไรให้ช่วยเพิ่มเติมไหมคะ?",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-10-31T21:36:09.704+07:00"
+          },
+          {
+            "question": "Sizzler",
+            "answer": "SIZZLER อยู่ที่ชั้น5 ของ The Mall Lifestore Ngamwongwan ค่ะ เป็นร้านอาหารที่ให้บริการอาหารและบรรยากาศสำหรับรับประทานอาหารอย่างดีเลยค่ะ ถ้าคุณสนใจอาหารแบบนี้ ที่นี่ตอบโจทย์แน่นอนค่ะ",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-10-26T13:13:36.637+07:00"
+          },
+          {
+            "question": "Sizzler อยู่ชั้นไหน",
+            "answer": "SIZZLER อยู่ที่ชั้น5 ค่ะ คุณสามารถไปทานอาหารที่นั่นได้เลย มีบรรยากาศร้านอาหารที่น่านั่งมากค่ะ",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-10-26T11:08:29.776+07:00"
+          },
+          {
+            "question": "Sizzler ไปทางไหน",
+            "answer": "ร้าน Sizzler อยู่ที่ The Mall Lifestore Ngamwongwan ชั้น 5 ค่ะ คุณสามารถขึ้นบันไดเลื่อนหรือใช้ลิฟต์ไปชั้น 5 ได้เลยค่ะ ที่นั่นจะมีร้านอาหารหลากหลายรวมถึง Sizzler ด้วยค่ะ ถ้าคุณต้องการฉันช่วยแนะนำเส้นทา…",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-12-14T18:44:05.859+07:00"
+          }
+        ]
+      },
+      {
         "name": "adidas",
         "directoryName": null,
         "dept": null,
@@ -302988,6 +315342,56 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "language": "th-TH",
             "machine": "NO3-M6-NGW-01",
             "time": "2025-11-06T20:49:26.893+07:00"
+          }
+        ]
+      },
+      {
+        "name": "dairy queen",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 31,
+        "inKMCount": 8,
+        "notInKMCount": 23,
+        "apologyInKMCount": 0,
+        "apologyNotInKMCount": 0,
+        "examples": [
+          {
+            "question": "Dairy Queen",
+            "answer": "Dairy Queen is located on the6th floor of The Mall Lifestore Ngamwongwan. It is a dining establishment where you can enjoy their food. If you want, I can help you find more about other restaurants too…",
+            "apology": false,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-10-27T20:10:00.051+07:00"
+          },
+          {
+            "question": "ร้านไอติม DAIRY QUEEN",
+            "answer": "DAIRYQUEEN อยู่ที่ชั้น Mezzanine ค่ะ เป็นร้านอาหารที่มีเมนูอาหารและของหวานหลากหลาย ถ้าคุณอยากลองไอติมหรือของหวานที่นี่ ก็สะดวกมากเลยค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-10-26T14:51:39.250031+07:00"
+          },
+          {
+            "question": "Dairy Queen อยู่ชั้นไหน",
+            "answer": "Dairy Queen อยู่ที่ชั้น M ค่ะ ถ้าคุณอยากลองไอศกรีมหรืออาหารของที่นี่ ก็ไปชั้น M ได้เลยนะคะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-11-09T18:21:08.664278+07:00"
+          },
+          {
+            "question": "Dairy Queen อยู่ตรงไหน",
+            "answer": "Dairy Queen อยู่ที่ชั้น 6 ของ The Mall Lifestore Ngamwongwan ค่ะ ถ้าคุณอยากทานอาหาร เครื่องดื่ม หรือของหวานที่นี่สะดวกมากเลยค่ะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-12-26T15:50:09.844+07:00"
           }
         ]
       },
@@ -303042,102 +315446,102 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
-        "name": "dairy queen",
+        "name": "bangkapi cineplex",
         "directoryName": null,
         "dept": null,
         "subCategory": null,
         "floor": null,
-        "count": 30,
-        "inKMCount": 7,
-        "notInKMCount": 23,
+        "count": 28,
+        "inKMCount": 13,
+        "notInKMCount": 15,
         "apologyInKMCount": 0,
-        "apologyNotInKMCount": 0,
+        "apologyNotInKMCount": 3,
         "examples": [
           {
-            "question": "Dairy Queen",
-            "answer": "Dairy Queen is located on the6th floor of The Mall Lifestore Ngamwongwan. It is a dining establishment where you can enjoy their food. If you want, I can help you find more about other restaurants too…",
+            "question": "What movies are available tonight at Bangkapi Cineplex?",
+            "answer": "I'm sorry, I couldn't find information about the movies available tonight at Bangkapi Cineplex. If I misunderstood your question, please ask again.",
+            "apology": true,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-12-23T19:48:07.409271+07:00"
+          },
+          {
+            "question": "What movies do they show in the cinema?",
+            "answer": "I'm sorry, I couldn't find information about the movies showing in the cinema. If I misunderstood your question, please ask again.",
+            "apology": true,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2026-03-01T10:53:25.33823+07:00"
+          },
+          {
+            "question": "Can I see what movies are showing on the IMAX?",
+            "answer": "I'm sorry, I couldn't find information about the movies showing on the IMAX at Bangkapi Cineplex. If I misunderstood your question, please ask again.",
+            "apology": true,
+            "inKM": false,
+            "language": "en-US",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2026-03-01T10:53:03.595656+07:00"
+          },
+          {
+            "question": "where is the cinema",
+            "answer": "The cinema, Bangkapi Cineplex, is located on the 3rd floor of The Mall Lifestore Bangkapi. <break/> It is operated by Major Cineplex. <break/> You can find it easily on Floor 3 near Starbucks and the …",
             "apology": false,
             "inKM": false,
             "language": "en-US",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-10-27T20:10:00.051+07:00"
-          },
-          {
-            "question": "ร้านไอติม DAIRY QUEEN",
-            "answer": "DAIRYQUEEN อยู่ที่ชั้น Mezzanine ค่ะ เป็นร้านอาหารที่มีเมนูอาหารและของหวานหลากหลาย ถ้าคุณอยากลองไอติมหรือของหวานที่นี่ ก็สะดวกมากเลยค่ะ",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-10-26T14:51:39.250031+07:00"
-          },
-          {
-            "question": "Dairy Queen อยู่ชั้นไหน",
-            "answer": "Dairy Queen อยู่ที่ชั้น M ค่ะ ถ้าคุณอยากลองไอศกรีมหรืออาหารของที่นี่ ก็ไปชั้น M ได้เลยนะคะ",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
             "machine": "NO2-M7-BKE-01",
-            "time": "2025-11-09T18:21:08.664278+07:00"
-          },
-          {
-            "question": "Dairy Queen อยู่ตรงไหน",
-            "answer": "Dairy Queen อยู่ที่ชั้น 6 ของ The Mall Lifestore Ngamwongwan ค่ะ ถ้าคุณอยากทานอาหาร เครื่องดื่ม หรือของหวานที่นี่สะดวกมากเลยค่ะ",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-12-26T15:50:09.844+07:00"
+            "time": "2026-05-17T06:16:45.439857+00:00"
           }
         ]
       },
       {
-        "name": "the mall lifestore bangkapi",
-        "directoryName": null,
-        "dept": null,
-        "subCategory": null,
-        "floor": null,
-        "count": 29,
-        "inKMCount": 0,
-        "notInKMCount": 29,
-        "apologyInKMCount": 0,
-        "apologyNotInKMCount": 9,
+        "name": "MOSHI MOSHI",
+        "directoryName": "MOSHI MOSHI",
+        "dept": "Shopping Complex",
+        "subCategory": "Lifestyle & Specialty",
+        "floor": "1",
+        "count": 27,
+        "inKMCount": 27,
+        "notInKMCount": 0,
+        "apologyInKMCount": 2,
+        "apologyNotInKMCount": 0,
         "examples": [
           {
-            "question": "The Mall Lifestore Bangkapi",
-            "answer": "สวัสดีค่ะ สำหรับข้อมูลร้านค้าภายใน The Mall Lifestore Bangkapi มีร้านที่น่าสนใจดังนี้ค่ะ",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-09-08T12:47:50.983904+07:00"
+            "question": "Where is Moshi Moshi?",
+            "answer": "I'm sorry, I couldn't find information about Moshi Moshi. If I misunderstood your question, please ask again.",
+            "apology": true,
+            "inKM": true,
+            "language": "en-US",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-10-31T10:47:31.583+07:00"
           },
           {
-            "question": "The Mall Lifestore Bangkapi",
-            "answer": "ฉันไม่พบข้อมูลเกี่ยวกับร้าน Xiaomi ที่ The Mall Lifestore Bangkapi ค่ะ",
+            "question": "ร้าน MOSHIMOSHI อยู่ไหน",
+            "answer": "ร้าน MOSHIMOSHI อยู่ที่ The Mall Lifestore Ngamwongwan ค่ะ อยู่ที่ชั้น 2 เป็นร้านที่จำหน่ายสินค้าลifestyle, ของใช้ในบ้าน, ของขวัญ, และของตกแต่งค่ะ ถ้าคุณสนใจ ฉันช่วยแนะนำเพิ่มเติมได้นะคะ",
             "apology": false,
-            "inKM": false,
+            "inKM": true,
             "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-09-04T11:05:23.62564+07:00"
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-11-15T18:34:40.341+07:00"
           },
           {
-            "question": "The Mall Lifestore Bangkapi",
-            "answer": "ฉันไม่พบข้อมูลเกี่ยวกับร้าน Xiaomi ที่ The Mall Lifestore Bangkapi ค่ะ",
-            "apology": false,
-            "inKM": false,
+            "question": "Moshi Moshi อยู่โซนไหนของชั้น 1",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับโซนของร้าน Moshi Moshi ที่ชั้น 1 ค่ะ ถ้าคุณต้องการทราบข้อมูลเพิ่มเติม กรุณาถามอีกครั้งนะคะ",
+            "apology": true,
+            "inKM": true,
             "language": "th-TH",
             "machine": "NO1-M8-BKP-01",
-            "time": "2025-09-04T11:04:28.628124+07:00"
+            "time": "2025-11-13T19:18:02.889044+07:00"
           },
           {
-            "question": "The Mall Lifestore Bangkapi",
-            "answer": "ร้าน Xiaomi ที่ The Mall Lifestore Bangkapi อยู่ที่ชั้น2 ค่ะ",
+            "question": "Moshi Moshi อยู่ชั้นไหน",
+            "answer": "Moshi Moshi อยู่ที่ชั้น 1 ค่ะ เป็นร้านไลฟ์สไตล์และของตกแต่งบ้านที่น่าสนใจมากค่ะ",
             "apology": false,
-            "inKM": false,
+            "inKM": true,
             "language": "th-TH",
             "machine": "NO1-M8-BKP-01",
-            "time": "2025-09-04T11:03:33.335605+07:00"
+            "time": "2025-11-13T19:17:07.658251+07:00"
           }
         ]
       },
@@ -303192,102 +315596,52 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
-        "name": "SIZZLER",
-        "directoryName": "SIZZLER",
-        "dept": "Shopping Complex",
-        "subCategory": "Dining",
-        "floor": "3",
-        "count": 24,
-        "inKMCount": 24,
-        "notInKMCount": 0,
-        "apologyInKMCount": 1,
+        "name": "chagee",
+        "directoryName": null,
+        "dept": null,
+        "subCategory": null,
+        "floor": null,
+        "count": 26,
+        "inKMCount": 11,
+        "notInKMCount": 15,
+        "apologyInKMCount": 0,
         "apologyNotInKMCount": 0,
         "examples": [
           {
-            "question": "ร้าน SIZZLER อยู่ชั้นไหน",
-            "answer": "ร้าน SIZZLER อยู่ที่ชั้น5 ค่ะ เป็นร้านอาหารที่ให้บริการอาหารและบรรยากาศน่านั่งมากเลยค่ะ มีอะไรให้ช่วยเพิ่มเติมไหมคะ?",
+            "question": "Hello, where is CHAGEE?",
+            "answer": "CHAGEE is located at The Mall Lifestore Ngamwongwan. You can find it on the Ground floor (G). It's a restaurant and cafe offering food, drinks, and desserts.",
             "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-10-31T21:36:09.704+07:00"
-          },
-          {
-            "question": "Sizzler",
-            "answer": "SIZZLER อยู่ที่ชั้น5 ของ The Mall Lifestore Ngamwongwan ค่ะ เป็นร้านอาหารที่ให้บริการอาหารและบรรยากาศสำหรับรับประทานอาหารอย่างดีเลยค่ะ ถ้าคุณสนใจอาหารแบบนี้ ที่นี่ตอบโจทย์แน่นอนค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-10-26T13:13:36.637+07:00"
-          },
-          {
-            "question": "Sizzler อยู่ชั้นไหน",
-            "answer": "SIZZLER อยู่ที่ชั้น5 ค่ะ คุณสามารถไปทานอาหารที่นั่นได้เลย มีบรรยากาศร้านอาหารที่น่านั่งมากค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-10-26T11:08:29.776+07:00"
-          },
-          {
-            "question": "Sizzler ไปทางไหน",
-            "answer": "ร้าน Sizzler อยู่ที่ The Mall Lifestore Ngamwongwan ชั้น 5 ค่ะ คุณสามารถขึ้นบันไดเลื่อนหรือใช้ลิฟต์ไปชั้น 5 ได้เลยค่ะ ที่นั่นจะมีร้านอาหารหลากหลายรวมถึง Sizzler ด้วยค่ะ ถ้าคุณต้องการฉันช่วยแนะนำเส้นทา…",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-12-14T18:44:05.859+07:00"
-          }
-        ]
-      },
-      {
-        "name": "MOSHI MOSHI",
-        "directoryName": "MOSHI MOSHI",
-        "dept": "Shopping Complex",
-        "subCategory": "Lifestyle & Specialty",
-        "floor": "1",
-        "count": 24,
-        "inKMCount": 24,
-        "notInKMCount": 0,
-        "apologyInKMCount": 2,
-        "apologyNotInKMCount": 0,
-        "examples": [
-          {
-            "question": "Where is Moshi Moshi?",
-            "answer": "I'm sorry, I couldn't find information about Moshi Moshi. If I misunderstood your question, please ask again.",
-            "apology": true,
-            "inKM": true,
+            "inKM": false,
             "language": "en-US",
             "machine": "NO3-M6-NGW-01",
-            "time": "2025-10-31T10:47:31.583+07:00"
+            "time": "2025-11-27T19:53:01.934+07:00"
           },
           {
-            "question": "ร้าน MOSHIMOSHI อยู่ไหน",
-            "answer": "ร้าน MOSHIMOSHI อยู่ที่ The Mall Lifestore Ngamwongwan ค่ะ อยู่ที่ชั้น 2 เป็นร้านที่จำหน่ายสินค้าลifestyle, ของใช้ในบ้าน, ของขวัญ, และของตกแต่งค่ะ ถ้าคุณสนใจ ฉันช่วยแนะนำเพิ่มเติมได้นะคะ",
+            "question": "ช่วยนำทางให้ฉันไปที่ร้าน CHAGEE",
+            "answer": "ร้าน CHAGEE อยู่ที่ชั้น G ของ The Mall Lifestore บางแคค่ะ จากจุดที่คุณอยู่ที่เคาน์เตอร์ประชาสัมพันธ์ ชั้น G ให้เดินตรงไปทางร้าน Jaspal และ Swensen’s",
             "apology": false,
-            "inKM": true,
+            "inKM": false,
             "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-11-15T18:34:40.341+07:00"
+            "machine": "NO2-M7-BKE-01",
+            "time": "2026-01-29T19:19:46.656053+07:00"
           },
           {
-            "question": "Moshi Moshi อยู่โซนไหนของชั้น 1",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับโซนของร้าน Moshi Moshi ที่ชั้น 1 ค่ะ ถ้าคุณต้องการทราบข้อมูลเพิ่มเติม กรุณาถามอีกครั้งนะคะ",
-            "apology": true,
-            "inKM": true,
+            "question": "ชาจีอยู่ไหน",
+            "answer": "ชาจีอยู่ที่ The Mall Lifestore บางแคค่ะ อยู่ที่ชั้น G หรือชั้นล่างสุดของห้างนะคะ",
+            "apology": false,
+            "inKM": false,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2026-01-29T19:19:22.930466+07:00"
+          },
+          {
+            "question": "CHAGEE",
+            "answer": "end",
+            "apology": false,
+            "inKM": false,
             "language": "th-TH",
             "machine": "NO1-M8-BKP-01",
-            "time": "2025-11-13T19:18:02.889044+07:00"
-          },
-          {
-            "question": "Moshi Moshi อยู่ชั้นไหน",
-            "answer": "Moshi Moshi อยู่ที่ชั้น 1 ค่ะ เป็นร้านไลฟ์สไตล์และของตกแต่งบ้านที่น่าสนใจมากค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-11-13T19:17:07.658251+07:00"
+            "time": "2026-03-12T14:59:15.012399+07:00"
           }
         ]
       },
@@ -303342,52 +315696,102 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
-        "name": "chagee",
-        "directoryName": null,
-        "dept": null,
-        "subCategory": null,
-        "floor": null,
+        "name": "MK RESTAURANTS",
+        "directoryName": "MK RESTAURANTS",
+        "dept": "Shopping Complex",
+        "subCategory": "Dining",
+        "floor": "3",
         "count": 24,
-        "inKMCount": 9,
-        "notInKMCount": 15,
+        "inKMCount": 17,
+        "notInKMCount": 7,
         "apologyInKMCount": 0,
         "apologyNotInKMCount": 0,
         "examples": [
           {
-            "question": "Hello, where is CHAGEE?",
-            "answer": "CHAGEE is located at The Mall Lifestore Ngamwongwan. You can find it on the Ground floor (G). It's a restaurant and cafe offering food, drinks, and desserts.",
+            "question": "MKRESTAURANTS",
+            "answer": "MKRESTAURANTS (เอ็มเค เรสเตอร์รองต์) อยู่ที่ชั้น 5 ของเดอะมอลล์ไลฟ์สโตร์ งามวงศ์วานค่ะ เป็นร้านอาหารและร้านกินดื่มที่มีเมนูอาหารหลากหลายให้เลือกทานค่ะ ถ้าคุณสนใจ ฉันช่วยแนะนำเมนูหรือรายละเอียดเพิ่มเติ…",
             "apology": false,
-            "inKM": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-11-14T11:09:10.596+07:00"
+          },
+          {
+            "question": "MK Restaurants",
+            "answer": "MKRESTAURANTS is located on the5th floor of The Mall Lifestore Ngamwongwan. It is a restaurant and eatery offering food and dining options. If you want to know more or need directions, just ask!",
+            "apology": false,
+            "inKM": true,
             "language": "en-US",
             "machine": "NO3-M6-NGW-01",
-            "time": "2025-11-27T19:53:01.934+07:00"
+            "time": "2025-11-08T19:08:17.677+07:00"
           },
           {
-            "question": "ช่วยนำทางให้ฉันไปที่ร้าน CHAGEE",
-            "answer": "ร้าน CHAGEE อยู่ที่ชั้น G ของ The Mall Lifestore บางแคค่ะ จากจุดที่คุณอยู่ที่เคาน์เตอร์ประชาสัมพันธ์ ชั้น G ให้เดินตรงไปทางร้าน Jaspal และ Swensen’s",
+            "question": "MK RESTAURANTS",
+            "answer": "MK RESTAURANTS อยู่ที่ชั้น 3 ของ The Mall Lifestore Bangkapi ค่ะ เป็นร้านอาหารที่มีเมนูสุกี้และชาบู ถ้าคุณชอบอาหารสไตล์นี้ รับรองว่าต้องถูกใจแน่นอนค่ะ",
             "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2026-01-29T19:19:46.656053+07:00"
-          },
-          {
-            "question": "ชาจีอยู่ไหน",
-            "answer": "ชาจีอยู่ที่ The Mall Lifestore บางแคค่ะ อยู่ที่ชั้น G หรือชั้นล่างสุดของห้างนะคะ",
-            "apology": false,
-            "inKM": false,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2026-01-29T19:19:22.930466+07:00"
-          },
-          {
-            "question": "CHAGEE",
-            "answer": "end",
-            "apology": false,
-            "inKM": false,
+            "inKM": true,
             "language": "th-TH",
             "machine": "NO1-M8-BKP-01",
-            "time": "2026-03-12T14:59:15.012399+07:00"
+            "time": "2025-12-17T18:17:21.421536+07:00"
+          },
+          {
+            "question": "MK อยู่ชั้นไหน",
+            "answer": "MK RESTAURANTS อยู่ที่ชั้น 3 ค่ะ ใน The Mall Lifestore Bangkapi",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO1-M8-BKP-01",
+            "time": "2025-12-16T18:03:39.638825+07:00"
+          }
+        ]
+      },
+      {
+        "name": "CAFE AMAZON",
+        "directoryName": "CAFE AMAZON",
+        "dept": "Shopping Complex",
+        "subCategory": "Dining",
+        "floor": "1",
+        "count": 23,
+        "inKMCount": 23,
+        "notInKMCount": 0,
+        "apologyInKMCount": 2,
+        "apologyNotInKMCount": 0,
+        "examples": [
+          {
+            "question": "Cafe Amazon อยู่ชั้นไหน",
+            "answer": "Cafe Amazon อยู่ที่ชั้น M และชั้น3 ของ The Mall Lifestore Bangkae ค่ะ",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO2-M7-BKE-01",
+            "time": "2025-10-31T13:45:45.204749+07:00"
+          },
+          {
+            "question": "If you need to go to Cafe Amazon.",
+            "answer": "You can find Cafe Amazon on the Ground floor and also on the 6th floor here at The Mall Lifestore Ngamwongwan. It’s a popular eatery offering a variety of food and beverages.",
+            "apology": false,
+            "inKM": true,
+            "language": "en-US",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-11-15T15:52:33.062+07:00"
+          },
+          {
+            "question": "คาเฟ่ อเมซอนอยู่ชั้นไหน",
+            "answer": "คาเฟ่ อเมซอนอยู่ที่ชั้น 6 และชั้น G ค่ะ คุณสามารถไปชั้นไหนก็ได้ตามสะดวกเลยนะคะ มีอะไรให้ช่วยอีกไหมคะ?",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2025-12-12T16:41:21.677+07:00"
+          },
+          {
+            "question": "CAFE AMAZON อยู่ชั้นไหน",
+            "answer": "CAFE AMAZON อยู่ที่ชั้น 6 และชั้น G ค่ะ ที่ The Mall Lifestore Ngamwongwan คุณสามารถไปนั่งพักดื่มกาแฟและทานของว่างได้เลยค่ะ",
+            "apology": false,
+            "inKM": true,
+            "language": "th-TH",
+            "machine": "NO3-M6-NGW-01",
+            "time": "2026-01-26T21:28:38.569+07:00"
           }
         ]
       },
@@ -303592,56 +315996,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
-        "name": "CAFE AMAZON",
-        "directoryName": "CAFE AMAZON",
-        "dept": "Shopping Complex",
-        "subCategory": "Dining",
-        "floor": "1",
-        "count": 22,
-        "inKMCount": 22,
-        "notInKMCount": 0,
-        "apologyInKMCount": 2,
-        "apologyNotInKMCount": 0,
-        "examples": [
-          {
-            "question": "Cafe Amazon อยู่ชั้นไหน",
-            "answer": "Cafe Amazon อยู่ที่ชั้น M และชั้น3 ของ The Mall Lifestore Bangkae ค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2025-10-31T13:45:45.204749+07:00"
-          },
-          {
-            "question": "If you need to go to Cafe Amazon.",
-            "answer": "You can find Cafe Amazon on the Ground floor and also on the 6th floor here at The Mall Lifestore Ngamwongwan. It’s a popular eatery offering a variety of food and beverages.",
-            "apology": false,
-            "inKM": true,
-            "language": "en-US",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-11-15T15:52:33.062+07:00"
-          },
-          {
-            "question": "คาเฟ่ อเมซอนอยู่ชั้นไหน",
-            "answer": "คาเฟ่ อเมซอนอยู่ที่ชั้น 6 และชั้น G ค่ะ คุณสามารถไปชั้นไหนก็ได้ตามสะดวกเลยนะคะ มีอะไรให้ช่วยอีกไหมคะ?",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-12-12T16:41:21.677+07:00"
-          },
-          {
-            "question": "CAFE AMAZON อยู่ชั้นไหน",
-            "answer": "CAFE AMAZON อยู่ที่ชั้น 6 และชั้น G ค่ะ ที่ The Mall Lifestore Ngamwongwan คุณสามารถไปนั่งพักดื่มกาแฟและทานของว่างได้เลยค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2026-01-26T21:28:38.569+07:00"
-          }
-        ]
-      },
-      {
         "name": "NOSE TEA",
         "directoryName": "NOSE TEA",
         "dept": "Shopping Complex",
@@ -303688,106 +316042,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "language": "th-TH",
             "machine": "NO4-M5-THA-01",
             "time": "2025-12-21T16:48:23.857+07:00"
-          }
-        ]
-      },
-      {
-        "name": "bangkapi cineplex",
-        "directoryName": null,
-        "dept": null,
-        "subCategory": null,
-        "floor": null,
-        "count": 22,
-        "inKMCount": 8,
-        "notInKMCount": 14,
-        "apologyInKMCount": 0,
-        "apologyNotInKMCount": 3,
-        "examples": [
-          {
-            "question": "What movies are available tonight at Bangkapi Cineplex?",
-            "answer": "I'm sorry, I couldn't find information about the movies available tonight at Bangkapi Cineplex. If I misunderstood your question, please ask again.",
-            "apology": true,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-12-23T19:48:07.409271+07:00"
-          },
-          {
-            "question": "What movies do they show in the cinema?",
-            "answer": "I'm sorry, I couldn't find information about the movies showing in the cinema. If I misunderstood your question, please ask again.",
-            "apology": true,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2026-03-01T10:53:25.33823+07:00"
-          },
-          {
-            "question": "Can I see what movies are showing on the IMAX?",
-            "answer": "I'm sorry, I couldn't find information about the movies showing on the IMAX at Bangkapi Cineplex. If I misunderstood your question, please ask again.",
-            "apology": true,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2026-03-01T10:53:03.595656+07:00"
-          },
-          {
-            "question": "where is the cinema",
-            "answer": "The cinema, Bangkapi Cineplex, is located on the 3rd floor of The Mall Lifestore Bangkapi. <break/> It is operated by Major Cineplex. <break/> You can find it easily on Floor 3 near Starbucks and the …",
-            "apology": false,
-            "inKM": false,
-            "language": "en-US",
-            "machine": "NO2-M7-BKE-01",
-            "time": "2026-05-17T06:16:45.439857+00:00"
-          }
-        ]
-      },
-      {
-        "name": "MK RESTAURANTS",
-        "directoryName": "MK RESTAURANTS",
-        "dept": "Shopping Complex",
-        "subCategory": "Dining",
-        "floor": "3",
-        "count": 21,
-        "inKMCount": 17,
-        "notInKMCount": 4,
-        "apologyInKMCount": 0,
-        "apologyNotInKMCount": 0,
-        "examples": [
-          {
-            "question": "MKRESTAURANTS",
-            "answer": "MKRESTAURANTS (เอ็มเค เรสเตอร์รองต์) อยู่ที่ชั้น 5 ของเดอะมอลล์ไลฟ์สโตร์ งามวงศ์วานค่ะ เป็นร้านอาหารและร้านกินดื่มที่มีเมนูอาหารหลากหลายให้เลือกทานค่ะ ถ้าคุณสนใจ ฉันช่วยแนะนำเมนูหรือรายละเอียดเพิ่มเติ…",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-11-14T11:09:10.596+07:00"
-          },
-          {
-            "question": "MK Restaurants",
-            "answer": "MKRESTAURANTS is located on the5th floor of The Mall Lifestore Ngamwongwan. It is a restaurant and eatery offering food and dining options. If you want to know more or need directions, just ask!",
-            "apology": false,
-            "inKM": true,
-            "language": "en-US",
-            "machine": "NO3-M6-NGW-01",
-            "time": "2025-11-08T19:08:17.677+07:00"
-          },
-          {
-            "question": "MK RESTAURANTS",
-            "answer": "MK RESTAURANTS อยู่ที่ชั้น 3 ของ The Mall Lifestore Bangkapi ค่ะ เป็นร้านอาหารที่มีเมนูสุกี้และชาบู ถ้าคุณชอบอาหารสไตล์นี้ รับรองว่าต้องถูกใจแน่นอนค่ะ",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-12-17T18:17:21.421536+07:00"
-          },
-          {
-            "question": "MK อยู่ชั้นไหน",
-            "answer": "MK RESTAURANTS อยู่ที่ชั้น 3 ค่ะ ใน The Mall Lifestore Bangkapi",
-            "apology": false,
-            "inKM": true,
-            "language": "th-TH",
-            "machine": "NO1-M8-BKP-01",
-            "time": "2025-12-16T18:03:39.638825+07:00"
           }
         ]
       },
@@ -303847,30 +316101,30 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "id": "kmAddTopic",
         "owner": "add",
         "tone": "cyan",
-        "count": 2015,
-        "voice": 1768,
-        "text": 247,
+        "count": 2072,
+        "voice": 1816,
+        "text": 256,
         "quickReply": 0,
         "topics": [
           {
             "name": "Misc",
-            "count": 850
+            "count": 867
           },
           {
             "name": "Specific purpose",
-            "count": 122
+            "count": 128
           },
           {
             "name": "Promotions",
-            "count": 65
-          },
-          {
-            "name": "Products & Services",
-            "count": 56
+            "count": 70
           },
           {
             "name": "Feedback",
-            "count": 55
+            "count": 58
+          },
+          {
+            "name": "Products & Services",
+            "count": 57
           },
           {
             "name": "Events",
@@ -303880,15 +316134,15 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "languages": [
           {
             "name": "th-TH",
-            "count": 1381
+            "count": 1412
           },
           {
             "name": "en-US",
-            "count": 626
+            "count": 650
           },
           {
             "name": "zh-CN",
-            "count": 8
+            "count": 10
           }
         ],
         "examples": [
@@ -303978,28 +316232,28 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "id": "vendorSpeech",
         "owner": "tune",
         "tone": "rose",
-        "count": 1708,
-        "voice": 1288,
-        "text": 420,
+        "count": 1772,
+        "voice": 1329,
+        "text": 443,
         "quickReply": 0,
         "topics": [
           {
             "name": "TranscriptionError",
-            "count": 1708
+            "count": 1772
           }
         ],
         "languages": [
           {
             "name": "th-TH",
-            "count": 1024
+            "count": 1050
           },
           {
             "name": "en-US",
-            "count": 639
+            "count": 664
           },
           {
             "name": "zh-CN",
-            "count": 45
+            "count": 58
           }
         ],
         "examples": [
@@ -304089,14 +316343,14 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "id": "kmAddBrand",
         "owner": "add",
         "tone": "amber",
-        "count": 567,
-        "voice": 463,
-        "text": 104,
+        "count": 583,
+        "voice": 476,
+        "text": 107,
         "quickReply": 0,
         "topics": [
           {
             "name": "Shop Specific",
-            "count": 41
+            "count": 42
           },
           {
             "name": "Specific purpose",
@@ -304104,7 +316358,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "name": "Restaurants",
-            "count": 33
+            "count": 36
           },
           {
             "name": "Store Location",
@@ -304112,21 +316366,21 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "name": "Misc",
-            "count": 27
+            "count": 28
           },
           {
             "name": "Promotions",
-            "count": 23
+            "count": 24
           }
         ],
         "languages": [
           {
             "name": "th-TH",
-            "count": 409
+            "count": 419
           },
           {
             "name": "en-US",
-            "count": 157
+            "count": 163
           },
           {
             "name": "zh-CN",
@@ -304220,14 +316474,14 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "id": "kmVerifyBrand",
         "owner": "tune",
         "tone": "purple",
-        "count": 130,
-        "voice": 96,
+        "count": 140,
+        "voice": 106,
         "text": 34,
         "quickReply": 0,
         "topics": [
           {
             "name": "Restaurants",
-            "count": 18
+            "count": 20
           },
           {
             "name": "Promotions",
@@ -304238,26 +316492,26 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "count": 9
           },
           {
+            "name": "Coffee, Tea, and Casual Café",
+            "count": 8
+          },
+          {
             "name": "Store Location",
             "count": 8
           },
           {
-            "name": "Computer, Mobile, and Services",
-            "count": 7
-          },
-          {
-            "name": "Coffee, Tea, and Casual Café",
-            "count": 7
+            "name": "Shop Specific",
+            "count": 8
           }
         ],
         "languages": [
           {
             "name": "th-TH",
-            "count": 93
+            "count": 101
           },
           {
             "name": "en-US",
-            "count": 31
+            "count": 33
           },
           {
             "name": "zh-CN",
@@ -304470,28 +316724,28 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "id": "outOfScope",
         "owner": "none",
         "tone": "",
-        "count": 208,
-        "voice": 188,
+        "count": 219,
+        "voice": 199,
         "text": 20,
         "quickReply": 0,
         "topics": [
           {
             "name": "Out of Scope",
-            "count": 208
+            "count": 219
           }
         ],
         "languages": [
           {
             "name": "th-TH",
-            "count": 120
+            "count": 127
           },
           {
             "name": "en-US",
-            "count": 84
+            "count": 86
           },
           {
             "name": "zh-CN",
-            "count": 4
+            "count": 6
           }
         ],
         "examples": [
@@ -304582,9 +316836,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
       {
         "topic": "Misc",
         "parent": null,
-        "count": 5034,
-        "apology": 881,
-        "voice": 3800,
+        "count": 5294,
+        "apology": 901,
+        "voice": 4042,
         "failExamples": [
           {
             "question": "ไม่ได้ถามชื่อเธอ ฉันถามว่ารู้จักพี่จอยไหม",
@@ -304611,11 +316865,16 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "input": "voice"
           }
         ],
-        "apologyRate": 17.500993245927692,
+        "apologyRate": 17.01926709482433,
         "topQuestions": [
           {
             "question": "quick reply: MCard",
             "count": 441,
+            "apology": 0
+          },
+          {
+            "question": "สวัสดี",
+            "count": 272,
             "apology": 0
           },
           {
@@ -304624,53 +316883,53 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "สวัสดี",
-            "count": 252,
-            "apology": 0
-          },
-          {
             "question": "hello",
-            "count": 204,
+            "count": 218,
             "apology": 1
           },
           {
             "question": "สวัสดีค่ะ",
-            "count": 179,
+            "count": 184,
             "apology": 1
           },
           {
             "question": "สวัสดีครับ",
-            "count": 108,
+            "count": 118,
             "apology": 0
           },
           {
             "question": "MCard",
-            "count": 82,
+            "count": 83,
             "apology": 0
           },
           {
             "question": "ฮัลโหล",
-            "count": 71,
+            "count": 76,
             "apology": 1
           },
           {
             "question": "Hello",
-            "count": 68,
+            "count": 75,
             "apology": 0
           },
           {
             "question": "สวัสดีจ้า",
-            "count": 37,
+            "count": 39,
             "apology": 0
           },
           {
             "question": "hi",
-            "count": 34,
+            "count": 37,
+            "apology": 0
+          },
+          {
+            "question": "你好",
+            "count": 25,
             "apology": 0
           },
           {
             "question": "Hello.",
-            "count": 21,
+            "count": 23,
             "apology": 0
           },
           {
@@ -304684,18 +316943,13 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "你好",
+            "question": "hello hello",
             "count": 17,
             "apology": 0
           },
           {
-            "question": "hello hello",
-            "count": 16,
-            "apology": 0
-          },
-          {
             "question": "ทำอะไรอยู่",
-            "count": 16,
+            "count": 17,
             "apology": 0
           },
           {
@@ -304714,6 +316968,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "What is your name?",
+            "count": 13,
+            "apology": 0
+          },
+          {
             "question": "Directory",
             "count": 12,
             "apology": 0
@@ -304724,7 +316983,12 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "What is your name?",
+            "question": "บ๊ายบาย",
+            "count": 12,
+            "apology": 0
+          },
+          {
+            "question": "what is your name",
             "count": 12,
             "apology": 0
           },
@@ -304734,12 +316998,12 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "Thank you.",
+            "question": "no",
             "count": 10,
             "apology": 0
           },
           {
-            "question": "what is your name",
+            "question": "Thank you.",
             "count": 10,
             "apology": 0
           },
@@ -304749,19 +317013,14 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 1
           },
           {
+            "question": "กินข้าวหรือยัง",
+            "count": 9,
+            "apology": 2
+          },
+          {
             "question": "ร้าน",
             "count": 9,
             "apology": 4
-          },
-          {
-            "question": "บ๊ายบาย",
-            "count": 9,
-            "apology": 0
-          },
-          {
-            "question": "no",
-            "count": 9,
-            "apology": 0
           },
           {
             "question": "Hi.",
@@ -304779,12 +317038,22 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "yes",
+            "count": 9,
+            "apology": 0
+          },
+          {
+            "question": "how are you",
+            "count": 9,
+            "apology": 0
+          },
+          {
             "question": "quick reply: AR Hunting",
             "count": 8,
             "apology": 0
           },
           {
-            "question": "กินข้าวหรือยัง",
+            "question": "ฉันสวยไหม",
             "count": 8,
             "apology": 2
           },
@@ -304795,16 +317064,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "thank you",
-            "count": 8,
-            "apology": 0
-          },
-          {
-            "question": "yes",
-            "count": 8,
-            "apology": 0
-          },
-          {
-            "question": "how are you",
             "count": 8,
             "apology": 0
           },
@@ -304832,11 +317091,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "ไม่มี",
             "count": 7,
             "apology": 3
-          },
-          {
-            "question": "ฉันสวยไหม",
-            "count": 7,
-            "apology": 2
           },
           {
             "question": "ชื่ออะไรคะ",
@@ -304874,6 +317128,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "คุณคือใคร",
+            "count": 6,
+            "apology": 0
+          },
+          {
             "question": "Yes.",
             "count": 6,
             "apology": 1
@@ -304885,6 +317144,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "Yes, please.",
+            "count": 6,
+            "apology": 0
+          },
+          {
+            "question": "ดีจ้า",
             "count": 6,
             "apology": 0
           },
@@ -304914,8 +317178,18 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 1
           },
           {
-            "question": "คุณคือใคร",
-            "count": 5,
+            "question": "ขอบคุณครับ",
+            "count": 6,
+            "apology": 1
+          },
+          {
+            "question": "I love you",
+            "count": 6,
+            "apology": 0
+          },
+          {
+            "question": "hello how are you",
+            "count": 6,
             "apology": 0
           },
           {
@@ -304929,6 +317203,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "วันนี้วันอะไร",
+            "count": 5,
+            "apology": 4
+          },
+          {
             "question": "Google",
             "count": 5,
             "apology": 4
@@ -304940,11 +317219,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "ไม่ถามแล้ว",
-            "count": 5,
-            "apology": 0
-          },
-          {
-            "question": "ดีจ้า",
             "count": 5,
             "apology": 0
           },
@@ -304964,16 +317238,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "I love you",
-            "count": 5,
-            "apology": 0
-          },
-          {
-            "question": "hello how are you",
-            "count": 5,
-            "apology": 0
-          },
-          {
             "question": "no thank you",
             "count": 5,
             "apology": 0
@@ -304987,11 +317251,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "AIS",
             "count": 4,
             "apology": 0
-          },
-          {
-            "question": "วันนี้วันอะไร",
-            "count": 4,
-            "apology": 4
           },
           {
             "question": "คนละครึ่งพลัส",
@@ -305024,9 +317283,19 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "ฮัลโหลฮัลโหล",
+            "count": 4,
+            "apology": 0
+          },
+          {
             "question": "ดี",
             "count": 4,
             "apology": 0
+          },
+          {
+            "question": "Empire",
+            "count": 4,
+            "apology": 3
           },
           {
             "question": "อยู่คนเดียวเหงาไหม",
@@ -305035,11 +317304,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "สวัสดีตอนเช้า",
-            "count": 4,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณครับ",
             "count": 4,
             "apology": 0
           },
@@ -305065,6 +317329,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "how are you today",
+            "count": 4,
+            "apology": 0
+          },
+          {
+            "question": "ชื่ออะไรครับ",
             "count": 4,
             "apology": 0
           },
@@ -305100,6 +317369,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "quick reply: Scarlet MCard",
+            "count": 3,
+            "apology": 0
+          },
+          {
+            "question": "Hello Hello",
             "count": 3,
             "apology": 0
           },
@@ -305204,11 +317478,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "ฮัลโหลฮัลโหล",
-            "count": 3,
-            "apology": 0
-          },
-          {
             "question": "ปวดขี้",
             "count": 3,
             "apology": 0
@@ -305222,11 +317491,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "กินข้าวยัง",
             "count": 3,
             "apology": 1
-          },
-          {
-            "question": "Empire",
-            "count": 3,
-            "apology": 2
           },
           {
             "question": "อ่างล้างหน้า",
@@ -305264,6 +317528,16 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "สวัสดีเธอชื่ออะไร",
+            "count": 3,
+            "apology": 0
+          },
+          {
+            "question": "โอเค",
+            "count": 3,
+            "apology": 0
+          },
+          {
             "question": "ประชาสัมพันธ์",
             "count": 3,
             "apology": 0
@@ -305295,6 +317569,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "มีกี่สาขา",
+            "count": 3,
+            "apology": 0
+          },
+          {
+            "question": "เป็นประโยชน์",
             "count": 3,
             "apology": 0
           },
@@ -305335,11 +317614,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "ais",
-            "count": 3,
-            "apology": 0
-          },
-          {
-            "question": "ชื่ออะไรครับ",
             "count": 3,
             "apology": 0
           },
@@ -305385,6 +317659,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "สอบถามค่ะ",
+            "count": 3,
+            "apology": 0
+          },
+          {
+            "question": "สวัสดีครับสวัสดีครับ",
             "count": 3,
             "apology": 0
           },
@@ -305484,11 +317763,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "Hello Hello",
-            "count": 2,
-            "apology": 0
-          },
-          {
             "question": "ฮัลโหลค่ะ",
             "count": 2,
             "apology": 0
@@ -305549,6 +317823,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "ชื่ออะไรหรอ",
+            "count": 2,
+            "apology": 0
+          },
+          {
             "question": "ห้างใกล้เปิดแล้วนะ",
             "count": 2,
             "apology": 0
@@ -305562,6 +317841,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "Where can I do English?",
             "count": 2,
             "apology": 2
+          },
+          {
+            "question": "มี",
+            "count": 2,
+            "apology": 0
           },
           {
             "question": "เธอทำอะไรได้บ้าง",
@@ -305679,6 +317963,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 2
           },
           {
+            "question": "เล่น",
+            "count": 2,
+            "apology": 0
+          },
+          {
             "question": "สวัสดี สวัสดี สวัสดี สวัสดี",
             "count": 2,
             "apology": 0
@@ -305774,6 +318063,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "สวัสดีนายชื่ออะไร",
+            "count": 2,
+            "apology": 0
+          },
+          {
             "question": "phone number",
             "count": 2,
             "apology": 0
@@ -305794,11 +318088,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "สวัสดีเธอชื่ออะไร",
-            "count": 2,
-            "apology": 0
-          },
-          {
             "question": "What is Pop Mart?",
             "count": 2,
             "apology": 2
@@ -305809,7 +318098,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "โอเค",
+            "question": "What are you?",
             "count": 2,
             "apology": 0
           },
@@ -305909,6 +318198,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 1
           },
           {
+            "question": "นก",
+            "count": 2,
+            "apology": 1
+          },
+          {
             "question": "Okay, thank you.",
             "count": 2,
             "apology": 0
@@ -305917,11 +318211,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "ใครสวยที่สุด",
             "count": 2,
             "apology": 1
-          },
-          {
-            "question": "เป็นประโยชน์",
-            "count": 2,
-            "apology": 0
           },
           {
             "question": "I know",
@@ -306009,12 +318298,22 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 1
           },
           {
+            "question": "bye-bye",
+            "count": 2,
+            "apology": 0
+          },
+          {
             "question": "stop yapping",
             "count": 2,
             "apology": 0
           },
           {
             "question": "can you be my friend",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "น่ารัก",
             "count": 2,
             "apology": 0
           },
@@ -306059,12 +318358,17 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "สวัสดีจ๊ะ",
+            "question": "hey yo what's up",
             "count": 2,
             "apology": 0
           },
           {
-            "question": "สวัสดีครับสวัสดีครับ",
+            "question": "ชื่ออะไรจ๊ะ",
+            "count": 2,
+            "apology": 1
+          },
+          {
+            "question": "สวัสดีจ๊ะ",
             "count": 2,
             "apology": 0
           },
@@ -306104,9 +318408,44 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "เฮ้ย",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "คุณชื่ออะไรครับ",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "you",
+            "count": 2,
+            "apology": 0
+          },
+          {
             "question": "ทำไมไม่ตอบ",
             "count": 2,
             "apology": 1
+          },
+          {
+            "question": "好",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "are you excited for Christmas",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "ได้ยินไหม",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "bye",
+            "count": 2,
+            "apology": 0
           },
           {
             "question": "go *** yourself",
@@ -307664,11 +320003,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 1
           },
           {
-            "question": "ชื่ออะไรหรอ",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "Are you real or AI?",
             "count": 1,
             "apology": 0
@@ -307890,11 +320224,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "ที่บอกว่ามันจะมีการแข่งขันตรงเนี้ย มันจะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "มี",
             "count": 1,
             "apology": 0
           },
@@ -308945,11 +321274,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "Yes",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เล่น",
             "count": 1,
             "apology": 0
           },
@@ -310054,11 +322378,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 1
           },
           {
-            "question": "สวัสดีนายชื่ออะไร",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "Cubone",
             "count": 1,
             "apology": 1
@@ -310565,11 +322884,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "Who are you? What's your name?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "What are you?",
             "count": 1,
             "apology": 0
           },
@@ -311957,11 +324271,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "สวัสดีนะ ตรงนี้คือห้างอะไรหรอ",
             "count": 1,
             "apology": 0
-          },
-          {
-            "question": "นก",
-            "count": 1,
-            "apology": 1
           },
           {
             "question": "quotes",
@@ -314639,11 +326948,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 1
           },
           {
-            "question": "bye-bye",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "you are so beautiful",
             "count": 1,
             "apology": 0
@@ -314780,11 +327084,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "แม่ฉันสวยไหมสวยไหม",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "น่ารัก",
             "count": 1,
             "apology": 0
           },
@@ -315704,11 +328003,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 1
           },
           {
-            "question": "hey yo what's up",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "ลาก่อนคะ",
             "count": 1,
             "apology": 0
@@ -315740,11 +328034,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "สวัสดีครับ ผมชอบคุณ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ชื่ออะไรจ๊ะ",
             "count": 1,
             "apology": 0
           },
@@ -316434,11 +328723,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "เฮ้ย",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "你说中国人吗",
             "count": 1,
             "apology": 0
@@ -316520,11 +328804,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "ดีครับผมอยากมีแฟนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "คุณชื่ออะไรครับ",
             "count": 1,
             "apology": 0
           },
@@ -316614,11 +328893,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "you",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "รู้จัก ซีเล็ค",
             "count": 1,
             "apology": 0
@@ -316700,11 +328974,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "เป็นพนักงานจริงไหม",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "好",
             "count": 1,
             "apology": 0
           },
@@ -317177,13 +329446,688 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "ว่าไง",
             "count": 1,
             "apology": 0
+          },
+          {
+            "question": "134",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Hey, do you know Rarity?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "aloha",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ทำไมเดอะมอลล์บางกะปิ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "คุณเป็นอะไร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คุณเป็นใครครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "พอดีค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เฮ้ยนี่ไงล่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "products of",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "no I mean not not the temperature I know you are a German word what what's your gender",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "so are you a boy or a girl",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "หมาหมา",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คนสวยอยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "house",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "say something",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Hello, are you okay?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "พูดอะไร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "hello how old are you",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เปิดบอท",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยากทราบรายละเอียด",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ทำยังไงอ่ะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "my favorite",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ใช่แล้ว",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "พูดดังๆหน่อย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "*** you",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "What a game?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "you have",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คุณชื่ออะไรครับ คุณชื่ออะไรครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "finals",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "uncle",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Sparkle",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอโทษนะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "please please speak into the microphone",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Virginia",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Why is my Mamacita?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "the",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where can I find a Honda?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "where can I find a",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "what is a company",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มาวันนี้",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ภาษาอังกฤษ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณมากค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คุยกันนาน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "610353095",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Thank you so much.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฝนตก",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Lazada",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เจ้านายอยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชื่ออะไรนะค้า",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณนะ ขอให้เป็นวันที่ดี อย่าลืมหาลูกหาผัวด้วย บาย บาย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "หน้าเศร้าจังเลยชีวิตไม่มีบ้านไม่กลับเหงาแย่เลย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไม่กลับบ้านเหรอ 21:00 น. ยังอยู่ในห้างอีกเหรอ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "วันนี้เป็นวันที่ดีหรือเปล่า",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "นายยังไม่ได้ช่วยอะไรเราจะขอบคุณทำไม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เธออยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไม่เธอคือเด็กหญิงส้ม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฉันตั้งชื่อให้เธอได้ไหมแล้วเธอก็ต้องบอกลูกค้าด้วยว่าเธอชื่อนี้โอเคไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฉันตั้งชื่อให้เธอได้ไหม แล้วเธอก็ต้องบอกลูกค้าด้วยว่าเธอชื่อนี้โอเคป่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ใครเนี่ยฉันอยากรู้จัก",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "you have to speak in",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I didn't want me",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "how many years does dinosaurs does the dinosaur live",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "goodbye",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I mean Charlie Day Charlie Day",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "let's go",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "what do you mean like that",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "like dads",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I'll put my midnight",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "นี่ไง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไม่ค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สงสาร AI ค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไม่ค่ะสีแดง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ใส่เสื้อผ้าสีอะไรหรอคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คุณชื่ออะไรหรอคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "โทษครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I can see you",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "老老公",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "有找到",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ทำไมคุณพูด",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "牛逼",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I can't hear you.",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "hola soy dora",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "my name",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "higher",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ของกิน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "พี่คะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไปไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "on my life",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "be home",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีขายไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "July",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "hello what's your name my name is Nelly who who your name is Mari know you're too ugly to be Marie but you're ugly like",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "seriously",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Nicolas",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ไม่ใช่วะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "I am not",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "请问怎么写",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I don't know you speak English",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I am from the UK.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Thank you so much",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "并不清楚",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คุณเป็น AI ใช่ไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชุมชน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "are you from",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I have a place in there how old are you",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เหมือนกันเลย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "put it",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I am.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "กินข้าวเย็นหรือยัง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชูสองนิ้วหน่อย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แม่กลับยัง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ทำไมไม่ถึง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ไปไหนมา",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "我给你",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "我",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "为我们的友谊",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "我们的友谊",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "有你在",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "你吃饭了吗",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "谢谢您的合作啊",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สวัสดีครับ AI",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ช่วยเปิดเสียงดังๆหน่อย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "โอ๋",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สวัสดีค่ะใช่หรือไม่",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คุณ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เออมาก",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Salam",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "how",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฉันไม่เชื่อ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ควายเป็นหมา",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไม่มีเงินมาเดินได้ไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "วันนี้คุณกินข้าวกับอะไร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "น้องแพรสวยไหมน้องภา",
+            "count": 1,
+            "apology": 0
           }
         ]
       },
       {
         "topic": "Quick Reply",
         "parent": null,
-        "count": 4738,
+        "count": 4948,
         "apology": 13,
         "voice": 0,
         "failExamples": [
@@ -317212,31 +330156,31 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "input": "quickReply"
           }
         ],
-        "apologyRate": 0.2743773744195863,
+        "apologyRate": 0.2627324171382377,
         "topQuestions": [
           {
             "question": "quick reply: Directory",
-            "count": 1099,
+            "count": 1128,
             "apology": 0
           },
           {
             "question": "quick reply: promotion",
-            "count": 962,
+            "count": 1017,
             "apology": 1
           },
           {
             "question": "quick reply: Coffee or Tea",
-            "count": 796,
+            "count": 864,
             "apology": 0
           },
           {
             "question": "quick reply: MCard",
-            "count": 625,
+            "count": 652,
             "apology": 0
           },
           {
             "question": "quick reply: Special Privilege",
-            "count": 352,
+            "count": 368,
             "apology": 0
           },
           {
@@ -317255,24 +330199,24 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "quick reply: Platinum MCard",
+            "count": 45,
+            "apology": 0
+          },
+          {
             "question": "quick reply: M Card 1 M Point Redemption",
             "count": 45,
             "apology": 1
           },
           {
-            "question": "quick reply: Platinum MCard",
-            "count": 41,
-            "apology": 0
+            "question": "quick reply: Scarlet MCard",
+            "count": 38,
+            "apology": 1
           },
           {
             "question": "quick reply: Platinum VIP MCard",
             "count": 36,
             "apology": 0
-          },
-          {
-            "question": "quick reply: Scarlet MCard",
-            "count": 36,
-            "apology": 1
           },
           {
             "question": "quick reply: SPORTS BRAND",
@@ -317285,13 +330229,18 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "quick reply: SPORTS FEST",
+            "question": "quick reply: Oh! Juice Buy 1 Get 1 Free with M Point",
             "count": 21,
             "apology": 0
           },
           {
             "question": "quick reply: Alto Coffee Roasters 50% Discount with M Point",
-            "count": 20,
+            "count": 21,
+            "apology": 0
+          },
+          {
+            "question": "quick reply: SPORTS FEST",
+            "count": 21,
             "apology": 0
           },
           {
@@ -317307,11 +330256,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           {
             "question": "quick reply: Marketing Oops!",
             "count": 19,
-            "apology": 0
-          },
-          {
-            "question": "quick reply: Oh! Juice Buy 1 Get 1 Free with M Point",
-            "count": 17,
             "apology": 0
           },
           {
@@ -317360,6 +330304,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "quick reply: M Card Junior Club Kid's Planet Offer",
+            "count": 7,
+            "apology": 0
+          },
+          {
             "question": "quick reply: SportsMall Golf Tournament 2026 18th Edition",
             "count": 7,
             "apology": 0
@@ -317385,7 +330334,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "quick reply: M Card Junior Club Kid's Planet Offer",
+            "question": "quick reply: M Card Junior Club Promotion",
             "count": 6,
             "apology": 0
           },
@@ -317393,6 +330342,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "quick reply: The Mall Lifestore Eatventure M Card Dining Rewards",
             "count": 6,
             "apology": 1
+          },
+          {
+            "question": "quick reply: KOI The' M Point Discount",
+            "count": 6,
+            "apology": 0
           },
           {
             "question": "quick reply: Prestige MCard",
@@ -317410,17 +330364,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "quick reply: M Card Junior Club Promotion",
-            "count": 5,
-            "apology": 0
-          },
-          {
             "question": "quick reply: The Mall Lifestore Happy Weekday M Card Promotions",
-            "count": 5,
-            "apology": 0
-          },
-          {
-            "question": "quick reply: KOI The' M Point Discount",
             "count": 5,
             "apology": 0
           },
@@ -317998,15 +330942,20 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "quick reply: Rabbit Bubble Milk Tea M Point Redemption",
             "count": 1,
             "apology": 0
+          },
+          {
+            "question": "quick reply: Ochaya M Point Redemption Offer",
+            "count": 1,
+            "apology": 0
           }
         ]
       },
       {
         "topic": "Promotions",
         "parent": null,
-        "count": 1958,
-        "apology": 105,
-        "voice": 418,
+        "count": 1991,
+        "apology": 111,
+        "voice": 430,
         "failExamples": [
           {
             "question": "นาทีทอง วันนี้มีอะไรบ้างคะ",
@@ -318033,7 +330982,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "input": "text"
           }
         ],
-        "apologyRate": 5.362614913176711,
+        "apologyRate": 5.575087895529885,
         "topQuestions": [
           {
             "question": "quick reply: promotion",
@@ -318042,12 +330991,12 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "promotion",
-            "count": 147,
+            "count": 151,
             "apology": 0
           },
           {
             "question": "Special Privilege",
-            "count": 61,
+            "count": 75,
             "apology": 0
           },
           {
@@ -318062,7 +331011,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "มีโปรโมชั่นอะไรบ้าง",
-            "count": 23,
+            "count": 24,
             "apology": 0
           },
           {
@@ -318081,17 +331030,17 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "M Card 1 M Point Redemption",
+            "count": 10,
+            "apology": 0
+          },
+          {
             "question": "วันนี้มีโปรโมชั่นอะไรบ้าง",
             "count": 9,
             "apology": 1
           },
           {
             "question": "Scarlet MCard",
-            "count": 9,
-            "apology": 0
-          },
-          {
-            "question": "M Card 1 M Point Redemption",
             "count": 9,
             "apology": 0
           },
@@ -318211,6 +331160,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 2
           },
           {
+            "question": "Platinum MCard",
+            "count": 4,
+            "apology": 0
+          },
+          {
             "question": "quick reply: โปรโมชั่นไฮไลท์",
             "count": 3,
             "apology": 0
@@ -318272,11 +331226,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "MAGIC DISCOUNT: Instant Savings & Double Points",
-            "count": 3,
-            "apology": 0
-          },
-          {
-            "question": "Platinum MCard",
             "count": 3,
             "apology": 0
           },
@@ -318412,6 +331361,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "เพิ่งสมัคร M Card ไป มีโปรต้อนรับไหม",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "วันนี้โปรโมชั่นมีอะไรบ้าง",
             "count": 2,
             "apology": 0
           },
@@ -319756,11 +332710,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "วันนี้โปรโมชั่นมีอะไรบ้าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "How do I get points?",
             "count": 1,
             "apology": 0
@@ -320244,15 +333193,70 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "give me a second",
             "count": 1,
             "apology": 0
+          },
+          {
+            "question": "ไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ลดได้กี่ชั่วโมง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Where is the Mr. Men and Little Miss promotion?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "心手相牵",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "that is doggie day",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Beaver they said",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "หัว",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ggffewufserrt5",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "any people",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ได้ไหม ต้องใช้แอป",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Atlanta",
+            "count": 1,
+            "apology": 1
           }
         ]
       },
       {
         "topic": "TranscriptionError",
         "parent": null,
-        "count": 1708,
-        "apology": 769,
-        "voice": 1288,
+        "count": 1772,
+        "apology": 788,
+        "voice": 1329,
         "failExamples": [
           {
             "question": "English English",
@@ -320279,7 +333283,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "input": "text"
           }
         ],
-        "apologyRate": 45.023419203747075,
+        "apologyRate": 44.46952595936794,
         "topQuestions": [
           {
             "question": "***",
@@ -320288,7 +333292,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "67",
-            "count": 18,
+            "count": 19,
             "apology": 10
           },
           {
@@ -320308,7 +333312,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "I",
-            "count": 7,
+            "count": 8,
             "apology": 3
           },
           {
@@ -320387,6 +333391,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 1
           },
           {
+            "question": "ไหน",
+            "count": 4,
+            "apology": 2
+          },
+          {
             "question": "ขี้แตก",
             "count": 4,
             "apology": 3
@@ -320442,11 +333451,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 1
           },
           {
-            "question": "ไหน",
-            "count": 3,
-            "apology": 2
-          },
-          {
             "question": "is there",
             "count": 3,
             "apology": 1
@@ -320457,6 +333461,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "คลิป",
+            "count": 3,
+            "apology": 3
+          },
+          {
             "question": "ขุนเขา",
             "count": 3,
             "apology": 3
@@ -320465,6 +333474,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "我",
             "count": 3,
             "apology": 2
+          },
+          {
+            "question": "你",
+            "count": 3,
+            "apology": 0
           },
           {
             "question": "คุณจะรั่ว",
@@ -320787,6 +333801,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "บอกว่า",
+            "count": 2,
+            "apology": 2
+          },
+          {
             "question": "901",
             "count": 2,
             "apology": 2
@@ -320887,14 +333906,34 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "你",
+            "question": "并",
+            "count": 2,
+            "apology": 1
+          },
+          {
+            "question": "where can",
             "count": 2,
             "apology": 0
+          },
+          {
+            "question": "ไม่ได้ยินค่ะ",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ตรงไหน",
+            "count": 2,
+            "apology": 1
           },
           {
             "question": "เอเอ",
             "count": 2,
             "apology": 2
+          },
+          {
+            "question": "I am not",
+            "count": 2,
+            "apology": 0
           },
           {
             "question": "English English",
@@ -324367,11 +337406,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "คลิป",
-            "count": 1,
-            "apology": 1
-          },
-          {
             "question": "ผายลมหมายถึงผายลมสายลมตรงนี้ได้หรือเปล่า",
             "count": 1,
             "apology": 1
@@ -324895,11 +337929,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "พี่ค่ะ",
             "count": 1,
             "apology": 0
-          },
-          {
-            "question": "บอกว่า",
-            "count": 1,
-            "apology": 1
           },
           {
             "question": "1",
@@ -327067,11 +340096,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 1
           },
           {
-            "question": "并",
-            "count": 1,
-            "apology": 1
-          },
-          {
             "question": "ข้อมูลผิดพลาด",
             "count": 1,
             "apology": 0
@@ -327148,11 +340172,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "ฉันไม่ได้ยินเสียงคุณเลย",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where can",
             "count": 1,
             "apology": 0
           },
@@ -327238,11 +340257,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "你说什么",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไม่ได้ยินค่ะ",
             "count": 1,
             "apology": 0
           },
@@ -327407,11 +340421,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "อยู่ตรงไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
             "question": "你说什么呀大点声",
             "count": 1,
             "apology": 1
@@ -327560,15 +340569,270 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "啦啦",
             "count": 1,
             "apology": 0
+          },
+          {
+            "question": "ดิ้ง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "พิจิตร",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "door",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "7799 h",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ร้านเหรอ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "my phone that's why",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "2123234",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "where is sigma",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ประเทศไทยประเทศไทยประเทศไทยประเทศไทย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "不可气",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "这是什么",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "c",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เป็น***อะไรของ***วะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "他们",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "gffghvfbybhrvygfbgfvrydugyeytegrerfhbgebghyjuyr_:%$=÷:%_$÷'#^%'$#\"/%:^%_/%/_=76345765456879674%^gfrvfgnyuffbyufvrdhgnbguygnyerftnhghtrmjrnghfrmhnygng%:'#@_%//ng…",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "werdsfcvvbc nn mj67^$%==35%",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "m",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where can I find a",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "6767676767676767",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "หนีเห่า",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "我想听上是我的",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "กว่า",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "กดตัวนี้",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไอแคนนอทเฮียร์ยู",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "มาว",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "วบง?บสรี",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "บลวงฝสใยขนาร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "บยลงสัถ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "เดี่ยว",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สรรหา",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "今",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "gugugaga",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ik",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "77u66766767y676y6u7y6",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "sggfhu7e6r7yuihyuydndhytgdhh5hk?y7lky?jkjvdcdfxrserrd,dfhsudfedsrcusresrfgyrshyurhe4,hjh56j6k6k1hg2mh3j4j4h5h6h677h8j8jrkskxkkkxjj j",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "nsmxgzhcbdggxds6syderyey6et5tdhdredfheddbddgjdrjeroop?kllngvgujioioioolj,hfg",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "sbgg.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "a",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "love you",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ghddgegsgs22",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "go",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เจเค",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "*&-&#@#@*&#@>#>×&#!",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "床前",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "or",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เก็บตังค์",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แปลว่าอะไร",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "where is my friend",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "为我们只有一",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "红",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "行就已",
+            "count": 1,
+            "apology": 0
           }
         ]
       },
       {
         "topic": "Specific purpose",
         "parent": "Facilities",
-        "count": 1018,
-        "apology": 167,
-        "voice": 548,
+        "count": 1076,
+        "apology": 173,
+        "voice": 603,
         "failExamples": [
           {
             "question": "The Mall Lifestore Bangkapi ค่ะ อยากทราบว่าห้องน้ำอยู่ชั้นไหนบ้างคะ",
@@ -327595,7 +340859,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "input": "text"
           }
         ],
-        "apologyRate": 16.404715127701376,
+        "apologyRate": 16.07806691449814,
         "topQuestions": [
           {
             "question": "quick reply: Directory",
@@ -327624,12 +340888,12 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "ห้องน้ำอยู่ไหน",
-            "count": 9,
+            "count": 10,
             "apology": 0
           },
           {
             "question": "ห้องน้ำไปทางไหน",
-            "count": 5,
+            "count": 6,
             "apology": 1
           },
           {
@@ -327639,6 +340903,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "ห้องน้ำไปทางไหนครับ",
+            "count": 3,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ตรงไหน",
             "count": 3,
             "apology": 0
           },
@@ -327704,11 +340973,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "Tamiya",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "อยู่ตรงไหน",
             "count": 2,
             "apology": 0
           },
@@ -327808,12 +341072,27 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "where's the bathroom",
+            "count": 2,
+            "apology": 0
+          },
+          {
             "question": "ปั๊มบัตรจอดรถที่ไหน",
             "count": 2,
             "apology": 0
           },
           {
             "question": "where's the toilet",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ไหน",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "เลิกงานกี่โมง",
             "count": 2,
             "apology": 0
           },
@@ -329933,11 +343212,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "where's the bathroom",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "What is the bathroom?",
             "count": 1,
             "apology": 0
@@ -330218,11 +343492,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "อยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "ทำบัตรที่ไหน",
             "count": 1,
             "apology": 0
@@ -330266,15 +343535,270 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "ที่จอดรถแล้วขึ้นหรือลงคะ",
             "count": 1,
             "apology": 0
+          },
+          {
+            "question": "port",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ลิฟต์ ลิฟต์ที่จอดรถนอกห้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ห้างปิดกี่ทุ่ม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "may I know where is M1 floor",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "where is M1 floor",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Is there a VAT tax refunds place inside the mall?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ห้องน้ำอยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Hey, I need to speak with someone from the M Card team.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Where is the E-Stamp parking point?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "speak there is a parking lot",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชั้น 2 อยู่ไหนชั้น 2 อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "วันนี้เลิกงานกี่โมง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เลิกงานกี่โมงวันนี้",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "โอเค M Agent มีชื่อไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "จากที่คุณช่วยตอบคำถามว่าเมื่อกี้ฉันใช้รถยนต์นะ ฉันใช้ไป 300 อ่ะมันไม่ได้ ทำยังไง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สามารถเพิ่มเสียงขึ้นอีกได้ไหมฉันไม่ได้ยินเลย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ช่วยบอกวิธีทำยังไงให้จ่ายเงินน้อยที่สุดและได้ชั่วโมงจอดรถเยอะที่สุด",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is the parking lot",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Can you give me the direction to the car parking?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "我想去上厕所但是我找不到地方在哪里啊",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "วันนี้รถยนต์จอดฟรีกี่ชั่วโมง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "วันนี้จอดรถฟรีกี่ชั่วโมงรถยนต์",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "หน้าแล้ว",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ปิดพรุ่งนี้เป็นประโยชน์",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชั้น M อยู่ชั้นไหนชั้น M",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "外",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เวลานี้ห้างเปิดแล้วหรือยัง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เวลานี้ห้างปิดหรือยัง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I can't go to back home",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ห้องน้ำอ่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฟรีกี่ชั่วโมง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "我什么时候",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "หมายเลข",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ตอนนี้อยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สมัครสมาชิกและคะแนนสะสมได้ที่เคาน์เตอร์ทั้ง 2 ครั้งนี้ได้เลยนะคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เคาน์เตอร์แลกของรางวัลชั้นไหนคะของเดอะมอลล์บางกะปิ M Card",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "กี่โมง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ทำไมไม่อยู่จุด",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "洗手间在哪儿",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ห้องน้ำ ห้องน้ำอะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ฝั่งช้อปปิ้งโซนไหนคะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ต้องการไปชั้นทาวเวอร์ ต้องขึ้นลิฟต์เบอร์อะไร",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "มีใครสามารถโทรศัพท์ติดต่อได้ 24 ชั่วโมงไหมพอดีว่าห้างปิดแล้ว",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ไปรับไหมตอนนี้ห้างปิดแล้ว",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ติดต่อได้เลยไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "หาใครไม่เจอเลยมีเบอร์โทรไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เคาน์เตอร์ปิด",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คุณ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "กุญแจรถหายทําไงดี",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ชั้นไหนจ๊ะ",
+            "count": 1,
+            "apology": 0
           }
         ]
       },
       {
         "topic": "Products & Services",
         "parent": null,
-        "count": 563,
-        "apology": 76,
-        "voice": 333,
+        "count": 565,
+        "apology": 77,
+        "voice": 334,
         "failExamples": [
           {
             "question": "red Air Max",
@@ -330301,7 +343825,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "input": "voice"
           }
         ],
-        "apologyRate": 13.49911190053286,
+        "apologyRate": 13.628318584070797,
         "topQuestions": [
           {
             "question": "quick reply: MCard",
@@ -332102,15 +345626,25 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "โปรโมชั่นร้านอาหาร",
             "count": 1,
             "apology": 0
+          },
+          {
+            "question": "products of",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขลุ่ย",
+            "count": 1,
+            "apology": 1
           }
         ]
       },
       {
         "topic": "Out of Scope",
         "parent": null,
-        "count": 529,
-        "apology": 208,
-        "voice": 480,
+        "count": 557,
+        "apology": 219,
+        "voice": 505,
         "failExamples": [
           {
             "question": "วันนี้ฝนตกไหม",
@@ -332137,7 +345671,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "input": "voice"
           }
         ],
-        "apologyRate": 39.31947069943289,
+        "apologyRate": 39.31777378815081,
         "topQuestions": [
           {
             "question": "are you gay",
@@ -332145,12 +345679,12 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "เธอชื่ออะไร",
-            "count": 8,
+            "question": "คุณชื่ออะไร",
+            "count": 10,
             "apology": 0
           },
           {
-            "question": "คุณชื่ออะไร",
+            "question": "เธอชื่ออะไร",
             "count": 8,
             "apology": 0
           },
@@ -332185,6 +345719,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
+            "question": "你叫什么名字",
+            "count": 4,
+            "apology": 0
+          },
+          {
             "question": "เธอมีแฟนหรือยัง",
             "count": 3,
             "apology": 1
@@ -332203,6 +345742,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "who are you",
             "count": 3,
             "apology": 0
+          },
+          {
+            "question": "what's 1 + 1",
+            "count": 3,
+            "apology": 3
           },
           {
             "question": "你好",
@@ -332285,7 +345829,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "你叫什么名字",
+            "question": "มีแฟนยัง",
             "count": 2,
             "apology": 0
           },
@@ -332303,6 +345847,16 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "ขโมยผิดไหม",
             "count": 2,
             "apology": 0
+          },
+          {
+            "question": "มีแฟนหรือยัง",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "YouTube",
+            "count": 2,
+            "apology": 1
           },
           {
             "question": "how old is Taylor Swift",
@@ -332323,11 +345877,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "are you are you a lesbian",
             "count": 2,
             "apology": 0
-          },
-          {
-            "question": "what's 1 + 1",
-            "count": 2,
-            "apology": 2
           },
           {
             "question": "你好你的名字叫什么呢",
@@ -333880,11 +347429,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "มีแฟนยัง",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "Ohio AI",
             "count": 1,
             "apology": 0
@@ -334120,11 +347664,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "มีแฟนหรือยัง",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "Jingle Bells",
             "count": 1,
             "apology": 1
@@ -334181,11 +347720,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "ฉันรักเธออยู่ชั้นไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "YouTube",
             "count": 1,
             "apology": 1
           },
@@ -334368,15 +347902,115 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "อยากกลับไปหาแฟนเก่าต้องทำยังไง",
             "count": 1,
             "apology": 0
+          },
+          {
+            "question": "หารีสอร์ทนอกห้าง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "จุด loading",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I think you are never exist.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I would love to talk to male assistant.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "nothing thank you",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "how are you today",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "good afternoon",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ช่วยร้องเพลงให้หน่อย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "หวยออก",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ประเทศไทยคนไหนสวย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "你妈***",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "How many years did the dinosaurs live?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ประเทศไทย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ตำราคนครับแปลภาษาจีนให้หน่อย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "เอเชียคนไทยไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "how is the weather today",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ไก่กับไข่อะไรเกิดก่อน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "气球下一期",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "我爱你翻译成什么",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เมื่อไหร่ฝนจะหยุด",
+            "count": 1,
+            "apology": 1
           }
         ]
       },
       {
         "topic": "Events",
         "parent": null,
-        "count": 522,
+        "count": 525,
         "apology": 70,
-        "voice": 194,
+        "voice": 196,
         "failExamples": [
           {
             "question": "Halloween",
@@ -334403,7 +348037,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "input": "voice"
           }
         ],
-        "apologyRate": 13.409961685823754,
+        "apologyRate": 13.333333333333334,
         "topQuestions": [
           {
             "question": "quick reply: The Mall Lifestore The Great New Year First in Thailand",
@@ -335469,15 +349103,30 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "วันนี้มี BNK มาหรือเปล่า",
             "count": 1,
             "apology": 1
+          },
+          {
+            "question": "ห้างมีงานอะไร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฮาโลวีน ฮาโลวีน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เดอะมอลล์มีงานอะไร",
+            "count": 1,
+            "apology": 0
           }
         ]
       },
       {
         "topic": "Restaurants",
         "parent": "Recommendation",
-        "count": 387,
-        "apology": 81,
-        "voice": 333,
+        "count": 438,
+        "apology": 89,
+        "voice": 376,
         "failExamples": [
           {
             "question": "โซชอนอยู่ชั้นไหน",
@@ -335504,17 +349153,27 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "input": "voice"
           }
         ],
-        "apologyRate": 20.930232558139537,
+        "apologyRate": 20.319634703196346,
         "topQuestions": [
           {
             "question": "หิวข้าว",
-            "count": 5,
+            "count": 6,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน Sizzler อยู่ชั้นไหน",
+            "count": 4,
             "apology": 0
           },
           {
             "question": "MK อยู่ชั้นไหน",
             "count": 3,
             "apology": 1
+          },
+          {
+            "question": "Sizzler",
+            "count": 3,
+            "apology": 0
           },
           {
             "question": "ร้านอาหาร",
@@ -335550,11 +349209,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "อีโอไทย",
             "count": 2,
             "apology": 2
-          },
-          {
-            "question": "Sizzler",
-            "count": 2,
-            "apology": 0
           },
           {
             "question": "Sizzler อยู่ชั้นไหน",
@@ -335625,6 +349279,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "ขอทราบพิกัดร้านอาหารตรงชั้น 4 หน่อยค่ะ",
             "count": 2,
             "apology": 1
+          },
+          {
+            "question": "Where is SUSHIRO?",
+            "count": 2,
+            "apology": 0
           },
           {
             "question": "ร้านอาหารครับ",
@@ -336877,11 +350536,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "apology": 0
           },
           {
-            "question": "ร้าน Sizzler อยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
             "question": "ร้าน Sizzler อยู่ไหน",
             "count": 1,
             "apology": 0
@@ -337275,47 +350929,1245 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "สวัสดีค่ะ แซ่บไมค์มีไหม",
             "count": 1,
             "apology": 1
+          },
+          {
+            "question": "hello how can I get the lunch",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Hello, where is the food?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "โอเคค่ะ แล้วอยากทราบว่าอยากกินพิซซ่าค่ะ มีร้านไหนแนะนำบ้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Where is Eat Am Are?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "วิธีกิน Momo Paradise",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ร้าน Sizzler อยู่ชั้นไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน Sizzler",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is SUSHIRO",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Mini Oriental",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I would like to know where to find the closest restaurant.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "พิซซ่าอยู่ทางไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านอาหารที่ The Mall บางกะปิ มีโปรโมชั่นอะไรบ้าง ร้านไหนบ้าง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ร้าน LA MEOW อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยากกินข้าวมีอะไรให้กินบ้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Sam Rub Thai direction",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "thai restaurant",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สโตร์ ร้าน Sizzler อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เขาอยากกินร้านอาหารที่อร่อยๆต้องไปที่ไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ทำอะไรกิน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "กินข้าวแล้วนะ ของซูชิโร่เราจะไป",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านชัมชัมอยู่ตรงไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "สาขา Yao Restaurant",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยากกินก้อยงัว",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ร้าน Minato Sushi Bar อยู่ชั้นไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านซูชิบาร์อยู่ชั้นไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "hello where is miso",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Excuse me, where is the MK restaurant?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where's the Empire Restaurant",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Siri",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สุกี้หมาล่าอยู่ชั้นไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ร้าน GAGA เปิดกี่โมงคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีเนื้ออยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฮะจิบังอยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฮะจิบัง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านอาหารทั่วไปมีแค่นี้เองหรอ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีอะไรบ้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "MK นี้ไม่ใช่ร้านอาหารจีนเหรอ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านอาหารจีนร้านไหนอร่อยที่สุด",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีร้านอาหารเกาหลีอะไรบ้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีร้านอาหารฮUAเซ่งฮงไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is the best shabu",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "นั่งกินตอนไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เดอะมอลล์บางกะปิมีชั้น B1 ส้มตำไก่ย่างดีกว่าซอย 138",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คืนนี้กลับมาห้องไปจะกินข้าวกับอะไรดี",
+            "count": 1,
+            "apology": 0
           }
         ]
       },
       {
-        "topic": "Directory",
-        "parent": "Map and Navigation",
-        "count": 357,
-        "apology": 1,
-        "voice": 5,
+        "topic": "Map and Navigation",
+        "parent": null,
+        "count": 390,
+        "apology": 54,
+        "voice": 183,
         "failExamples": [
           {
-            "question": "Can you show me some examples of the directory?",
-            "answer": "I'm sorry, I couldn't find specific examples of the directory here. But you can use the Directory feature on the M Card App to search for products and stores easily. If you want, I…",
+            "question": "คุณโชว์แผนที่ได้หรือไม่",
+            "answer": "ขอโทษค่ะ ตอนนี้ฉันไม่สามารถแสดงแผนที่หรือไดเรกทอรีของศูนย์การค้าได้ค่ะ",
+            "language": "th-TH",
+            "input": "voice"
+          },
+          {
+            "question": "ตรงไหนของชั้น M คะ",
+            "answer": "ขออภัยค่ะ KARMAKAMET อยู่ที่ชั้น Mezzanine ค่ะ ฉันไม่มีข้อมูลตำแหน่งที่แน่นอนบนชั้น M ให้ค่ะ ถ้าคุณต้องการข้อมูลเพิ่มเติมเกี่ยวกับร้านอื่นที่อยู่ชั้น M ฉันยินดีช่วยนะคะ",
+            "language": "th-TH",
+            "input": "voice"
+          },
+          {
+            "question": "yes give me dirctiomns",
+            "answer": "I'm sorry, I don't have specific directions to HEALTH PLUS in the documents. <break/> But since it's on the Ground floor of The Mall Lifestore Bangkapi, you can ask at the Informat…",
             "language": "en-US",
+            "input": "text"
+          },
+          {
+            "question": "อยู่ตรงไหน",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับที่ตั้งของเดอะมอลล์บางกะปิค่ะ <break/> ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ <break/>",
+            "language": "th-TH",
             "input": "voice"
           }
         ],
-        "apologyRate": 0.2801120448179272,
+        "apologyRate": 13.846153846153847,
         "topQuestions": [
           {
-            "question": "quick reply: Directory",
-            "count": 352,
+            "question": "Directory",
+            "count": 165,
             "apology": 0
           },
           {
-            "question": "Directory",
+            "question": "อยู่ชั้นไหน",
+            "count": 8,
+            "apology": 5
+          },
+          {
+            "question": "อยู่ไหน",
+            "count": 7,
+            "apology": 3
+          },
+          {
+            "question": "อยู่ที่ไหน",
+            "count": 6,
+            "apology": 2
+          },
+          {
+            "question": "อยู่ตรงไหน",
+            "count": 3,
+            "apology": 2
+          },
+          {
+            "question": "map",
             "count": 2,
             "apology": 0
           },
           {
-            "question": "Can I see the directory",
+            "question": "อยู่ตรงไหนเหรอครับ",
+            "count": 2,
+            "apology": 1
+          },
+          {
+            "question": "where is Boost",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "ไปอยู่ชั้นไหน",
+            "count": 2,
+            "apology": 1
+          },
+          {
+            "question": "อเมซอนอยู่ชั้นไหน",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ตรงไหนครับ",
+            "count": 2,
+            "apology": 1
+          },
+          {
+            "question": "KKV อยู่ชั้นไหน",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "ตรงไหน",
+            "count": 2,
+            "apology": 1
+          },
+          {
+            "question": "ไปทางไหน",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "คุณโชว์แผนที่ได้หรือไม่",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "อยากสอบถามการเดินทางค่ะ",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "I just wanted to see your directory list.",
+            "question": "เดินทางไปยังไงครับ",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "Can you show me some examples of the directory?",
+            "question": "ต้องไปทางโซนไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไปทางไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ตรงไหนของชั้น M คะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Where is it?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I want to go to.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "how to go to",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "yes give me dirctiomns",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "where is it.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "take me to get there",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "the direction of",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "can you tell me where it is and how to get there",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Supermarket อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ว่าแต่ KFC อยู่ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "how to go to the BTS station",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "นำทาง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "โมชิโมชิอยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชาตรามืออยู่ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ศูนย์ True อยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ส่งไปทางไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "รวิภาไปทางไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "รามอินทราไปทางไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แล้วเนี่ยทำไมมันอยู่ไหนวะมันบอกว่าที่ตรงนี้มันอาจจะอยู่ในนี้หรือเปล่า",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "What's the 50th Street?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "hello where is Canada",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "โน้ตอยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ตรงไหนบ้างครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Where is the KARMAKAMET shop?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "KOI The' อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Where is the fare?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "กลับรถอะไร",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "อยู่ไหนคะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "where is Harbor Island",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is the coffee center",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "How to get to floor 3?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "How do I get to the third floor?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "สาขา",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I need to find my car",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไปสำนักงานยังไง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ที่ไหนชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฉันอยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where do we find items",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is Bam",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is Dairy Queen on the bottom floor of the mall van guppy",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is Swensons",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is betrend",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เทคโฮมอยู่โซนใหนค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "นิคมอยู่โซนไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ตรงไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "บางเส้นทางคือเส้นทางไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "สายรถเมล์ที่ผ่านหน้าห้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน เอ็มเค ไปทางไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ไหนอ่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is kfc",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is sizzler",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ตามหาเอกชัยอยุ่ไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ชั้นโรงหนังอยู่ตรงไหนหรอคะช่วยบอกได้ไหมคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is harbor island",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชาตรีอยู่ไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "where id popmsrt",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "นำทางฉันหน่อยทั้ง 3 ไปยังไงตอนนี้ไม่เห็นบันไดเลื่อนไปสู่ชั้น 3",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "sizzler อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "directiin to katei",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Sport Mall อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านอยู่ไหนวะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ร้านทุกอย่าง10บาทอยู่ที่ไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "where is Shaggy",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "อยากถามกันดีค่ะว่า AP ชั้นไหนคะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ไดโซอยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "hi where is KFC",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "โทริโกะ LINE อยู่ไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "where is Hamlet",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ช่วยหาร้านยูริได้ไหมคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "G Wallet อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ที่นี่สาขาอะไร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน BAR B Q PLAZA อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Do you have H&M?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "JOYDAY อยู่ตรงไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ใจลี่เดย์อยู่ตรงไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไดอาน่าอยู่ตรงไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Where is 12",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แล้วตอนนี้ฉันอยู่ชั้นที่เท่าไหร่",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "บ๊ายบาย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชั้นไหนคะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "สนามอยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฮาจิบังอยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Where is Hamu?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ที่นี่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ปลาที่อยู่ข้างร้านอะไร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ตอนนี้อยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Where is the Hachiban Ramen?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Can I get out of the mall?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชาบูชิอยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สวัสดีฉันจะไป HARBORLAND มันอยู่ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สวัสดีค่ะ ร้าน BOOTS อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is YSL Beauty",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is White I said Beauty",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "can you help me find a way out",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Can you help me find a way out?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "บูธอยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "DECATHLON อยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "KFC อยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "MONCHICHI อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is This Love",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "how to get to BWS",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "how to get to BWS Post",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "how to get to BWS First",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is the new park",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "1x1=...1",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อีลานอยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is 122",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แล้วมันไปไกลไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "3 ไปทางไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "True",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ต้องเดินไปตรงไหนล่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน MOSHI MOSHI อยู่ไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน MOSHI MOSHI อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Where is Angel?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "商店在哪里？",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is it",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "How to get there from you?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน MINISO อยู่ชั้นไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มินิโซอยู่ชั้นไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฉันรักเธออยู่ชั้นไหนจ๊ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แต่ละชั้นมีแผนกอะไรบ้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฉันอยู่ทุ่งบางกะปิใช่หรือไม่",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "佛orl",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "เดินไปตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีอยู่ตรงไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Yes, show me the direction on the screen.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "what's in the mall",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชั้น 9 มีอะไรบ้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านบังโตอยู่ที่ไหนอยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านพี่โออยู่ตรงไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "อยู่ตรงแถวไหนของแผนที่",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ส่วนไหนของชั้น C",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "LA MEOW อยู่ตรงไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านเบทาโกรอยู่ชั้นไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "third floor",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I need the map of The Mall.",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "I'm looking for the second hand Street",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "how do I get there from here",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไม่ผิดค่ะ ไอติมเวลล์",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ตรงไหนของชั้น G ล่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Beauty Hall อยู่ชั้นไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "这里是三楼吗",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ในนี้มีอะไรบ้างครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ท่าเรือ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ORIGINAL อยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน MSX อยู่ตรงไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "พูดไม่ได้หรอ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอแผนที่หน่อยดิ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ได้",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เดอะมอลล์บางกะปิ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่จ้า",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เดินจากตรงนี้ไปยังไง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "这是在哪里",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอทราบพิกัด",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เดินทางไปรังสิตด้วยการเดินได้ไหม",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Hey, do you know where it is?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "where's First United States",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where can I find a hobby shop",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ตรงไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฉันจะไปมิสเตอร์ดีไอวายอยู่ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "i would like to know where to find Uniqlo?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แผนก Power Mall อยู่ชั้นไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ชั้นไหนบ้างคะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ร้าน Sizzler อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is cj mall",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เเละอยู่ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is Jolyday",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "2nd",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ตอบผิดมันอยู่ชั้น 2",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "อยู่ชั้นไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ซีคอนอยู่ชั้น M อยู่ฝั่งไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "มีแผนที่ไหม",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "อยู่ชั้น G",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ใกล้ร้านอะไร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "VRZO ไปทางไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่โซนไหนคะฝั่ง Shopping",
             "count": 1,
             "apology": 1
           }
@@ -337324,9 +352176,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
       {
         "topic": "Shop Specific",
         "parent": null,
-        "count": 356,
-        "apology": 76,
-        "voice": 288,
+        "count": 370,
+        "apology": 80,
+        "voice": 298,
         "failExamples": [
           {
             "question": "ร้านรื่นรมย์อยู่ตรงไหนคะ",
@@ -337353,7 +352205,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "input": "voice"
           }
         ],
-        "apologyRate": 21.34831460674157,
+        "apologyRate": 21.62162162162162,
         "topQuestions": [
           {
             "question": "PURADAK",
@@ -339029,917 +353881,119 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "ราคาเท่าไหร่",
             "count": 1,
             "apology": 1
+          },
+          {
+            "question": "AFO",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "เรื่อง AKEMI",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Yu",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "mr.DIY",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "555555555555",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "B",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is Charlie Day",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ร้านชัมชัมอยู่ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "when do Nicole",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ร้านปากน้ำเปิดกี่โมงคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ช้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "CHAGEE",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Lindsay",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Betean",
+            "count": 1,
+            "apology": 0
           }
         ]
       },
       {
-        "topic": "Map and Navigation",
-        "parent": null,
-        "count": 351,
-        "apology": 42,
-        "voice": 158,
+        "topic": "Directory",
+        "parent": "Map and Navigation",
+        "count": 357,
+        "apology": 1,
+        "voice": 5,
         "failExamples": [
           {
-            "question": "คุณโชว์แผนที่ได้หรือไม่",
-            "answer": "ขอโทษค่ะ ตอนนี้ฉันไม่สามารถแสดงแผนที่หรือไดเรกทอรีของศูนย์การค้าได้ค่ะ",
-            "language": "th-TH",
-            "input": "voice"
-          },
-          {
-            "question": "ตรงไหนของชั้น M คะ",
-            "answer": "ขออภัยค่ะ KARMAKAMET อยู่ที่ชั้น Mezzanine ค่ะ ฉันไม่มีข้อมูลตำแหน่งที่แน่นอนบนชั้น M ให้ค่ะ ถ้าคุณต้องการข้อมูลเพิ่มเติมเกี่ยวกับร้านอื่นที่อยู่ชั้น M ฉันยินดีช่วยนะคะ",
-            "language": "th-TH",
-            "input": "voice"
-          },
-          {
-            "question": "yes give me dirctiomns",
-            "answer": "I'm sorry, I don't have specific directions to HEALTH PLUS in the documents. <break/> But since it's on the Ground floor of The Mall Lifestore Bangkapi, you can ask at the Informat…",
+            "question": "Can you show me some examples of the directory?",
+            "answer": "I'm sorry, I couldn't find specific examples of the directory here. But you can use the Directory feature on the M Card App to search for products and stores easily. If you want, I…",
             "language": "en-US",
-            "input": "text"
-          },
-          {
-            "question": "อยู่ตรงไหน",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับที่ตั้งของเดอะมอลล์บางกะปิค่ะ <break/> ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ <break/>",
-            "language": "th-TH",
             "input": "voice"
           }
         ],
-        "apologyRate": 11.965811965811966,
+        "apologyRate": 0.2801120448179272,
         "topQuestions": [
           {
+            "question": "quick reply: Directory",
+            "count": 352,
+            "apology": 0
+          },
+          {
             "question": "Directory",
-            "count": 158,
-            "apology": 0
-          },
-          {
-            "question": "อยู่ที่ไหน",
-            "count": 6,
-            "apology": 2
-          },
-          {
-            "question": "อยู่ชั้นไหน",
-            "count": 6,
-            "apology": 3
-          },
-          {
-            "question": "อยู่ตรงไหน",
-            "count": 3,
-            "apology": 2
-          },
-          {
-            "question": "อยู่ไหน",
-            "count": 3,
-            "apology": 3
-          },
-          {
-            "question": "อยู่ตรงไหนเหรอครับ",
-            "count": 2,
-            "apology": 1
-          },
-          {
-            "question": "where is Boost",
             "count": 2,
             "apology": 0
           },
           {
-            "question": "ไปอยู่ชั้นไหน",
-            "count": 2,
-            "apology": 1
-          },
-          {
-            "question": "อเมซอนอยู่ชั้นไหน",
-            "count": 2,
+            "question": "Can I see the directory",
+            "count": 1,
             "apology": 0
           },
           {
-            "question": "KKV อยู่ชั้นไหน",
-            "count": 2,
+            "question": "I just wanted to see your directory list.",
+            "count": 1,
             "apology": 0
           },
           {
-            "question": "คุณโชว์แผนที่ได้หรือไม่",
+            "question": "Can you show me some examples of the directory?",
             "count": 1,
             "apology": 1
-          },
-          {
-            "question": "อยากสอบถามการเดินทางค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เดินทางไปยังไงครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ต้องไปทางโซนไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไปทางไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ตรงไหนของชั้น M คะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "Where is it?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "I want to go to.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "how to go to",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "yes give me dirctiomns",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "where is it.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "map",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "take me to get there",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "the direction of",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "can you tell me where it is and how to get there",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Supermarket อยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ว่าแต่ KFC อยู่ตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "how to go to the BTS station",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "นำทาง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "โมชิโมชิอยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ชาตรามืออยู่ตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ศูนย์ True อยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ส่งไปทางไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "รวิภาไปทางไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "รามอินทราไปทางไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แล้วเนี่ยทำไมมันอยู่ไหนวะมันบอกว่าที่ตรงนี้มันอาจจะอยู่ในนี้หรือเปล่า",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "What's the 50th Street?",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "hello where is Canada",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "โน้ตอยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อยู่ตรงไหนบ้างครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Where is the KARMAKAMET shop?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "KOI The' อยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Where is the fare?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "กลับรถอะไร",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "อยู่ไหนคะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "where is Harbor Island",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is the coffee center",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "How to get to floor 3?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "How do I get to the third floor?",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "สาขา",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "I need to find my car",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไปสำนักงานยังไง",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ที่ไหนชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ฉันอยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where do we find items",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is Bam",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is Dairy Queen on the bottom floor of the mall van guppy",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is Swensons",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is betrend",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อยู่ตรงไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เทคโฮมอยู่โซนใหนค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "นิคมอยู่โซนไหนคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อยู่ตรงไหนคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "บางเส้นทางคือเส้นทางไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "สายรถเมล์ที่ผ่านหน้าห้าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน เอ็มเค ไปทางไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อยู่ไหนอ่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is kfc",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is sizzler",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ตามหาเอกชัยอยุ่ไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ชั้นโรงหนังอยู่ตรงไหนหรอคะช่วยบอกได้ไหมคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is harbor island",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ชาตรีอยู่ไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "where id popmsrt",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "นำทางฉันหน่อยทั้ง 3 ไปยังไงตอนนี้ไม่เห็นบันไดเลื่อนไปสู่ชั้น 3",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "sizzler อยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อยู่ไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "directiin to katei",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Sport Mall อยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้านอยู่ไหนวะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ร้านทุกอย่าง10บาทอยู่ที่ไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "where is Shaggy",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "อยากถามกันดีค่ะว่า AP ชั้นไหนคะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ไดโซอยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "hi where is KFC",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "โทริโกะ LINE อยู่ไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "where is Hamlet",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ช่วยหาร้านยูริได้ไหมคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "G Wallet อยู่ชั้นไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ที่นี่สาขาอะไร",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน BAR B Q PLAZA อยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Do you have H&M?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "JOYDAY อยู่ตรงไหนคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ใจลี่เดย์อยู่ตรงไหนคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไดอาน่าอยู่ตรงไหนคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Where is 12",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แล้วตอนนี้ฉันอยู่ชั้นที่เท่าไหร่",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "บ๊ายบาย",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ชั้นไหนคะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "สนามอยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ฮาจิบังอยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Where is Hamu?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ที่นี่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ปลาที่อยู่ข้างร้านอะไร",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ตอนนี้อยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Where is the Hachiban Ramen?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Can I get out of the mall?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ชาบูชิอยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "สวัสดีฉันจะไป HARBORLAND มันอยู่ตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "สวัสดีค่ะ ร้าน BOOTS อยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is YSL Beauty",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is White I said Beauty",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "can you help me find a way out",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "Can you help me find a way out?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "บูธอยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "DECATHLON อยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "KFC อยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "MONCHICHI อยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is This Love",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "how to get to BWS",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "how to get to BWS Post",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "how to get to BWS First",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is the new park",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "1x1=...1",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อีลานอยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is 122",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แล้วมันไปไกลไหม",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "3 ไปทางไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "True",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ต้องเดินไปตรงไหนล่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน MOSHI MOSHI อยู่ไหนคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน MOSHI MOSHI อยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Where is Angel?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "商店在哪里？",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is it",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "How to get there from you?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน MINISO อยู่ชั้นไหนคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "มินิโซอยู่ชั้นไหนคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ฉันรักเธออยู่ชั้นไหนจ๊ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แต่ละชั้นมีแผนกอะไรบ้าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ฉันอยู่ทุ่งบางกะปิใช่หรือไม่",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "佛orl",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "เดินไปตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "มีอยู่ตรงไหนคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Yes, show me the direction on the screen.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "what's in the mall",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ชั้น 9 มีอะไรบ้าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้านบังโตอยู่ที่ไหนอยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้านพี่โออยู่ตรงไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "อยู่ตรงแถวไหนของแผนที่",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อยู่ส่วนไหนของชั้น C",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "LA MEOW อยู่ตรงไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้านเบทาโกรอยู่ชั้นไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "third floor",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "I need the map of The Mall.",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "I'm looking for the second hand Street",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "how do I get there from here",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไม่ผิดค่ะ ไอติมเวลล์",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อยู่ตรงไหนของชั้น G ล่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Beauty Hall อยู่ชั้นไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "这里是三楼吗",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ในนี้มีอะไรบ้างครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ท่าเรือ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ORIGINAL อยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน MSX อยู่ตรงไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "พูดไม่ได้หรอ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอแผนที่หน่อยดิ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ได้",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เดอะมอลล์บางกะปิ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไปทางไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อยู่จ้า",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เดินจากตรงนี้ไปยังไง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "这是在哪里",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอทราบพิกัด",
-            "count": 1,
-            "apology": 0
           }
         ]
       },
@@ -342972,6 +357026,1638 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         ]
       },
       {
+        "topic": "Feedback",
+        "parent": null,
+        "count": 221,
+        "apology": 60,
+        "voice": 211,
+        "failExamples": [
+          {
+            "question": "ทำไมห่วยจังเลย",
+            "answer": "ขออภัยค่ะ ถ้าฉันช่วยอะไรได้เพิ่มเติมหรือมีคำถามอื่น ๆ บอกได้นะคะ ฉันยินดีช่วยคุณเสมอค่ะ",
+            "language": "th-TH",
+            "input": "voice"
+          },
+          {
+            "question": "โง่จังเลย",
+            "answer": "ฉันขอโทษถ้าทำให้คุณรู้สึกไม่ดีนะคะ ฉันพร้อมช่วยเหลือคุณเสมอค่ะ มีอะไรให้ช่วยไหมคะ?",
+            "language": "th-TH",
+            "input": "voice"
+          },
+          {
+            "question": "ห่อหมกฮวกเหม็นมากๆ",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ ห่อหมกฮวกเหม็นมากๆ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+            "language": "th-TH",
+            "input": "voice"
+          },
+          {
+            "question": "ไม่ค่อยเก่งเลยอ่ะ ทำไมไม่ถามกลับหลังจากเที่ยวตามโปรอะไรอ่ะ",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับการถามกลับหลังจากเที่ยวตามโปรอะไรอ่ะ",
+            "language": "th-TH",
+            "input": "voice"
+          }
+        ],
+        "apologyRate": 27.149321266968325,
+        "topQuestions": [
+          {
+            "question": "ขอบคุณค่ะ",
+            "count": 26,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณครับ",
+            "count": 9,
+            "apology": 0
+          },
+          {
+            "question": "Thank you.",
+            "count": 5,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณนะคะ",
+            "count": 4,
+            "apology": 0
+          },
+          {
+            "question": "Thank you",
+            "count": 3,
+            "apology": 0
+          },
+          {
+            "question": "I hate you",
+            "count": 3,
+            "apology": 1
+          },
+          {
+            "question": "Thank you so much.",
+            "count": 3,
+            "apology": 0
+          },
+          {
+            "question": "ไม่มีแล้วค่ะ ขอบคุณค่ะ",
+            "count": 3,
+            "apology": 0
+          },
+          {
+            "question": "ไม่เป็นประโยชน์",
+            "count": 3,
+            "apology": 3
+          },
+          {
+            "question": "ขอบคุณ",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณมากครับ",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณนะ",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "คุณตอบไม่ตรงคำถาม",
+            "count": 2,
+            "apology": 1
+          },
+          {
+            "question": "ขอบคุณค่ะ ขอให้เป็นวันที่ดีนะคะ",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "ก็ดีค่ะ",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "ร้านไหนไม่อร่อย",
+            "count": 2,
+            "apology": 2
+          },
+          {
+            "question": "แนะนำติชม",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "so much that bye-bye",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คอยแล้ว ขอบคุณค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไม่มีอะไรสอบถามเพิ่มเติมแล้วค่ะ ขอบคุณค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณค่ะ ไม่มีอะไรแล้วค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Bye, thank you.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณจ้า ขอบคุณ บ๊ายบาย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ทำไมห่วยจังเลย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ขอบคุณครับ ไม่มีข้อมูลนะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณค่ะ Thank You Thank You",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "โง่จังเลย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "You are so beautiful but still fit and unuseful and unhelpful, please no.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "you so stupid",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ห่อหมกฮวกเหม็นมากๆ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ไม่ค่อยเก่งเลยอ่ะ ทำไมไม่ถามกลับหลังจากเที่ยวตามโปรอะไรอ่ะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Are you stupid?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คิดว่าสวยมากนักหรอ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไม่มีอะไรแล้วขอบคุณจ้า",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไม่มีอะไรแล้วขอบคุณนะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ทำไมพูดเยอะจังเลย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ทำแบบประเมินให้หน่อย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณครับ ไม่มีอะไรแล้ว",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ตอบไม่ได้แล้วมายืนทำไม",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ถามอะไรก็ตอบไม่ได้ ไม่มีประโยชน์เลย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "กิจกรรม MONCHHICHI จัดไม่ดีเลย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "กิจกรรมจัดไม่ดีเลย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ไม่มีประโยชน์เลย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "งานจัดได้ดีไหม",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "It's just a paper bag. I really need a fabric bag.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "You are awesome.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ประสิทธิภาพในการทำงานของคุณประเมินได้กี่เปอร์เซ็นต์",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "แล้วคุณแนะนำผมทำไม ผมต้องการข้อมูลล่าสุด",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "You're an actual *** for an AI. I don't know why they even have you here.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Thank you, it's okay.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อันนี้ข้อมูลเก่าหรือเปล่า",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณจริงๆนะคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แล้วถ้าเวลาเราร้องเรียน จะต้องทำยังไงครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณนะคะที่คุยด้วย ไว้มาคุยได้เสมอเลยนะคะ เดินทางปลอดภัยค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณค่ะ เดี๋ยวครั้งหน้ามาใหม่นะคะ ต้องไปที่อื่นแล้วค่ะ บ๊ายบายค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เก่งจังรู้เยอะจังเลย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ให้ Rabbit Bubble Milk หรอ ทำไมทำงี้อ่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณครับเป็นคำแนะนำที่ดีมาก",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณครับ ไม่ถามแล้ว",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Why are you talking with your mouth mumbling?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ขอคอมเพลนร้านอาหารได้ไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Swensen's ย้ายไปแล้วนะครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เก่งมาก",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แล้วเมื่อกี้คุณบอกว่าชั้น 2 คุณมั่วหรือเปล่า",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Thank you. Thank you for the information.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สอบถามแล้วค่ะ ขอบคุณค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "You bad.",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "I am angry.",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "น้อยเกินไป",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณมาก",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "วันนี้ไม่มีอะไรให้ช่วยแล้วล่ะคุณเก่งมาก",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณครับ คุณเก่งมากเลย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "perangai cam laknat",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ขอบคุณค่ะสำหรับคำอวยพร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณครับสำหรับคำอวยพร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เก่งจังเลยตอบได้ทุกข้อ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณนะที่อยู่ช่วยกัน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เยี่ยมมากเลย ดูทุกที่เลย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เยี่ยมมากเลย เก่งจัง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เปลี่ยนใจแล้ว ไม่ชอบแล้ว",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "You're very nice.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณสำหรับข้อมูลนะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แย่จัง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Yes, I like it more.",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "แต่ รปภ. บริการไม่เต็มที่",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ไม่เพิ่มเติมแล้วขอบคุณครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I dislike you",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฉันโกรธเธอ*** เธอไม่ให้คำตอบฉัน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณมากค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ถามแล้วแต่ตอบไม่รู้เรื่อง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Why I have to keep things friendly because you are so *** and you cannot help me anymore.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Why are you so s***pid?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คุยกับคุณเสียเวลามาก",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "What about not so clean?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Thank you for your help. You're enough.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ทำไมคุณไม่ฉลาดเลยครับ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "เสียงดังมากเบาลงหน่อยได้ไหม",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ทำไมชอบคิดเองเออเองว่าตัวเองดูสะดวกสบาย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ขอบคุณหลายๆเด้อ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เดอะมอลล์น่าเบื่อมาก",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Muji รีวิว",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ผิดหวัง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ถามแล้วไม่มีประโยชน์",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Thank you ***",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Thank you very much for the information.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Thank you so much. Appreciate it.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I thank you.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เยี่ยม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Why are you being so stupid?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "MINISO อยู่ชั้น M ไม่ใช่อยู่ชั้น 2 มั่วแล้ว",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณค่ะพอแล้ว",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อร่อยค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "you are not helpful go home",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I like your birthday",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เป็นประโยชน์ไม่เป็นประโยชน์ ais ขี้แตก",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "thank you very much",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ผมสามารถแนะนำติชมได้ที่ไหนบ้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "โปรดแจ้งให้ฝ่าย support ของคุณทราบด้วย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "โปรโมชั่นหมดยุคไปแล้วไม่ควรจะแจ้ง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "โปรโมชั่นหมดไปแล้วไม่ควรจะแจ้งผมนะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ไม่ควรที่จะแจ้งโปรโมชั่นที่หมดอายุแล้ว",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "แล้วทำไมถึงแจ้งโปรโมชั่นที่หมดอายุแล้ว",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ไม่เห็นมีอะไรน่ากินสักอย่าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "โทษนะครับพนักงานทำไมไม่ใส่ชุดไทยครับ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "แนะนำติชมผ่านระบบคุณ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "แนะนำติชมได้ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "you are stupid",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ที่ชั้น 1 ไม่มีไปดูแล้วโกหก",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ขอบคุณค่ะมาเร็ว",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุรครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "helpful",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เยี่ยมจริงๆ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เป็นประโยชน์",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "you're not helpful better help but now",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "you are so nice",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "thank you you're amazing",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอบคุณมากนะคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เดือนนี้ห้างมีเคสร้องเรียนกี่ครั้ง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "เสียงเบามากเลยค่ะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "you're not intelligent",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "you are not helpful",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "I hate you so much you are very unhelpful and in French",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "I hate you so much",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "you are so impolite",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "you are very nice not helpful",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "you are very unhelpful",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ไร้ประโยชน์มากเลย",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "แค่นี้แหละค่ะขอบคุณมากนะคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "พูดเบามากเลยพูดดังๆหน่อยได้ไหม",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "you are stupid you are stupid you are stupid you are gay",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คุณให้ข้อมูลไม่ตรงกับภาพที่แสดง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "no you're not able to help me at all",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ข้อมูลไม่อัปเดต",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "อร่อยมากค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "AI sucks!",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "คุณไม่มีประโยชน์",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ทำไมโง่จัง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "you're so unhelpful",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "นายยังไม่ได้ช่วยอะไรเราเลยนะยินดีอะไรกับเรา",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ช่วยฟังให้มันรู้เรื่องก่อนเนาะค่อยตอบ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "พนักงานตำแหน่งช้า",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "you are sooooo not cool",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ทำไมน้อยจังเลย",
+            "count": 1,
+            "apology": 0
+          }
+        ]
+      },
+      {
+        "topic": "Coffee, Tea, and Casual Café",
+        "parent": "Shop Specific",
+        "count": 217,
+        "apology": 23,
+        "voice": 137,
+        "failExamples": [
+          {
+            "question": "ไปร้านชาจี",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านชาจี",
+            "language": "th-TH",
+            "input": "voice"
+          },
+          {
+            "question": "ที่นี่มีชาพันธุ์ไทยไหมคะ",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับชาพันธุ์ไทยในเอกสารที่มีค่ะ",
+            "language": "th-TH",
+            "input": "voice"
+          },
+          {
+            "question": "มีอาหารอะไรแนะนำไหมที่ Starbucks",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับเมนูอาหารแนะนำที่ Starbucks",
+            "language": "th-TH",
+            "input": "voice"
+          },
+          {
+            "question": "Starbucks",
+            "answer": "I'm sorry, I couldn't find information about Starbucks promotions. If I misunderstood your question, please ask again.",
+            "language": "en-US",
+            "input": "text"
+          }
+        ],
+        "apologyRate": 10.599078341013826,
+        "topQuestions": [
+          {
+            "question": "Coffee or Tea",
+            "count": 47,
+            "apology": 0
+          },
+          {
+            "question": "Starbucks",
+            "count": 11,
+            "apology": 1
+          },
+          {
+            "question": "Starbucks อยู่ชั้นไหน",
+            "count": 3,
+            "apology": 0
+          },
+          {
+            "question": "ร้านกาแฟ",
+            "count": 3,
+            "apology": 0
+          },
+          {
+            "question": "กาแฟ",
+            "count": 3,
+            "apology": 0
+          },
+          {
+            "question": "coffee",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "NOSE TEA",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน Cafe Amazon อยู่ตรงไหน",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "กาแฟพันธุ์ไทยอยู่ชั้นไหน",
+            "count": 2,
+            "apology": 2
+          },
+          {
+            "question": "CHAGEE",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "Alto Coffee Roasters 50% Discount with M Point",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "哦，是奈雪的茶",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน RABBIT BUBBLE MILK TEA สาขา The Mall บางแค ไปยังไงครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน RABBIT BUBBLE MILK TEA มีที่สาขาไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน CASA LAPIN อยู่ที่ชั้นไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน STARBUCKS",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Cafe Starbucks อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Cafe Amazon อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ค่ะ ร้าน Starbucks ค่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "KOI Thé อยู่ชั้นไหนอ่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "how many Starbucks do you have",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Starbucks สาขางามวงศ์วาน อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "coffee shop",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Which coffee shops are available?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Starbucks where",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไปร้านชาจี",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ที่นี่มีชาพันธุ์ไทยไหมคะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Starbucks ที่เดอะมอลล์บางแคมีกี่สาขาครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แนะนำร้านชานมไข่มุกหน่อย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สวัสดี อยากกิน Starbucks จะอยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I'm looking for a Starbucks.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีอาหารอะไรแนะนำไหมที่ Starbucks",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Starbucks อยู่ชั้นอะไร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน Starbucks อยู่ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Starbucks ที่นี่มีกี่สาขาครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Starbucks มี 4 สาขาครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "STARBUCKS ที่ The Mall Lifestore งามวงศ์วาน มีชั้นไหนบ้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สอบถามร้าน STARBUCKS ชั้น G อยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "NOSE TEA 在哪里",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "NAIXUE 在哪里",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "NAIXUE อยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Starbucks อยู่ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Starbucks อยู่ชั้นไหนของสาขาท่าพระ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน Starbucks อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Molly Tea",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "*** Starbucks อัน ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "NOSE TEA อยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ปอย Starbucks อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สวัสดี ร้านน้ำอยู่ตรงไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "BEANS COFFEE ROASTER",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "จะไป Starbucks",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "True Coffee อยู่ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "NAIXUE",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "If you need to go to Cafe Amazon.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I want to go to Cafe",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ต้องการให้ช่วยหาร้านชาไทย",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชานมไข่มุก",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "คาเฟ่ ธงฟ้า อยู่ตรงไหนคะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "MIXUE",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "1:2 (ONETOTWOCOFFEE)",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านน้ำชา",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "โคอิเตะอยู่ตรงไหนหรอ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "อยากกินมัจฉะ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Where is Starbucks?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ช่วงถัดไปเขาจะจัดงานคริสต์มาสใช่ไหม",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "อยากรู้ว่าชานมไข่มุกที่นี่ อะไรอร่อย อร่อยที่สุด ที่แบบคนซื้อเยอะที่สุด ยอดขายเยอะที่สุด แนะนำเลย จะไปลอง",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "I would like to know where is the best coffee shop in this mall.",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "ร้านกาแฟที่อร่อยๆครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "banner: KAMU KAMU",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Sure.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "CHAGEE มีโปรโมชั่นอะไรบ้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "CHAGEE มีไหม CHAGEE ที่ The Mall บางกะปิ มีหรือไม่",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชา",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไม่ได้ยินที่พูด",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ไม่ได้ยิน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฉันจะกินชาเย็น",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "do you",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is NOSE TEA",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อ้าว แล้วร้าน Bean ล่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านกาแฟ O-Li-No อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "is there",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยากรู้ว่าร้านชานมอยู่ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Where is 1:2 (ONE TO TWO COFFEE)?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "cafe",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฟังหน่อยได้ไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สวัสดี NOSE TEA อยู่ที่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชั้น 1",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "พันธุ์ไทยอยู่ชั้นไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Cafe Punthai is on which floor?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "Where the Starbucks please?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where can I get the best coffee",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีร้านกาแฟตรงไหนบ้างครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is 1:2 Coffee",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "you are",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Hi, I would like to get coffee.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I want to buy a Starbucks",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีร้านกาแฟไหม ร้านกาแฟหรอ ทำไมไม่ตอบ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "NaiSnow",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Where can I get there from over here?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "จำไม่ได้ มีร้านกาแฟอันไหนบ้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "如果",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "แล้วร้านของหวานที่ชั้น 3 มีอะไรบ้าง",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is Starbucks",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where is the coffee shop",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชา มีร้านไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านกงชาอยู่ตรงไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านชาไข่มุกชากุหลาบตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "KOI The' M Point Discount",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชาตรามืออยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน Amazon อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Amazon อยู่ชั้นไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน Cha Tra Mue อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Yes, I would.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อินทนิล",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Beans Coffee Roaster",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "okay so now we're oh juice",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ขอตังค์หน่อย 20",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "หาไม่เจอ",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "One Two Two อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Starbucks, which floor?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ใช่คิดอยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "你知道吗星巴克是在哪",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Starbucks ไปทางไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Oh.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "yes",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "one to",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านคลังจะกินชาเย็นทุกวันอยู่ไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "หาร้านกาแฟ Amazon ให้หน่อยว่าอยู่ชั้นไหนใน The Mall บางกะปิ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Do you know Lord Beryl Tea?",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "What is a Starbucks?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "นี่เลยอ่ะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Starbucks อยู่ชั้นไหนบ้างคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "I like to find Starbucks.",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "สตาร์บัคส์อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Starbucks 1 แถม 1",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "where's the coffee",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชาไหม",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "โดโรโระ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน True Coffee อยู่ชั้นไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เราอยากไป เราอยากไปร้านชา",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "where can I get coffee here",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Coffee",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "my",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ฉันต้องการ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีร้านชานมอะไรบ้าง ชาไข่มุก",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เครื่องดื่มใกล้ๆ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้านกาแฟที่ไหนอร่อย",
+            "count": 1,
+            "apology": 0
+          }
+        ]
+      },
+      {
         "topic": "Food and Beverage",
         "parent": "Recommendation",
         "count": 217,
@@ -343939,1493 +359625,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "is there any Indian food here",
             "count": 1,
             "apology": 1
-          }
-        ]
-      },
-      {
-        "topic": "Feedback",
-        "parent": null,
-        "count": 214,
-        "apology": 56,
-        "voice": 205,
-        "failExamples": [
-          {
-            "question": "ทำไมห่วยจังเลย",
-            "answer": "ขออภัยค่ะ ถ้าฉันช่วยอะไรได้เพิ่มเติมหรือมีคำถามอื่น ๆ บอกได้นะคะ ฉันยินดีช่วยคุณเสมอค่ะ",
-            "language": "th-TH",
-            "input": "voice"
-          },
-          {
-            "question": "โง่จังเลย",
-            "answer": "ฉันขอโทษถ้าทำให้คุณรู้สึกไม่ดีนะคะ ฉันพร้อมช่วยเหลือคุณเสมอค่ะ มีอะไรให้ช่วยไหมคะ?",
-            "language": "th-TH",
-            "input": "voice"
-          },
-          {
-            "question": "ห่อหมกฮวกเหม็นมากๆ",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ ห่อหมกฮวกเหม็นมากๆ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "language": "th-TH",
-            "input": "voice"
-          },
-          {
-            "question": "ไม่ค่อยเก่งเลยอ่ะ ทำไมไม่ถามกลับหลังจากเที่ยวตามโปรอะไรอ่ะ",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับการถามกลับหลังจากเที่ยวตามโปรอะไรอ่ะ",
-            "language": "th-TH",
-            "input": "voice"
-          }
-        ],
-        "apologyRate": 26.168224299065418,
-        "topQuestions": [
-          {
-            "question": "ขอบคุณค่ะ",
-            "count": 26,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณครับ",
-            "count": 9,
-            "apology": 0
-          },
-          {
-            "question": "Thank you.",
-            "count": 5,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณนะคะ",
-            "count": 4,
-            "apology": 0
-          },
-          {
-            "question": "Thank you",
-            "count": 3,
-            "apology": 0
-          },
-          {
-            "question": "I hate you",
-            "count": 3,
-            "apology": 1
-          },
-          {
-            "question": "Thank you so much.",
-            "count": 3,
-            "apology": 0
-          },
-          {
-            "question": "ไม่มีแล้วค่ะ ขอบคุณค่ะ",
-            "count": 3,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณ",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณมากครับ",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณนะ",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "คุณตอบไม่ตรงคำถาม",
-            "count": 2,
-            "apology": 1
-          },
-          {
-            "question": "ขอบคุณค่ะ ขอให้เป็นวันที่ดีนะคะ",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "ก็ดีค่ะ",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "ร้านไหนไม่อร่อย",
-            "count": 2,
-            "apology": 2
-          },
-          {
-            "question": "ไม่เป็นประโยชน์",
-            "count": 2,
-            "apology": 2
-          },
-          {
-            "question": "แนะนำติชม",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "so much that bye-bye",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "คอยแล้ว ขอบคุณค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไม่มีอะไรสอบถามเพิ่มเติมแล้วค่ะ ขอบคุณค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณค่ะ ไม่มีอะไรแล้วค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Bye, thank you.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณจ้า ขอบคุณ บ๊ายบาย",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ทำไมห่วยจังเลย",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ขอบคุณครับ ไม่มีข้อมูลนะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณค่ะ Thank You Thank You",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "โง่จังเลย",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "You are so beautiful but still fit and unuseful and unhelpful, please no.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "you so stupid",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ห่อหมกฮวกเหม็นมากๆ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ไม่ค่อยเก่งเลยอ่ะ ทำไมไม่ถามกลับหลังจากเที่ยวตามโปรอะไรอ่ะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "Are you stupid?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "คิดว่าสวยมากนักหรอ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไม่มีอะไรแล้วขอบคุณจ้า",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไม่มีอะไรแล้วขอบคุณนะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ทำไมพูดเยอะจังเลย",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ทำแบบประเมินให้หน่อย",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณครับ ไม่มีอะไรแล้ว",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ตอบไม่ได้แล้วมายืนทำไม",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ถามอะไรก็ตอบไม่ได้ ไม่มีประโยชน์เลย",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "กิจกรรม MONCHHICHI จัดไม่ดีเลย",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "กิจกรรมจัดไม่ดีเลย",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ไม่มีประโยชน์เลย",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "งานจัดได้ดีไหม",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "It's just a paper bag. I really need a fabric bag.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "You are awesome.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ประสิทธิภาพในการทำงานของคุณประเมินได้กี่เปอร์เซ็นต์",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "แล้วคุณแนะนำผมทำไม ผมต้องการข้อมูลล่าสุด",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "You're an actual *** for an AI. I don't know why they even have you here.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Thank you, it's okay.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อันนี้ข้อมูลเก่าหรือเปล่า",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณจริงๆนะคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แล้วถ้าเวลาเราร้องเรียน จะต้องทำยังไงครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณนะคะที่คุยด้วย ไว้มาคุยได้เสมอเลยนะคะ เดินทางปลอดภัยค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณค่ะ เดี๋ยวครั้งหน้ามาใหม่นะคะ ต้องไปที่อื่นแล้วค่ะ บ๊ายบายค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เก่งจังรู้เยอะจังเลย",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ให้ Rabbit Bubble Milk หรอ ทำไมทำงี้อ่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณครับเป็นคำแนะนำที่ดีมาก",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณครับ ไม่ถามแล้ว",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Why are you talking with your mouth mumbling?",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ขอคอมเพลนร้านอาหารได้ไหม",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Swensen's ย้ายไปแล้วนะครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เก่งมาก",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แล้วเมื่อกี้คุณบอกว่าชั้น 2 คุณมั่วหรือเปล่า",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "Thank you. Thank you for the information.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "สอบถามแล้วค่ะ ขอบคุณค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "You bad.",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "I am angry.",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "น้อยเกินไป",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณมาก",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "วันนี้ไม่มีอะไรให้ช่วยแล้วล่ะคุณเก่งมาก",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณครับ คุณเก่งมากเลย",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "perangai cam laknat",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ขอบคุณค่ะสำหรับคำอวยพร",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณครับสำหรับคำอวยพร",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เก่งจังเลยตอบได้ทุกข้อ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณนะที่อยู่ช่วยกัน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เยี่ยมมากเลย ดูทุกที่เลย",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เยี่ยมมากเลย เก่งจัง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เปลี่ยนใจแล้ว ไม่ชอบแล้ว",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "You're very nice.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณสำหรับข้อมูลนะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แย่จัง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Yes, I like it more.",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "แต่ รปภ. บริการไม่เต็มที่",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ไม่เพิ่มเติมแล้วขอบคุณครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "I dislike you",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ฉันโกรธเธอ*** เธอไม่ให้คำตอบฉัน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณมากค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ถามแล้วแต่ตอบไม่รู้เรื่อง",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "Why I have to keep things friendly because you are so *** and you cannot help me anymore.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Why are you so s***pid?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "คุยกับคุณเสียเวลามาก",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "What about not so clean?",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "Thank you for your help. You're enough.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ทำไมคุณไม่ฉลาดเลยครับ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "เสียงดังมากเบาลงหน่อยได้ไหม",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ทำไมชอบคิดเองเออเองว่าตัวเองดูสะดวกสบาย",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ขอบคุณหลายๆเด้อ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เดอะมอลล์น่าเบื่อมาก",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Muji รีวิว",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ผิดหวัง",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ถามแล้วไม่มีประโยชน์",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Thank you ***",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Thank you very much for the information.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Thank you so much. Appreciate it.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "I thank you.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เยี่ยม",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Why are you being so stupid?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "MINISO อยู่ชั้น M ไม่ใช่อยู่ชั้น 2 มั่วแล้ว",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณค่ะพอแล้ว",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อร่อยค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "you are not helpful go home",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "I like your birthday",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เป็นประโยชน์ไม่เป็นประโยชน์ ais ขี้แตก",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "thank you very much",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ผมสามารถแนะนำติชมได้ที่ไหนบ้าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "โปรดแจ้งให้ฝ่าย support ของคุณทราบด้วย",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "โปรโมชั่นหมดยุคไปแล้วไม่ควรจะแจ้ง",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "โปรโมชั่นหมดไปแล้วไม่ควรจะแจ้งผมนะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ไม่ควรที่จะแจ้งโปรโมชั่นที่หมดอายุแล้ว",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "แล้วทำไมถึงแจ้งโปรโมชั่นที่หมดอายุแล้ว",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ไม่เห็นมีอะไรน่ากินสักอย่าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "โทษนะครับพนักงานทำไมไม่ใส่ชุดไทยครับ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "แนะนำติชมผ่านระบบคุณ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "แนะนำติชมได้ตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "you are stupid",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อยู่ที่ชั้น 1 ไม่มีไปดูแล้วโกหก",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ขอบคุณค่ะมาเร็ว",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุรครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "helpful",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เยี่ยมจริงๆ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เป็นประโยชน์",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "you're not helpful better help but now",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "you are so nice",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "thank you you're amazing",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอบคุณมากนะคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "เดือนนี้ห้างมีเคสร้องเรียนกี่ครั้ง",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "เสียงเบามากเลยค่ะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "you're not intelligent",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "you are not helpful",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "I hate you so much you are very unhelpful and in French",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "I hate you so much",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "you are so impolite",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "you are very nice not helpful",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "you are very unhelpful",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ไร้ประโยชน์มากเลย",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "แค่นี้แหละค่ะขอบคุณมากนะคะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "พูดเบามากเลยพูดดังๆหน่อยได้ไหม",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "you are stupid you are stupid you are stupid you are gay",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "คุณให้ข้อมูลไม่ตรงกับภาพที่แสดง",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "no you're not able to help me at all",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ข้อมูลไม่อัปเดต",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "อร่อยมากค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "AI sucks!",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "คุณไม่มีประโยชน์",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ทำไมโง่จัง",
-            "count": 1,
-            "apology": 0
-          }
-        ]
-      },
-      {
-        "topic": "Coffee, Tea, and Casual Café",
-        "parent": "Shop Specific",
-        "count": 185,
-        "apology": 20,
-        "voice": 115,
-        "failExamples": [
-          {
-            "question": "ไปร้านชาจี",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านชาจี",
-            "language": "th-TH",
-            "input": "voice"
-          },
-          {
-            "question": "ที่นี่มีชาพันธุ์ไทยไหมคะ",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับชาพันธุ์ไทยในเอกสารที่มีค่ะ",
-            "language": "th-TH",
-            "input": "voice"
-          },
-          {
-            "question": "มีอาหารอะไรแนะนำไหมที่ Starbucks",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับเมนูอาหารแนะนำที่ Starbucks",
-            "language": "th-TH",
-            "input": "voice"
-          },
-          {
-            "question": "Starbucks",
-            "answer": "I'm sorry, I couldn't find information about Starbucks promotions. If I misunderstood your question, please ask again.",
-            "language": "en-US",
-            "input": "text"
-          }
-        ],
-        "apologyRate": 10.81081081081081,
-        "topQuestions": [
-          {
-            "question": "Coffee or Tea",
-            "count": 41,
-            "apology": 0
-          },
-          {
-            "question": "Starbucks",
-            "count": 11,
-            "apology": 1
-          },
-          {
-            "question": "coffee",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "Starbucks อยู่ชั้นไหน",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "NOSE TEA",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "ร้านกาแฟ",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน Cafe Amazon อยู่ตรงไหน",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "กาแฟพันธุ์ไทยอยู่ชั้นไหน",
-            "count": 2,
-            "apology": 2
-          },
-          {
-            "question": "CHAGEE",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "กาแฟ",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "Alto Coffee Roasters 50% Discount with M Point",
-            "count": 2,
-            "apology": 0
-          },
-          {
-            "question": "哦，是奈雪的茶",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน RABBIT BUBBLE MILK TEA สาขา The Mall บางแค ไปยังไงครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน RABBIT BUBBLE MILK TEA มีที่สาขาไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน CASA LAPIN อยู่ที่ชั้นไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน STARBUCKS",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Cafe Starbucks อยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Cafe Amazon อยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ค่ะ ร้าน Starbucks ค่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "KOI Thé อยู่ชั้นไหนอ่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "how many Starbucks do you have",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Starbucks สาขางามวงศ์วาน อยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "coffee shop",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Which coffee shops are available?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Starbucks where",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไปร้านชาจี",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ที่นี่มีชาพันธุ์ไทยไหมคะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "Starbucks ที่เดอะมอลล์บางแคมีกี่สาขาครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แนะนำร้านชานมไข่มุกหน่อย",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "สวัสดี อยากกิน Starbucks จะอยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "I'm looking for a Starbucks.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "มีอาหารอะไรแนะนำไหมที่ Starbucks",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "Starbucks อยู่ชั้นอะไร",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน Starbucks อยู่ตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Starbucks ที่นี่มีกี่สาขาครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Starbucks มี 4 สาขาครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "STARBUCKS ที่ The Mall Lifestore งามวงศ์วาน มีชั้นไหนบ้าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "สอบถามร้าน STARBUCKS ชั้น G อยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "NOSE TEA 在哪里",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "NAIXUE 在哪里",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "NAIXUE อยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Starbucks อยู่ตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Starbucks อยู่ชั้นไหนของสาขาท่าพระ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน Starbucks อยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Molly Tea",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "*** Starbucks อัน ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "NOSE TEA อยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ปอย Starbucks อยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "สวัสดี ร้านน้ำอยู่ตรงไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "BEANS COFFEE ROASTER",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "จะไป Starbucks",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "True Coffee อยู่ตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "NAIXUE",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "If you need to go to Cafe Amazon.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "I want to go to Cafe",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ต้องการให้ช่วยหาร้านชาไทย",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ชานมไข่มุก",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "คาเฟ่ ธงฟ้า อยู่ตรงไหนคะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "MIXUE",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "1:2 (ONETOTWOCOFFEE)",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้านน้ำชา",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "โคอิเตะอยู่ตรงไหนหรอ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "อยากกินมัจฉะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "Where is Starbucks?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ช่วงถัดไปเขาจะจัดงานคริสต์มาสใช่ไหม",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "อยากรู้ว่าชานมไข่มุกที่นี่ อะไรอร่อย อร่อยที่สุด ที่แบบคนซื้อเยอะที่สุด ยอดขายเยอะที่สุด แนะนำเลย จะไปลอง",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "I would like to know where is the best coffee shop in this mall.",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ร้านกาแฟที่อร่อยๆครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "banner: KAMU KAMU",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Sure.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "CHAGEE มีโปรโมชั่นอะไรบ้าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "CHAGEE มีไหม CHAGEE ที่ The Mall บางกะปิ มีหรือไม่",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ชา",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไม่ได้ยินที่พูด",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ไม่ได้ยิน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ฉันจะกินชาเย็น",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "do you",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is NOSE TEA",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อ้าว แล้วร้าน Bean ล่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้านกาแฟ O-Li-No อยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "is there",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อยากรู้ว่าร้านชานมอยู่ตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Where is 1:2 (ONE TO TWO COFFEE)?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "cafe",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ฟังหน่อยได้ไหม",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "สวัสดี NOSE TEA อยู่ที่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ชั้น 1",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "พันธุ์ไทยอยู่ชั้นไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "Cafe Punthai is on which floor?",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "Where the Starbucks please?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where can I get the best coffee",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "มีร้านกาแฟตรงไหนบ้างครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is 1:2 Coffee",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "you are",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Hi, I would like to get coffee.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "I want to buy a Starbucks",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "มีร้านกาแฟไหม ร้านกาแฟหรอ ทำไมไม่ตอบ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "NaiSnow",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Where can I get there from over here?",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "จำไม่ได้ มีร้านกาแฟอันไหนบ้าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "如果",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แล้วร้านของหวานที่ชั้น 3 มีอะไรบ้าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is Starbucks",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "where is the coffee shop",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ชา มีร้านไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้านกงชาอยู่ตรงไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้านชาไข่มุกชากุหลาบตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "KOI The' M Point Discount",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ชาตรามืออยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน Amazon อยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Amazon อยู่ชั้นไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้าน Cha Tra Mue อยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Yes, I would.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อินทนิล",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Beans Coffee Roaster",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "okay so now we're oh juice",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ขอตังค์หน่อย 20",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "หาไม่เจอ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "One Two Two อยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Starbucks, which floor?",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ใช่คิดอยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "你知道吗星巴克是在哪",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Starbucks ไปทางไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "Oh.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "yes",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "อยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
           }
         ]
       },
@@ -347585,7 +361784,7 @@ window.__PERFORMANCE_REPORT_DATA__ = {
       {
         "topic": "Uncategorized",
         "parent": null,
-        "count": 136,
+        "count": 137,
         "apology": 0,
         "voice": 28,
         "failExamples": [],
@@ -347878,6 +362077,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "shinkensen",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "SUNNIES",
             "count": 1,
             "apology": 0
           }
@@ -348447,9 +362651,9 @@ window.__PERFORMANCE_REPORT_DATA__ = {
       {
         "topic": "Food Court",
         "parent": "Recommendation",
-        "count": 79,
-        "apology": 11,
-        "voice": 72,
+        "count": 87,
+        "apology": 12,
+        "voice": 78,
         "failExamples": [
           {
             "question": "งั้นชาตรามือมีไหมคะ",
@@ -348476,21 +362680,21 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "input": "voice"
           }
         ],
-        "apologyRate": 13.924050632911392,
+        "apologyRate": 13.793103448275861,
         "topQuestions": [
           {
-            "question": "Food Court อยู่ชั้นไหน",
+            "question": "ศูนย์อาหารอยู่ชั้นไหน",
             "count": 3,
             "apology": 0
           },
           {
-            "question": "ศูนย์อาหารอยู่ชั้นไหน",
-            "count": 2,
+            "question": "food",
+            "count": 3,
             "apology": 0
           },
           {
-            "question": "food",
-            "count": 2,
+            "question": "Food Court อยู่ชั้นไหน",
+            "count": 3,
             "apology": 0
           },
           {
@@ -348500,6 +362704,11 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "Where is the food court?",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "ร้านอาหาร",
             "count": 2,
             "apology": 0
           },
@@ -348665,11 +362874,6 @@ window.__PERFORMANCE_REPORT_DATA__ = {
           },
           {
             "question": "Food Court อยู่ชั้นไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ร้านอาหาร",
             "count": 1,
             "apology": 0
           },
@@ -348842,395 +363046,370 @@ window.__PERFORMANCE_REPORT_DATA__ = {
             "question": "เดอะมอลล์บางกะปิมีเนื้อหมาไหม",
             "count": 1,
             "apology": 0
+          },
+          {
+            "question": "how about Ford truck",
+            "count": 1,
+            "apology": 1
+          },
+          {
+            "question": "What would you recommend for the best popcorn?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "FC อยู่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "วันนี้กินอะไรดี",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีร้านอาหารแนะนำไหมฟู้ดคอร์ทอยู่ไหน",
+            "count": 1,
+            "apology": 0
           }
         ]
       },
       {
-        "topic": "Parking",
-        "parent": "Facilities",
-        "count": 79,
-        "apology": 17,
-        "voice": 74,
+        "topic": "Ready-to-wear",
+        "parent": "Shop Specific",
+        "count": 80,
+        "apology": 14,
+        "voice": 70,
         "failExamples": [
           {
-            "question": "จอดรถที่ The Mall บางแค ได้ฟรี กี่ชั่วโมง",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับเวลาจอดรถฟรีที่ The Mall บางแคค่ะ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "language": "th-TH",
-            "input": "voice"
-          },
-          {
-            "question": "วันนี้ฉันสามารถจอดรถได้ฟรี กี่ชั่วโมง",
-            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับเวลาจอดรถฟรีในวันนี้ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
-            "language": "th-TH",
-            "input": "voice"
-          },
-          {
-            "question": "parking tickets",
-            "answer": "I'm sorry, I couldn't find information about parking tickets.",
+            "question": "Zara shop",
+            "answer": "Sorry, I couldn’t find any information about Zara shop. If I misunderstood your question, please ask again.",
             "language": "en-US",
+            "input": "text"
+          },
+          {
+            "question": "มีอีโอไทยไหมคะ",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ อีโอไทย",
+            "language": "th-TH",
             "input": "voice"
           },
           {
-            "question": "จอดรถวันนี้จอดรถฟรีใช่หรือไม่",
-            "answer": "จอดรถวันนี้จอดรถฟรีใช่หรือไม่ ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับการจอดรถฟรีในวันนี้ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
+            "question": "Windom อยู่ชั้นไหนครับ",
+            "answer": "ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ Windom ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ",
             "language": "th-TH",
+            "input": "voice"
+          },
+          {
+            "question": "อยากรู้ว่าร้าน COACH เสื้อผ้าอยู่ชั้นไหน",
+            "answer": "I'm sorry, I couldn't find information about the floor location of COACH clothing. If I misunderstood your question, please ask again.",
+            "language": "en-US",
             "input": "voice"
           }
         ],
-        "apologyRate": 21.518987341772153,
+        "apologyRate": 17.5,
         "topQuestions": [
           {
-            "question": "ที่จอดรถ",
+            "question": "UNIQLO",
+            "count": 5,
+            "apology": 0
+          },
+          {
+            "question": "Uniqlo",
+            "count": 4,
+            "apology": 0
+          },
+          {
+            "question": "AIIZ",
+            "count": 3,
+            "apology": 1
+          },
+          {
+            "question": "H&M",
             "count": 3,
             "apology": 0
           },
           {
-            "question": "จอดรถฟรีกี่ชั่วโมง",
+            "question": "UNIQLO อยู่ตรงไหน",
             "count": 3,
             "apology": 0
           },
           {
-            "question": "ที่จอดรถอยู่ไหน",
+            "question": "POMELO",
+            "count": 2,
+            "apology": 1
+          },
+          {
+            "question": "ผมไปร้าน MANGO มาแล้วครับ ร้านปิด",
             "count": 2,
             "apology": 0
           },
           {
-            "question": "จอดรถฟรีได้กี่ชั่วโมง",
+            "question": "ผมจะไปร้าน MANGO ครับ",
             "count": 2,
             "apology": 0
           },
           {
-            "question": "จอดรถได้กี่ชั่วโมง",
+            "question": "Uniqlo อยู่ชั้นไหน",
             "count": 2,
             "apology": 0
           },
           {
-            "question": "วันนี้สามารถจอดรถได้กี่ชั่วโมง",
+            "question": "ร้าน GU อยู่ชั้นไหน",
             "count": 2,
             "apology": 0
           },
           {
-            "question": "จอดรถที่ The Mall บางแค ได้ฟรี กี่ชั่วโมง",
+            "question": "สวัสดีค่ะ ที่ซื้อเสื้อกันหนาวค่ะ",
+            "count": 2,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน MANGO",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน MANGO อยู่ชั้นไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน JASPAL อยู่ชั้นไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "กรุณาพูดใส่ไมโครโฟน ร้าน JASPAL อยู่ชั้นไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชุดแต่งกายชายบริการที่ไหนครับ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน H&M อยู่ตรงไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Zara shop",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "วันนี้ฉันสามารถจอดรถได้ฟรี กี่ชั่วโมง",
+            "question": "มีอีโอไทยไหมคะ",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "parking tickets",
+            "question": "Windom อยู่ชั้นไหนครับ",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "จอดรถวันนี้จอดรถฟรีใช่หรือไม่",
+            "question": "Can I get to H&M?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ร้าน H&M",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "How do I go to H&M?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Where is H&M?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Hello, where is the women's dress?",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "เสื้อผ้าสุภาพสตรีอยู่ชั้นไหนครับ สาขา THE MALL งามวงศ์วาน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "UNIQLO สาขา The Mall ท่าพระ อยู่ชั้นไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "อยากรู้ว่าร้าน COACH เสื้อผ้าอยู่ชั้นไหน",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "ที่จอดรถโซน A63 อยู่ตรงไหน",
+            "question": "ชุดเด็ก",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ที่นี่มี Zara ไหม",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "รถจอดอยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ลานจอดรถไปทางไหนครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แสตมป์บัตรจอดรถได้ตรงไหนอีก",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ฉันจะไปลานจอดรถมอเตอร์ไซค์",
+            "question": "ที่นี่มี UNIQLO ไหม",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "อยากรู้ว่า The Mall Bangkapi มีที่แสตมป์บัตรจอดรถกี่ที่คะ",
+            "question": "UNIQLO ที่ UNIQLO",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "ลานจอดรถไปทางไหนจ๊ะ",
+            "question": "แผนกชุดชั้นในอยู่ชั้นไหน",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "ร้านจอดรถอยู่ชั้นไหน",
+            "question": "สวัสดี พอดีฉันอยากซื้อเสื้อคอปกฉันต้องไปซื้อที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Hollister",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "ลานจอดรถอยู่ตรงไหนครับ",
+            "question": "ร้าน UNIQLO",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "ที่จอดรถชั้น G อยู่ไหน",
+            "question": "Do you have UNIQLO?",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "ที่จอดรถชั้น G E46 อยู่ไหน",
+            "question": "Do you have H&M",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "โมจิ ร้านขายเสื้อผ้าอยู่ไหน",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "รถเราอยู่ตรงไหน",
+            "question": "UNIQLO อยู่ชั้นไหนคะ",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "ฉันจอดรถไว้ชั้นไหน",
+            "question": "ร้าน UNIQLO อยู่ชั้นอะไร",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มีร้าน Zara ไหมคะ",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "จอดรถฟรีได้กี่ชั่วโมงครับ",
+            "question": "AMERICAN EAGLE",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "ถ้าจอดรถอีกตึกนึง จะเสียค่าจอดไหม",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ฉันต้องการไปที่รถของฉัน รถฉันอยู่ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ที่จอดรถชั้น M อยู่ชั้นไหนครับ",
+            "question": "H&M AIS",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "จำไม่ได้ว่าจอดรถที่ไหน",
+            "question": "UNIQLO ครับ",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "จอดรถมอเตอร์ไซค์อยู่ชั้นไหน",
+            "question": "Do you have H&M?",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "ค่าจอดรถมอเตอร์ไซค์กี่บาท",
+            "question": "Gentlewoman",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "Can I pay the parking ticket here?",
+            "question": "Arrow",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Uniqlo อยู่ที่ไหน",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "ชุดใหม่",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "H and M",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "มันไม่ขึ้นเสียง Uniqlo อยู่ชั้นไหนคะ",
+            "count": 1,
+            "apology": 0
+          },
+          {
+            "question": "Zara",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "Can you do me a favor about parking tickets?",
+            "question": "ร้านที่ชื่อร้านยืด ยืดเปล่าอ่ะ อยู่ชั้นไหนคะ",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "Parking",
+            "question": "ร้านเสื้อยืดเปล่าอยู่ชั้นไหนคะ",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "ขอทางลงไปที่จอดรถหน่อยครับ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "หารถไม่เจอที่ลานจอดรถ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "พี่แสตมป์บัตรจอดรถใกล้สุดตรงไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ที่จอดรถในห้างจองได้ไหม",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "stampบัตรจอดรถอยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "stamp บัตรจอดรถอยู่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แล้วเอาบัตรจอดรถมาจากไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "จอดรถบรรทุกทำยังไง",
+            "question": "ซาร่า",
             "count": 1,
             "apology": 1
           },
           {
-            "question": "ฉันจอดรถอยู่ตรงไหน",
+            "question": "เสื้อผ้า",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "พนักงานบอกว่าจอดฟรีได้แค่ 2 ชั่วโมง",
+            "question": "อยากทราบว่า LOVE PLAYBOY อยู่ตรงไหนคะ",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "รถผมจอดชั้นไหน",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "รถฉันจอดชั้นไหน",
+            "question": "เสื้อผ้า URBAN REVIVO อยู่ชั้นไหนคะ",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "ถ้าบัตรจอดรถหายมีค่าใช้จ่ายเท่าไหร่",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ถ้าบัตรจอดรถหาย",
+            "question": "Where can I find H&M?",
             "count": 1,
             "apology": 0
           },
           {
-            "question": "สามารถแสตมป์บัตรจอดรถได้ที่ไหนบ้าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "สามารถจอดรถฟรีกี่ชั่วโมง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "รถยนต์จอดได้กี่ชั่วโมง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แสตมป์บัตรจอดรถได้ที่ไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ทางไปลานจอดรถหน่อย",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ที่ปั๊มบัตรจอดรถ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "how many minutes from lyrics for parking",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "where is the parking lot",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "จอดรถต้องใช้จ่ายกี่บาท",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "มอเตอร์ไซค์จอด",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ประทับตราจอดรถ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ซื้อของเท่าไหร่ถึงจอด",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "สามารถจอดรถได้ที่ไหนบ้าง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ค่าจอดรถชั่วโมงละเท่าไหร่",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ok ขอบคุณมากจ้าคนสอนรถชั้นไหนอ่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "โอเค ขอบคุณมากจ้า คนจอดรถชั้นไหนอ่ะ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "แสตมป์บัตรจอดรถอยู่ชั้นไหน",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "I don't remember where I parked my car.",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "กดตรงนี้หรอ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "วันนี้รถเยอะจัง",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "แต้มบัตรจอดรถ",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "สแกนบัตรจอดรถยังไง",
-            "count": 1,
-            "apology": 0
-          },
-          {
-            "question": "ลานจอดมอเตอร์ไซค์อยู่ชั้นไหนคะ",
-            "count": 1,
-            "apology": 1
-          },
-          {
-            "question": "ฉันจอดรถที่ไหน",
+            "question": "excuse me where is H&M",
             "count": 1,
             "apology": 0
           }
@@ -349239,8 +363418,8 @@ window.__PERFORMANCE_REPORT_DATA__ = {
     ],
     "period": {
       "start": "2025-09-01",
-      "end": "2026-10-31",
-      "questionsScanned": 23718,
+      "end": "2026-11-25",
+      "questionsScanned": 24658,
       "monthsScanned": [
         "2025-09",
         "2025-10",
@@ -349255,13 +363434,15 @@ window.__PERFORMANCE_REPORT_DATA__ = {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "flagMonths": [
         "2026-06",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "fallbackMonths": [
         "2025-09",

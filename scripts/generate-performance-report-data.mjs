@@ -63,6 +63,11 @@ const reportFiles = {
     // Full-month export (1-31 Oct).
     message: "Perfomance Reports/1026 Oct/messageLog-export-2026-10-01-to-2026-10-31-2ce4ecb1.csv",
     rating: "Perfomance Reports/1026 Oct/ratings-export-2026-10-01-to-2026-10-31-2ce4ecb1.csv"
+  },
+  "2026-11": {
+    // Full-month export (1-30 Nov).
+    message: "Perfomance Reports/1126 Nov/messageLog-export-2026-11-01-to-2026-11-30-7c26a243.csv",
+    rating: "Perfomance Reports/1126 Nov/ratings-export-2026-11-01-to-2026-11-30-7c26a243.csv"
   }
 };
 

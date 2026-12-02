@@ -1,0 +1,62 @@
+sessionId,askAnswerId,machineId,configId,rating,startAt,reason,reasonText,machineName,firstQuestion,firstAnswer,language
+1795528174343,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,2,2026-11-24T20:49:36.468+07:00,,,TheMall-002-M8-BKP-03,hello how can I get the lunch,"You can enjoy lunch at several dining options here!
+- **Food Court** on Floor 3
+- **PEPPER LUNCH** on Floor 3
+- **MCDONALD'S** on Floor G
+- **SIZZLER** on Floor 3",en-US
+1795501652586,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-11-24T15:11:59.245+07:00,,,TheMall-002-M8-BKP-03,SUNNIES,SUNNIES is located on **Floor G** at The Mall Lifestore Bangkapi.,en-US
+1795429598068,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-11-23T17:26:40.144+07:00,speed,Speed,TheMall-005-M8-BKP-02,good afternoon,Good afternoon! I'm here to help you. What can I assist with today?,en-US
+1795350266603,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-22T19:24:30.514+07:00,helpfulness,帮助程度,TheMall-005-M8-BKP-02,,,
+1795343246038,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-11-22T17:27:29.222+07:00,,,TheMall-005-M8-BKP-02,quick reply: promotion,"ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ
+ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",th-TH
+1795332599724,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-22T14:30:01.802+07:00,speed,Speed,TheMall-002-M8-BKP-03,where is Dairy Queen,Dairy Queen is located on **Floor G** and **Floor M** at The Mall Lifestore Bangkapi.,en-US
+1795270094919,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,3,2026-11-21T21:17:56.408+07:00,,,TheMall-002-M8-BKP-03,quick reply: Coffee or Tea,"""You are currently at The Mall Lifestore Bangkapi.
+There are currently coffee and tea drink promotions available within the mall.
+Would you like me to recommend participating stores?""",en-US
+1795249895340,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,3,2026-11-21T15:34:44.571+07:00,speed,Speed,TheMall-002-M8-BKP-03,quick reply: Coffee or Tea,"""You are currently at The Mall Lifestore Bangkapi.
+There are currently coffee and tea drink promotions available within the mall.
+Would you like me to recommend participating stores?""",en-US
+1795250045701,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-11-21T15:34:06.250+07:00,,,TheMall-005-M8-BKP-02,quick reply: Special Privilege,"""ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ
+ค้นพบสิทธิพิเศษที่รอคุณอยู่ทั่วทั้งศูนย์การค้า
+คุณต้องการดูร้านค้าที่ร่วมรายการหรือไม่
+ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ""",th-TH
+1795184488263,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-11-20T21:21:30.487+07:00,speed,ความเร็ว,TheMall-002-M8-BKP-03,อยู่ไหน,ตอนนี้เราอยู่ที่จุดประทับตราตราจอดรถ (E-Stamp Parking) ใกล้กับลิฟต์ ชั้น G ค่ะ มีอะไรให้ฉันช่วยค้นหาเพิ่มเติมไหมคะ?,th-TH
+1795169503468,RATING,135ef541-0de0-41cb-bd1f-c909b3ddb9a3,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-11-20T17:11:49.087+07:00,helpfulness,Helpfulness,TheMall-001-M8-BKP-01,Is there a VAT tax refunds place inside the mall?,"Yes, you can contact the **Information Counter** for VAT Refund services.",en-US
+1795009581524,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-18T20:46:24.436+07:00,accuracy,ความแม่นยำ,TheMall-002-M8-BKP-03,ฮาร์เบอร์แลนด์ไปทางไหน,ฮาร์เบอร์แลนด์ ตั้งอยู่ที่ **ชั้น 3** ค่ะคุณสามารถขึ้นลิฟต์หรือบันไดเลื่อนไปที่ชั้น 3 เพื่อไปยังเครื่องเล่นได้เลยค่ะ,th-TH
+1795002468348,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-18T18:47:50.452+07:00,speed,ความเร็ว,TheMall-005-M8-BKP-02,,,
+1794993540784,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,3,2026-11-18T16:19:11.868+07:00,,,TheMall-005-M8-BKP-02,New Balance ชั้นไหน,New Balance อยู่ที่ชั้น 1ของ The Mall Lifestore Bangkapi ค่ะ ส่วน New Balance Kids อยู่ที่ชั้น 2ค่ะ,th-TH
+1794915722793,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,3,2026-11-17T18:42:08.757+07:00,,,TheMall-002-M8-BKP-03,Hello,Hello! I'm here to help. What can I assist you with today?,en-US
+1794906866834,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-11-17T16:14:29.454+07:00,,,TheMall-005-M8-BKP-02,อยู่ชั้นไหนบ้างคะ,ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับ อยู่ชั้นไหนบ้างคะ ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งค่ะ,th-TH
+1794747505557,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-15T19:58:28.242+07:00,,,TheMall-005-M8-BKP-02,ใครเนี่ยฉันอยากรู้จัก,ฉันคือ M-Agent ค่ะ ยินดีที่ได้ช่วยเหลือคุณ มีอะไรให้ช่วยไหมคะ?,th-TH
+1794659161440,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-11-14T19:26:06.964+07:00,accuracy,ความแม่นยำ,TheMall-002-M8-BKP-03,quick reply: Directory,"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ
+อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",th-TH
+1794657225162,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,3,2026-11-14T18:53:47.683+07:00,,,TheMall-002-M8-BKP-03,hello,"Hello! I'm M-Agent, and I'm so happy to welcome you to The Mall Bangkapi! How can I help you today?",en-US
+1794644322893,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,2,2026-11-14T16:44:24.443+07:00,,,TheMall-002-M8-BKP-03,quick reply: promotion,"There are several great promotions available right now.
+You can tap the cards below to see more details.",en-US
+1794491898194,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-12T20:58:18.551+07:00,,,TheMall-002-M8-BKP-03,quick reply: promotion,"There are several great promotions available right now.
+You can tap the cards below to see more details.",en-US
+1794388974853,RATING,135ef541-0de0-41cb-bd1f-c909b3ddb9a3,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-11T16:23:10.284+07:00,helpfulness,ความช่วยเหลือ,TheMall-001-M8-BKP-01,วันริสาชั้นไหนคะ,"ขออภัยค่ะ ฉันไม่พบข้อมูลเกี่ยวกับร้านวันริสาค่ะ
+แต่ถ้าคุณกำลังมองหาร้านรองเท้าและกระเป๋าแฟชั่น เรามีร้านค้าแนะนำที่ชั้น M ดังนี้ค่ะ
+- ร้าน **ECCO**
+- ร้าน **Alin Brand**
+- ร้าน **MONOBO**
+ถ้าฉันเข้าใจคำถามของคุณผิดพลาด กรุณาถามอีกครั้งนะคะ",th-TH
+1794300383566,RATING,135ef541-0de0-41cb-bd1f-c909b3ddb9a3,c9cc2d27f5c76ffd8e18ecfe24419215,2,2026-11-10T15:46:36.827+07:00,accuracy,ความแม่นยำ,TheMall-001-M8-BKP-01,pet clubอยู่ไหน,หากคุณต้องการสมัครสมาชิก M Pet Club คุณสามารถสมัครได้ที่ **เคาน์เตอร์ M Card** หรือสมัครผ่านแอปพลิเคชัน M Card ได้เลยค่ะ,th-TH
+1794279986027,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-10T10:06:28.203+07:00,,,TheMall-002-M8-BKP-03,兑换泰铢,很抱歉，我没有找到关于兑换泰铢的具体外币兑换点信息。不过，在 The Mall Lifestore Bangkapi 的 **3楼** 设有银行区（Bank Zone），那里有各大银行和金融机构为您提供金融服务。如果您需要办理相关业务，可以前往3楼的银行区咨询。,zh-CN
+1794238256834,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-09T22:30:58.962+07:00,accuracy,ความแม่นยำ,TheMall-002-M8-BKP-03,Directory,"ขณะนี้ลูกค้าอยู่ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ นะคะ
+อยากหาร้านไหนหรือแบรนด์อะไรเป็นพิเศษไหมคะ เดี๋ยวฉันช่วยดูให้ค่ะ",th-TH
+1794229819999,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-09T20:10:23.345+07:00,helpfulness,Helpfulness,TheMall-005-M8-BKP-02,higher,I'm here to help! What would you like to know?,en-US
+1794143672842,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-11-08T20:14:34.496+07:00,speed,Speed,TheMall-002-M8-BKP-03,quick reply: Directory,"You’re now at The Mall Life Store Bangkapi.
+Is there any store or brand you’d like to find? I can help you with that!",en-US
+1794143286509,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-11-08T20:13:49.224+07:00,,,TheMall-002-M8-BKP-03,quick reply: Coffee or Tea,"""You are currently at The Mall Lifestore Bangkapi.
+There are currently coffee and tea drink promotions available within the mall.
+Would you like me to recommend participating stores?""",en-US
+1794139425226,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,4,2026-11-08T19:03:46.075+07:00,accuracy,ความแม่นยำ,TheMall-002-M8-BKP-03,สวัสดี,"สวัสดีค่ะ ยินดีต้อนรับสู่เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ นะคะ
+วันนี้มีอะไรให้ฉันช่วยเหลือคุณไหมคะ สามารถสอบถามข้อมูลร้านค้าหรือบริการต่าง ๆ ได้เลยค่ะ",th-TH
+1794026663597,RATING,135ef541-0de0-41cb-bd1f-c909b3ddb9a3,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-07T11:44:27.454+07:00,,,TheMall-001-M8-BKP-01,Thank you so much,ยินดีค่ะ มีอะไรให้ช่วยอีกไหมคะ?,th-TH
+1793965825837,RATING,135ef541-0de0-41cb-bd1f-c909b3ddb9a3,c9cc2d27f5c76ffd8e18ecfe24419215,2,2026-11-06T18:50:29.498+07:00,,,TheMall-001-M8-BKP-01,เดอะมอลล์มีงานอะไร,ตอนนี้ที่เดอะมอลล์ไลฟ์สโตร์ บางกะปิ มีงาน **WAT THE FEST** จัดขึ้นที่บริเวณชั้น G ค่ะนอกจากนี้ยังมีงาน **Japan Discovery** จัดขึ้นที่บริเวณชั้น 1 ด้วยนะคะ,th-TH
+1793960552643,RATING,16f880a4-ccd9-41b6-a3ad-0f0075b649a2,c9cc2d27f5c76ffd8e18ecfe24419215,1,2026-11-06T17:22:32.522+07:00,,,TheMall-005-M8-BKP-02,quick reply: Coffee or Tea,"""You are currently at The Mall Lifestore Bangkapi.",en-US
+1793873452513,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,3,2026-11-05T17:10:55.706+07:00,,,TheMall-002-M8-BKP-03,hello,My name is M-Agent.I'm happy to help you.What can I assist with?,en-US
+1793795568298,RATING,53c8aecf-7c86-4034-9b84-ffa5b9bb11a1,c9cc2d27f5c76ffd8e18ecfe24419215,2,2026-11-04T19:32:49.761+07:00,speed,ความเร็ว,TheMall-002-M8-BKP-03,quick reply: promotion,"ตอนนี้มีโปรโมชั่นดี ๆ หลายรายการเลยค่ะ
+ลูกค้าสามารถแตะดูรายละเอียดจากการ์ดด้านล่างได้เลยนะคะ",th-TH
+1793539369303,RATING,135ef541-0de0-41cb-bd1f-c909b3ddb9a3,c9cc2d27f5c76ffd8e18ecfe24419215,3,2026-11-01T20:22:53.435+07:00,speed,Speed,TheMall-001-M8-BKP-01,quick reply: MCard,MCard comes in various types. You can click the cards below to explore them.,en-US
