@@ -1,5 +1,5 @@
 window.__PERFORMANCE_REPORT_DATA__ = {
-  "generatedAt": "2026-12-02T09:23:12.064Z",
+  "generatedAt": "2026-12-25T04:31:05.293Z",
   "source": "Performance Reports CSV",
   "historyStart": "1 Sep 2025",
   "historyEnd": "25 Nov 2026",
